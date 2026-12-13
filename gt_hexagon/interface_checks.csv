@@ -1,0 +1,131 @@
+part_a,part_b,separation_mm,exact
+LH battery mount 1 foot,Skid tray,0.0,True
+LH battery mount 2 foot,Skid tray,0.0,True
+LH battery mount 3 foot,Skid tray,0.0,True
+LH battery mount 4 foot,Skid tray,0.0,True
+RH battery mount 1 foot,Skid tray,0.0,True
+RH battery mount 2 foot,Skid tray,0.0,True
+RH battery mount 3 foot,Skid tray,0.0,True
+RH battery mount 4 foot,Skid tray,0.0,True
+Fore bulkhead beam,LH Front flange,0.0,True
+Fore bulkhead beam,RH Front flange,0.0,True
+Aft bulkhead beam,LH Rear flange,0.0,True
+Aft bulkhead beam,RH Rear flange,0.0,True
+Lower lug -1,LH Front carrier,0.0,True
+Lower lug 1,LH Front carrier,0.0,True
+Pylon -1,LH Front carrier,0.0,True
+Pylon 1,LH Front carrier,0.0,True
+Spine,LH Front carrier,0.0,True
+Cap,LH Front cap foot trough,0.0,True
+Lower lug -1 (2),RH Front carrier,0.0,True
+Lower lug 1 (2),RH Front carrier,0.0,True
+Pylon -1 (2),RH Front carrier,0.0,True
+Pylon 1 (2),RH Front carrier,0.0,True
+Spine (2),RH Front carrier,0.0,True
+Cap (2),RH Front cap foot trough,0.0,True
+Lower lug -1 (3),LH Rear carrier,0.0,True
+Lower lug 1 (3),LH Rear carrier,0.0,True
+Pylon -1 (3),LH Rear carrier,0.0,True
+Pylon 1 (3),LH Rear carrier,0.0,True
+Spine (3),LH Rear carrier,0.0,True
+Cap (3),LH Rear cap foot trough,0.0,True
+Lower lug -1 (4),RH Rear carrier,0.0,True
+Lower lug 1 (4),RH Rear carrier,0.0,True
+Pylon -1 (4),RH Rear carrier,0.0,True
+Pylon 1 (4),RH Rear carrier,0.0,True
+Spine (4),RH Rear carrier,0.0,True
+Cap (4),RH Rear cap foot trough,0.0,True
+Cradle -1,LH Front drive seat,0.0,True
+Cradle 1,RH Front drive seat,0.0,True
+Cradle -1 (2),RH Rear drive seat,0.0,True
+Cradle 1 (2),LH Rear drive seat,0.0,True
+LH swage return,LH Front wing,0.0,True
+LH bevel return,LH Rear wing end,0.0,True
+RH swage return,RH Front wing,0.0,True
+RH bevel return,RH Rear wing end,0.0,True
+LH side sill,LH B pillar seam,0.0,True
+LH side sill,LH C heel seam,0.0,True
+LH side sill,LH pillar core,0.0,True
+RH side sill,RH B pillar seam,0.0,True
+RH side sill,RH C heel seam,0.0,True
+RH side sill,RH pillar core,0.0,True
+Cabin pan,Dash panel,0.0,True
+LH Front apron,LH Front tower back,0.0,True
+LH Rear apron,LH Rear tower back,0.0,True
+RH Front apron,RH Front tower back,0.0,True
+RH Rear apron,RH Rear tower back,0.0,True
+LH cant rail,LH roof drip,0.0,True
+RH cant rail,RH roof drip,0.0,True
+"Lid fixing (-1, 3)",Cabin pan,2.0,True
+"Lid fixing (1, 8)",Cabin pan,2.0,True
+"Lid fixing (-1, 9)",Cabin pan,2.0,True
+"Lid fixing (1, 4)",Cabin pan,2.0,True
+"Lid fixing (1, 2)",Cabin pan,2.0,True
+"Lid fixing (-1, 0)",Cabin pan,2.0,True
+"Lid fixing (-1, 1)",Cabin pan,2.0,True
+"Lid fixing (-1, 2)",Cabin pan,2.0,True
+"Lid fixing (-1, 4)",Cabin pan,2.0,True
+"Lid fixing (-1, 5)",Cabin pan,2.0,True
+"Lid fixing (-1, 6)",Cabin pan,2.0,True
+"Lid fixing (-1, 7)",Cabin pan,2.0,True
+"Lid fixing (-1, 8)",Cabin pan,2.0,True
+"Lid fixing (-1, 10)",Cabin pan,2.0,True
+"Lid fixing (-1, 11)",Cabin pan,2.0,True
+"Lid fixing (1, 0)",Cabin pan,2.0,True
+"Lid fixing (1, 1)",Cabin pan,2.0,True
+"Lid fixing (1, 3)",Cabin pan,2.0,True
+"Lid fixing (1, 5)",Cabin pan,2.0,True
+"Lid fixing (1, 6)",Cabin pan,2.0,True
+"Lid fixing (1, 7)",Cabin pan,2.0,True
+"Lid fixing (1, 9)",Cabin pan,2.0,True
+"Lid fixing (1, 10)",Cabin pan,2.0,True
+"Lid fixing (1, 11)",Cabin pan,2.0,True
+LH Front wheel tub,LH pillar core,4.73561,True
+RH Front wheel tub,RH pillar core,4.73561,True
+Dash wrap,Dash panel,5.36585,True
+Pack lid,Cabin pan,6.5,True
+Slip sleeve,Steering doubler,9.0,True
+Head bow 2,Roof inner,0,plane bounds and mesh contact
+Head bow 3,Roof inner,0,plane bounds and mesh contact
+LH swage return,LH front swage,0.0,True
+LH bevel return,LH tail bevel,0.0,True
+LH bevel return,LH Rear wing end,0.0,True
+RH swage return,RH front swage,0.0,True
+RH bevel return,RH tail bevel,0.0,True
+RH bevel return,RH Rear wing end,0.0,True
+Load step,Load step rib 1,0.0,True
+Load step,Load step rib 2,0.0,True
+Load step,Load step rib 3,0.0,True
+Load step,Load step rib 4,0.0,True
+Load step,Load step rib 5,0.0,True
+Load step,Load step rib 6,0.0,True
+LH rear shoulder,LH Rear fold 1510,0.0,True
+LH Rear wing,LH Rear wing end,0.0,True
+LH Rear wing end,LH Rear fold 2280,0.0,True
+LH Sail,LH sail land 1760,0.0,True
+RH rear shoulder,RH Rear fold 1510,0.0,True
+RH Rear wing,RH Rear wing end,0.0,True
+RH Rear wing end,RH Rear fold 2280,0.0,True
+RH Sail,RH sail land 1760,0.0,True
+LH front cheek,LH Front fold -1703,0.0,True
+LH front shoulder,LH Front fold -1069,0.0,True
+LH Front wing,LH Front wing end,0.0,True
+LH Front wing end,LH Front fold -1703,0.0,True
+RH front cheek,RH Front fold -1703,0.0,True
+RH front shoulder,RH Front fold -1069,0.0,True
+RH Front wing,RH Front wing end,0.0,True
+RH Front wing end,RH Front fold -1703,0.0,True
+LH Front wheel tub,LH Front apron,0.0,True
+LH Rear wheel tub,LH Rear apron,0.0,True
+RH Front wheel tub,RH Front apron,0.0,True
+RH Rear wheel tub,RH Rear apron,0.0,True
+Driver 1 headrest,Backlight,95.64374,True
+Passenger 1 headrest,Backlight,95.64374,True
+Driver 0 headrest,Head bow 1,120.43142,True
+Passenger 0 headrest,Head bow 1,120.43142,True
+Driver 1 headrest,Hatch header,120.66797,True
+Passenger 1 headrest,Hatch header,120.66797,True
+Driver 0 headrest,Roof inner,147.0,True
+Passenger 0 headrest,Roof inner,147.0,True
+Driver 0 headrest,Head bow 2,151.27438,True
+Passenger 0 headrest,Head bow 2,151.27438,True
