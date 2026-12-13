@@ -1,0 +1,33 @@
+assembly_group,relative_file,body_count
+Chassis,components/01_spaceframe.scprt,22
+Traction Pack,components/02_traction_pack.scprt,309
+FL suspension,components/03_left_strut.scprt,35
+FL carrier,components/06_upright.scprt,12
+FL wheel,components/05_wheel.scprt,42
+FR suspension,components/03_suspension.scprt,35
+FR carrier,components/06_upright.scprt,12
+FR wheel,components/05_wheel.scprt,42
+RL suspension,components/03_suspension.scprt,35
+RL carrier,components/06_upright.scprt,12
+RL wheel,components/05_wheel.scprt,42
+RR suspension,components/03_suspension.scprt,35
+RR carrier,components/06_upright.scprt,12
+RR wheel,components/05_wheel.scprt,42
+Rack,components/08_rack.scprt,21
+Pinion,components/07_pinion.scprt,3
+Controls,components/11_handwheel.scprt,28
+FL lever,components/10_steering_arm_l.scprt,2
+FL link,components/09_track_rod.scprt,5
+FR lever,components/10_steering_arm_r.scprt,2
+FR link,components/09_track_rod.scprt,5
+Front drive,components/04_front_edrive.scprt,106
+Rear drive,components/04_edrive.scprt,102
+Coachwork,components/12_coachwork.scprt,70
+Canopy,components/13_canopy.scprt,21
+Lighting,components/14_lighting.scprt,52
+Interior,components/15_interior.scprt,99
+Left rocker,components/17_sill.scprt,1
+Right rocker,components/17_sill.scprt,1
+Intermediate shaft,internal,3
+FL stub,internal,1
+FR stub,internal,1

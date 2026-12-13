@@ -1,0 +1,5 @@
+*.sc binary
+*.scprt binary
+*.scasm binary
+*.scdwg binary
+*.dxf -text

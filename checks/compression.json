@@ -1,0 +1,94 @@
+{
+  "commands": [
+    {
+      "command": "parameters.change",
+      "params": {
+        "name": "bump",
+        "expression": "0 mm"
+      }
+    },
+    {
+      "command": "inspect.measure",
+      "params": {}
+    },
+    {
+      "command": "inspect.interference",
+      "params": {}
+    },
+    {
+      "command": "parameters.change",
+      "params": {
+        "name": "bump",
+        "expression": "-40 mm"
+      }
+    },
+    {
+      "command": "inspect.measure",
+      "params": {}
+    },
+    {
+      "command": "inspect.interference",
+      "params": {}
+    },
+    {
+      "command": "parameters.change",
+      "params": {
+        "name": "bump",
+        "expression": "-20 mm"
+      }
+    },
+    {
+      "command": "inspect.measure",
+      "params": {}
+    },
+    {
+      "command": "inspect.interference",
+      "params": {}
+    },
+    {
+      "command": "parameters.change",
+      "params": {
+        "name": "bump",
+        "expression": "15 mm"
+      }
+    },
+    {
+      "command": "inspect.measure",
+      "params": {}
+    },
+    {
+      "command": "inspect.interference",
+      "params": {}
+    },
+    {
+      "command": "parameters.change",
+      "params": {
+        "name": "bump",
+        "expression": "30 mm"
+      }
+    },
+    {
+      "command": "inspect.measure",
+      "params": {}
+    },
+    {
+      "command": "inspect.interference",
+      "params": {}
+    },
+    {
+      "command": "parameters.change",
+      "params": {
+        "name": "bump",
+        "expression": "0 mm"
+      }
+    },
+    {
+      "command": "inspect.measure",
+      "params": {}
+    },
+    {
+      "command": "inspect.interference",
+      "params": {}
+    }
+  ]
+}

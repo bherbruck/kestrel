@@ -1,0 +1,202 @@
+{
+  "commands": [
+    {
+      "command": "joint.drive",
+      "params": {
+        "joint": "Column",
+        "value": -250
+      }
+    },
+    {
+      "command": "joint.list",
+      "params": {}
+    },
+    {
+      "command": "inspect.interference",
+      "params": {
+        "skip_within": "occurrence",
+        "budget_s": 40
+      }
+    },
+    {
+      "command": "joint.drive",
+      "params": {
+        "joint": "Column",
+        "value": -200
+      }
+    },
+    {
+      "command": "joint.list",
+      "params": {}
+    },
+    {
+      "command": "inspect.interference",
+      "params": {
+        "skip_within": "occurrence",
+        "budget_s": 40
+      }
+    },
+    {
+      "command": "joint.drive",
+      "params": {
+        "joint": "Column",
+        "value": -150
+      }
+    },
+    {
+      "command": "joint.list",
+      "params": {}
+    },
+    {
+      "command": "inspect.interference",
+      "params": {
+        "skip_within": "occurrence",
+        "budget_s": 40
+      }
+    },
+    {
+      "command": "joint.drive",
+      "params": {
+        "joint": "Column",
+        "value": -100
+      }
+    },
+    {
+      "command": "joint.list",
+      "params": {}
+    },
+    {
+      "command": "inspect.interference",
+      "params": {
+        "skip_within": "occurrence",
+        "budget_s": 40
+      }
+    },
+    {
+      "command": "joint.drive",
+      "params": {
+        "joint": "Column",
+        "value": -50
+      }
+    },
+    {
+      "command": "joint.list",
+      "params": {}
+    },
+    {
+      "command": "inspect.interference",
+      "params": {
+        "skip_within": "occurrence",
+        "budget_s": 40
+      }
+    },
+    {
+      "command": "joint.drive",
+      "params": {
+        "joint": "Column",
+        "value": 0
+      }
+    },
+    {
+      "command": "joint.list",
+      "params": {}
+    },
+    {
+      "command": "inspect.interference",
+      "params": {
+        "skip_within": "occurrence",
+        "budget_s": 40
+      }
+    },
+    {
+      "command": "joint.drive",
+      "params": {
+        "joint": "Column",
+        "value": 50
+      }
+    },
+    {
+      "command": "joint.list",
+      "params": {}
+    },
+    {
+      "command": "inspect.interference",
+      "params": {
+        "skip_within": "occurrence",
+        "budget_s": 40
+      }
+    },
+    {
+      "command": "joint.drive",
+      "params": {
+        "joint": "Column",
+        "value": 100
+      }
+    },
+    {
+      "command": "joint.list",
+      "params": {}
+    },
+    {
+      "command": "inspect.interference",
+      "params": {
+        "skip_within": "occurrence",
+        "budget_s": 40
+      }
+    },
+    {
+      "command": "joint.drive",
+      "params": {
+        "joint": "Column",
+        "value": 150
+      }
+    },
+    {
+      "command": "joint.list",
+      "params": {}
+    },
+    {
+      "command": "inspect.interference",
+      "params": {
+        "skip_within": "occurrence",
+        "budget_s": 40
+      }
+    },
+    {
+      "command": "joint.drive",
+      "params": {
+        "joint": "Column",
+        "value": 200
+      }
+    },
+    {
+      "command": "joint.list",
+      "params": {}
+    },
+    {
+      "command": "inspect.interference",
+      "params": {
+        "skip_within": "occurrence",
+        "budget_s": 40
+      }
+    },
+    {
+      "command": "joint.drive",
+      "params": {
+        "joint": "Column",
+        "value": 250
+      }
+    },
+    {
+      "command": "joint.list",
+      "params": {}
+    },
+    {
+      "command": "inspect.interference",
+      "params": {
+        "skip_within": "occurrence",
+        "budget_s": 40
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "boolean_ms": 47958.548,
+  "budget_exceeded": false,
+  "budget_s": 90.0,
+  "checked": 1210,
+  "count": 0,
+  "interferences": [],
+  "ms": 7331.535,
+  "pairs_candidate": 3384,
+  "pairs_cleared": 2009,
+  "pairs_excluded": 0,
+  "pairs_intersected": 1375,
+  "pairs_not_checked": 0,
+  "skipped_pairs": 0,
+  "slowest": [
+    {
+      "a": "Inverter",
+      "b": "Inverter cover",
+      "boolean_ms": 2141.629,
+      "ms": 2141.634,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "Inverter (2)",
+      "b": "Inverter cover (2)",
+      "boolean_ms": 1917.578,
+      "ms": 1917.583,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "Driver track 1",
+      "b": "Driver pan",
+      "boolean_ms": 668.539,
+      "ms": 668.542,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "Passenger track -1",
+      "b": "Passenger pan",
+      "boolean_ms": 628.724,
+      "ms": 628.727,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "Driver track -1",
+      "b": "Driver pan",
+      "boolean_ms": 608.653,
+      "ms": 608.655,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "Passenger track 1",
+      "b": "Passenger pan",
+      "boolean_ms": 603.077,
+      "ms": 603.08,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "Driver 1 cushion",
+      "b": "Driver 1 rib 0",
+      "boolean_ms": 556.157,
+      "ms": 556.16,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "Driver 1 cushion",
+      "b": "Driver 1 rib 2",
+      "boolean_ms": 540.553,
+      "ms": 540.556,
+      "tessellate_ms": 0.0
+    }
+  ],
+  "tessellate_ms": 0.0,
+  "threads": 16,
+  "truncated": false,
+  "unchecked": []
+}
