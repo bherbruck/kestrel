@@ -1,0 +1,43 @@
+weld,joint,part_a,face_a,part_b,face_b,type,nominal_leg_mm,status
+W1,LH sill,LH pillar core,9,LH side sill,0,fillet,3,built
+W2,LH sill,LH pillar core,7,LH side sill,0,fillet,3,built
+W3,LH windshield foot,LH pillar core,3,LH A upper,0,fillet,2,built
+W4,LH windshield foot,LH pillar core,3,LH A upper,2,fillet,2,built
+W5,LH cowl,LH pillar inboard,0,Cowl tie,15,fillet,2,built
+W6,LH cowl,LH pillar inboard,0,Cowl tie,11,fillet,2,built
+W7,LH header,LH roof corner,2,Windscreen header,11,fillet,2,built
+W8,LH roof rail,LH roof corner,5,LH cant rail,15,fillet,2,built
+W9,LH firewall return,LH pillar inboard,0,Dash panel,4,fillet,1.4,built
+W10,RH sill,RH pillar core,9,RH side sill,0,fillet,3,built
+W11,RH sill,RH pillar core,7,RH side sill,0,fillet,3,built
+W12,RH windshield foot,RH pillar core,3,RH A upper,0,fillet,2,built
+W13,RH windshield foot,RH pillar core,3,RH A upper,2,fillet,2,built
+W14,RH cowl,RH pillar inboard,11,Cowl tie,15,fillet,2,built
+W15,RH cowl,RH pillar inboard,11,Cowl tie,11,fillet,2,built
+W16,RH header,RH roof corner,4,Windscreen header,11,fillet,2,built
+W17,RH roof rail,RH roof corner,1,RH cant rail,11,fillet,2,built
+W18,RH firewall return,RH pillar inboard,11,Dash panel,30,fillet,1.4,built
+W19,Rib 1,Bulkhead rib 0,2,Dash panel,14,fillet,1.5,built
+W20,Rib 1,Bulkhead rib 0,8,Dash panel,14,fillet,1.5,built
+W21,Rib 2,Bulkhead rib 1,2,Dash panel,14,fillet,1.5,built
+W22,Rib 2,Bulkhead rib 1,8,Dash panel,14,fillet,1.5,built
+W23,Rib 3,Bulkhead rib 2,2,Dash panel,14,fillet,1.5,built
+W24,Rib 3,Bulkhead rib 2,8,Dash panel,14,fillet,1.5,built
+W25,Rib 4,Bulkhead rib 3,2,Dash panel,14,fillet,1.5,built
+W26,Rib 4,Bulkhead rib 3,8,Dash panel,14,fillet,1.5,built
+W27,LH B pillar,LH B pillar seam,1,LH side sill,0,fillet,1.8,built
+W28,LH B pillar,LH B pillar seam,3,LH side sill,0,fillet,1.8,built
+W29,LH C heel,LH C heel seam,1,LH side sill,0,fillet,1.8,built
+W30,LH C heel,LH C heel seam,3,LH side sill,0,fillet,1.8,built
+W31,RH B pillar,RH B pillar seam,1,RH side sill,0,fillet,1.8,built
+W32,RH B pillar,RH B pillar seam,3,RH side sill,0,fillet,1.8,built
+W33,RH C heel,RH C heel seam,1,RH side sill,0,fillet,1.8,built
+W34,RH C heel,RH C heel seam,3,RH side sill,0,fillet,1.8,built
+W35,LH Front tower,LH Front tower web 0,0,LH Front tower back,1,fillet,1.8,built
+W36,LH Front tower,LH Front tower web 1,6,LH Front tower back,1,fillet,1.8,built
+W37,LH Rear tower,LH Rear tower web 0,0,LH Rear cap foot,0,fillet,1.8,built
+W38,LH Rear tower,LH Rear tower web 1,6,LH Rear cap foot,0,fillet,1.8,built
+W39,RH Front tower,RH Front tower web 0,0,RH Front tower back,3,fillet,1.8,built
+W40,RH Front tower,RH Front tower web 1,6,RH Front tower back,3,fillet,1.8,built
+W41,RH Rear tower,RH Rear tower web 0,0,RH Rear cap foot,0,fillet,1.8,built
+W42,RH Rear tower,RH Rear tower web 1,6,RH Rear cap foot,0,fillet,1.8,built
