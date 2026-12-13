@@ -1,0 +1,2 @@
+body,rule,thickness_mm,k_factor,bend,angle_deg,direction,radius_mm,allowance_mm,length_mm,start_x_mm,start_y_mm,end_x_mm,end_y_mm,included_angle_deg
+"Valance","Concept",1.800000000,0.420000000,1,22.655232709,up,4.000000000,1.880562367,1624.000000000,124.754405511,-1624.000000000,124.754405511,0.000000000,157.344767291
