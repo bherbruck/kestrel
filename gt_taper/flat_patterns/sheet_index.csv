@@ -40,7 +40,7 @@ source,body,profile,bends,blank_size_mm
 29_rear_floor.scprt,Heel beam,heel_beam.dxf,4,"[1300.0, 76.045512361]"
 12_coachwork.scprt,Hood,hood.dxf,3,"[1614.0, 967.50297273]"
 14_lighting.scprt,Nose return,nose_return.dxf,3,"[1620.0, 379.07667467]"
-14_lighting.scprt,Rear closure,rear_closure.dxf,2,"[1940.0, 606.8741309750001]"
+14_lighting.scprt,Rear closure,rear_closure.dxf,2,"[1834.0, 606.8741309750001]"
 14_lighting.scprt,Valance,valance.dxf,1,"[1624.0, 235.847583181]"
 20_liftback.scprt,Hatch panel,hatch_panel.dxf,2,"[1544.0, 434.836958999]"
 23_bulkhead.scprt,Dash panel,dash_panel.dxf,6,"[1652.424243982, 528.0]"
