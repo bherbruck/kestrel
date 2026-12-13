@@ -1,0 +1,816 @@
+{
+  "format": "solidcraft.weld_qa",
+  "version": 1,
+  "units": {
+    "length": "mm",
+    "ndt": "percent"
+  },
+  "welds": [
+    {
+      "id": 16,
+      "number": 1,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 3.0
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 17,
+      "number": 2,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 3.0
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 18,
+      "number": 3,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 2.0
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 19,
+      "number": 4,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 2.0
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 20,
+      "number": 5,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 2.0
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 21,
+      "number": 6,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 2.0
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 22,
+      "number": 7,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 2.0
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 23,
+      "number": 8,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 2.0
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 24,
+      "number": 9,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 1.4
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 25,
+      "number": 10,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 3.0
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 26,
+      "number": 11,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 3.0
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 27,
+      "number": 12,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 2.0
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 28,
+      "number": 13,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 2.0
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 29,
+      "number": 14,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 2.0
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 30,
+      "number": 15,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 2.0
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 31,
+      "number": 16,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 2.0
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 32,
+      "number": 17,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 2.0
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 33,
+      "number": 18,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 1.4
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 34,
+      "number": 19,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 1.5
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 35,
+      "number": 20,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 1.5
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 36,
+      "number": 21,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 1.5
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 37,
+      "number": 22,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 1.5
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 38,
+      "number": 23,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 1.5
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 39,
+      "number": 24,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 1.5
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 40,
+      "number": 25,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 1.5
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    },
+    {
+      "id": 41,
+      "number": 26,
+      "label": null,
+      "weld_type": "fillet",
+      "process": null,
+      "position": null,
+      "wps": null,
+      "execution_class": null,
+      "quality": null,
+      "ndt": null,
+      "filler": null,
+      "tail_text": null,
+      "joint_length_mm": null,
+      "deposited_length_mm": null,
+      "passes": null,
+      "layer_count": null,
+      "pass_total": null,
+      "sides": [
+        {
+          "side": "arrow",
+          "size": {
+            "z": 1.5
+          },
+          "spans": null,
+          "deposited_length_mm": null
+        }
+      ],
+      "status": "built",
+      "status_reason": null
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+first_body,second_body,separation_mm,exact
+LH front upper,LH pillar core,0.0,True
+RH front upper,RH pillar core,0.0,True
+LH side sill,LH pillar core,0.0,True
+LH A upper,LH pillar core,0.0,True
+LH cant rail,LH roof corner,0.0,True
+RH side sill,RH pillar core,0.0,True
+RH A upper,RH pillar core,0.0,True
+RH cant rail,RH roof corner,0.0,True
+Windscreen header,LH roof corner,0.0,True
+Windscreen header,RH roof corner,0.0,True
+LH pillar inboard,Dash panel,0.0,True
+RH pillar inboard,Dash panel,0.0,True
+Dash wrap,Dash panel,5.366,True
+Slip sleeve,Steering doubler,9.0,True
+Slip sleeve,Dash panel,10.764,True
+LH Front well 4,LH pillar inboard,18.656,True
+LH Front well 4,LH pillar outboard,18.656,True
+LH Front well 4,LH pillar core,18.656,True
+RH Front well 4,RH pillar inboard,18.656,True
+RH Front well 4,RH pillar outboard,18.656,True
+RH Front well 4,RH pillar core,18.656,True
+RH Front well 2,RH pillar inboard,22.157,True
+LH Front well 2,LH pillar inboard,22.157,True
+LH Front well 2,LH pillar outboard,22.157,True
+LH Front well 2,LH pillar core,22.157,True
+RH Front well 2,RH pillar outboard,22.157,True
+RH Front well 2,RH pillar core,22.157,True
+LH Front well 3,LH pillar inboard,22.825,True
+LH Front well 3,LH pillar outboard,22.825,True
+RH Front well 3,RH pillar outboard,22.825,True
+RH Front well 3,RH pillar core,22.825,True
+LH Front well 3,LH pillar core,22.825,True
+RH Front well 3,RH pillar inboard,22.825,True

@@ -1,0 +1,150 @@
+part_a,part_b,plane_normal,offset_mm,nominal_face_overlap_mm2
+LH front upper,LH front bridge,Y,-730.0,593.2
+LH front upper,LH front cap link,Y,-730.0,569.2
+LH front upper,Nose tie,Y,-730.0,593.2
+LH front upper,LH pillar inboard,X,-1154.0,192.0
+LH front upper,LH pillar outboard,X,-1154.0,192.0
+LH front upper,LH pillar core,X,-1154.0,264.0
+LH rear upper,LH rear bridge,Y,-730.0,593.2
+LH rear upper,LH quarter support,X,1890.0,624.5
+LH front riser,LH front extension,Z,699.0,648.0
+LH front riser,Crash beam,Z,267.0,540.0
+LH front extension,LH front bridge,Y,-687.0,593.2
+LH rear riser,LH rear extension,Z,527.0,648.0
+LH rear riser,Crash beam (2),Z,267.0,540.0
+LH rear extension,LH rear bridge,Y,-704.0,593.2
+LH front cap foot,LH front cap upright,Z,713.0,276.0
+LH front cap upright,LH front cap link,Y,-704.0,569.2
+LH rear cap foot,LH rear cap upright,Z,713.0,276.0
+LH rear cap upright,LH rear cap link,Y,-704.0,569.2
+LH rear cap link,LH quarter support,Y,-730.0,569.2
+RH front upper,RH front bridge,Y,730.0,593.2
+RH front upper,RH front cap link,Y,730.0,569.2
+RH front upper,Nose tie,Y,730.0,593.2
+RH front upper,RH pillar inboard,X,-1154.0,192.0
+RH front upper,RH pillar outboard,X,-1154.0,192.0
+RH front upper,RH pillar core,X,-1154.0,264.0
+RH rear upper,RH rear bridge,Y,730.0,593.2
+RH rear upper,RH quarter support,X,1890.0,624.5
+RH front riser,RH front extension,Z,699.0,648.0
+RH front riser,Crash beam,Z,267.0,540.0
+RH front extension,RH front bridge,Y,687.0,593.2
+RH rear riser,RH rear extension,Z,527.0,648.0
+RH rear riser,Crash beam (2),Z,267.0,540.0
+RH rear extension,RH rear bridge,Y,704.0,593.2
+RH front cap foot,RH front cap upright,Z,713.0,276.0
+RH front cap upright,RH front cap link,Y,704.0,569.2
+RH rear cap foot,RH rear cap upright,Z,713.0,276.0
+RH rear cap upright,RH rear cap link,Y,704.0,569.2
+RH rear cap link,RH quarter support,Y,730.0,569.2
+Longeron,Crossbeam,Y,-588.0,894.4
+Longeron,Crossbeam (2),Y,-588.0,894.4
+Longeron,Pack bridge -1,Y,-588.0,886.2
+Longeron,Pack bridge 1,Y,-588.0,886.2
+Longeron,LH floor bearer,Z,270.0,74024.0
+Longeron,LH side sill,Y,-662.0,237336.0
+Longeron,Dash panel,Z,270.0,104.4
+Longeron (2),Crossbeam,Y,588.0,894.4
+Longeron (2),Crossbeam (2),Y,588.0,894.4
+Longeron (2),Pack bridge -1,Y,588.0,886.2
+Longeron (2),Pack bridge 1,Y,588.0,886.2
+Longeron (2),RH floor bearer,Z,270.0,74024.0
+Longeron (2),RH side sill,Y,662.0,237336.0
+Longeron (2),Dash panel,Z,270.0,104.4
+Crossbeam,Axle carrier,X,-800.0,675.6
+Crossbeam,Axle carrier (2),X,-800.0,675.6
+Crossbeam (2),Axle carrier (3),X,1200.0,675.6
+Crossbeam (2),Axle carrier (4),X,1200.0,675.6
+Axle carrier,Crash beam,X,-1590.0,468.0
+Axle carrier (2),Crash beam,X,-1590.0,468.0
+Axle carrier (3),Crash beam (2),X,1990.0,468.0
+Axle carrier (4),Crash beam (2),X,1990.0,468.0
+Crash beam,"Crush can (-1, -1)",X,-1660.0,392.0
+Crash beam,"Crush can (-1, 1)",X,-1660.0,392.0
+Crash beam (2),"Crush can (1, -1)",X,2060.0,392.0
+Crash beam (2),"Crush can (1, 1)",X,2060.0,392.0
+"Crush can (-1, -1)",Bumper -1,X,-2038.0,489.6
+"Pan extension (-1, -1)","Pan extension (-1, 1)",Y,0.0,792.0
+"Pan extension (-1, -1)",Pack bridge -1,Z,265.0,34800.0
+"Crush can (-1, 1)",Bumper -1,X,-2038.0,489.6
+"Pan extension (-1, 1)",Pack bridge -1,Z,265.0,34800.0
+"Crush can (1, -1)",Bumper 1,X,2486.0,489.6
+"Pan extension (1, -1)","Pan extension (1, 1)",Y,0.0,792.0
+"Pan extension (1, -1)",Pack bridge 1,Z,265.0,34800.0
+"Crush can (1, 1)",Bumper 1,X,2486.0,489.6
+"Pan extension (1, 1)",Pack bridge 1,Z,265.0,34800.0
+LH side sill,LH B lower,Z,270.0,708.0
+LH side sill,LH C lower,Z,270.0,744.0
+LH side sill,LH pillar inboard,Z,270.0,444.0
+LH side sill,LH pillar outboard,Z,270.0,444.0
+LH side sill,LH pillar core,Z,270.0,6512.0
+LH side sill,Dash panel,Z,270.0,204.2
+LH B lower,LH B upper,Z,904.0,708.0
+LH C lower,LH quarter support,Z,889.0,240.0
+LH C lower,LH rear haunch web 0,X,1141.0,1392.0
+LH C lower,LH rear haunch web 1,X,1141.0,1392.0
+LH quarter support,LH C upper,Z,953.0,716.0
+LH quarter support,LH rear haunch web 0,Z,889.0,2396.0
+LH quarter support,LH rear haunch web 1,Z,889.0,2396.0
+LH quarter support,LH quarter link,Y,-730.0,324.0
+LH A upper,LH cant rail,Z,1268.0,1336.0
+LH A upper,LH pillar inboard,Z,862.0,396.0
+LH A upper,LH pillar outboard,Z,862.0,396.0
+LH A upper,LH pillar core,Z,862.0,1864.0
+LH B upper,LH cant rail,Z,1268.0,240.0
+LH C upper,LH cant rail,Z,1268.0,716.0
+LH cant rail,Windscreen header,Y,-608.0,240.0
+LH cant rail,Roof bow,Y,-608.0,240.0
+LH cant rail,Backlight header,Y,-608.0,240.0
+LH cant rail,LH roof corner,Y,-608.0,6560.0
+RH side sill,RH B lower,Z,270.0,708.0
+RH side sill,RH C lower,Z,270.0,744.0
+RH side sill,RH pillar inboard,Z,270.0,444.0
+RH side sill,RH pillar outboard,Z,270.0,444.0
+RH side sill,RH pillar core,Z,270.0,6512.0
+RH side sill,Dash panel,Z,270.0,204.2
+RH B lower,RH B upper,Z,904.0,708.0
+RH C lower,RH quarter support,Z,889.0,240.0
+RH C lower,RH rear haunch web 0,X,1141.0,1392.0
+RH C lower,RH rear haunch web 1,X,1141.0,1392.0
+RH quarter support,RH C upper,Z,953.0,716.0
+RH quarter support,RH rear haunch web 0,Z,889.0,2396.0
+RH quarter support,RH rear haunch web 1,Z,889.0,2396.0
+RH quarter support,RH quarter link,Y,730.0,324.0
+RH A upper,RH cant rail,Z,1268.0,1336.0
+RH A upper,RH pillar inboard,Z,862.0,396.0
+RH A upper,RH pillar outboard,Z,862.0,396.0
+RH A upper,RH pillar core,Z,862.0,1864.0
+RH B upper,RH cant rail,Z,1268.0,240.0
+RH C upper,RH cant rail,Z,1268.0,716.0
+RH cant rail,Windscreen header,Y,608.0,240.0
+RH cant rail,Roof bow,Y,608.0,240.0
+RH cant rail,Backlight header,Y,608.0,240.0
+RH cant rail,RH roof corner,Y,608.0,6560.0
+Windscreen header,LH roof corner,X,146.0,7120.0
+Windscreen header,RH roof corner,X,146.0,7120.0
+Cowl tie,LH pillar inboard,Y,-730.0,773.2
+Cowl tie,RH pillar inboard,Y,730.0,773.2
+Cowl tie,Cowl shelf,Z,798.0,48180.0
+LH cargo drop,LH quarter link,Y,-704.0,773.2
+LH cargo drop,Cargo tie,Y,-650.0,773.2
+RH cargo drop,RH quarter link,Y,704.0,773.2
+RH cargo drop,Cargo tie,Y,650.0,773.2
+LH pillar inboard,LH pillar core,Y,-733.0,9516.2
+LH pillar inboard,Dash panel,Y,-730.0,28089.6
+LH pillar inboard,Cowl shelf,Y,-730.0,416.0
+LH pillar outboard,LH pillar core,Y,-777.0,9516.2
+LH roof sole,LH roof corner,Z,1271.0,2356.6
+LH roof cover,LH roof corner,Z,1315.0,2356.6
+RH pillar inboard,RH pillar core,Y,733.0,9516.2
+RH pillar inboard,Dash panel,Y,730.0,28089.6
+RH pillar inboard,Cowl shelf,Y,730.0,416.0
+RH pillar outboard,RH pillar core,Y,777.0,9516.2
+RH roof sole,RH roof corner,Z,1271.0,2356.6
+RH roof cover,RH roof corner,Z,1315.0,2356.6
+Dash panel,Cowl shelf,X,-798.0,2704.8
+Dash panel,Bulkhead rib 0,X,-798.0,18800.0
+Dash panel,Bulkhead rib 1,X,-798.0,18800.0
+Dash panel,Bulkhead rib 2,X,-798.0,18800.0
+Dash panel,Bulkhead rib 3,X,-798.0,18800.0
+Dash panel,Steering doubler,X,-798.0,4767.5
