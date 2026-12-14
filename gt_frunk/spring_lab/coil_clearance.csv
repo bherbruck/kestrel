@@ -1,0 +1,4 @@
+stroke_mm,pairs,checked,pruned,unchecked,wire_a,wire_b,min_nonadjacent_mm
+-22,105,27,78,0,Coil arc (2),Coil arc (4),19.849251
+0,105,27,78,0,Coil arc (7),Coil arc (9),17.247497
+22,105,39,66,0,Coil arc (7),Coil arc (9),14.621154

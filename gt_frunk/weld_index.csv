@@ -1,0 +1,95 @@
+weld,joint,part_a,face_a,part_b,face_b,type,nominal_leg_mm,status
+W1,LH sill,LH pillar core,9,LH side sill,0,fillet,3,built
+W2,LH sill,LH pillar core,7,LH side sill,0,fillet,3,built
+W3,LH windshield foot,LH pillar core,3,LH A upper,0,fillet,2,built
+W4,LH windshield foot,LH pillar core,3,LH A upper,2,fillet,2,built
+W5,LH cowl,LH pillar inboard,0,Cowl tie,15,fillet,2,built
+W6,LH cowl,LH pillar inboard,0,Cowl tie,11,fillet,2,built
+W7,LH header,LH roof corner,2,Windscreen header,11,fillet,2,built
+W8,LH roof rail,LH roof corner,5,LH cant rail,15,fillet,2,built
+W9,LH firewall return,LH pillar inboard,0,Dash panel,4,fillet,1.4,built
+W10,RH sill,RH pillar core,9,RH side sill,0,fillet,3,built
+W11,RH sill,RH pillar core,7,RH side sill,0,fillet,3,built
+W12,RH windshield foot,RH pillar core,3,RH A upper,0,fillet,2,built
+W13,RH windshield foot,RH pillar core,3,RH A upper,2,fillet,2,built
+W14,RH cowl,RH pillar inboard,11,Cowl tie,15,fillet,2,built
+W15,RH cowl,RH pillar inboard,11,Cowl tie,11,fillet,2,built
+W16,RH header,RH roof corner,4,Windscreen header,11,fillet,2,built
+W17,RH roof rail,RH roof corner,1,RH cant rail,11,fillet,2,built
+W18,RH firewall return,RH pillar inboard,11,Dash panel,30,fillet,1.4,built
+W19,Rib 1,Bulkhead rib 0,2,Dash panel,14,fillet,1.5,built
+W20,Rib 1,Bulkhead rib 0,8,Dash panel,14,fillet,1.5,built
+W21,Rib 2,Bulkhead rib 1,2,Dash panel,14,fillet,1.5,built
+W22,Rib 2,Bulkhead rib 1,8,Dash panel,14,fillet,1.5,built
+W23,Rib 3,Bulkhead rib 2,2,Dash panel,14,fillet,1.5,built
+W24,Rib 3,Bulkhead rib 2,8,Dash panel,14,fillet,1.5,built
+W25,Rib 4,Bulkhead rib 3,2,Dash panel,14,fillet,1.5,built
+W26,Rib 4,Bulkhead rib 3,8,Dash panel,14,fillet,1.5,built
+W27,LH B pillar,LH B pillar seam,1,LH side sill,0,fillet,1.8,built
+W28,LH B pillar,LH B pillar seam,3,LH side sill,0,fillet,1.8,built
+W29,LH C heel,LH C heel seam,1,LH side sill,0,fillet,1.8,built
+W30,LH C heel,LH C heel seam,3,LH side sill,0,fillet,1.8,built
+W31,RH B pillar,RH B pillar seam,1,RH side sill,0,fillet,1.8,built
+W32,RH B pillar,RH B pillar seam,3,RH side sill,0,fillet,1.8,built
+W33,RH C heel,RH C heel seam,1,RH side sill,0,fillet,1.8,built
+W34,RH C heel,RH C heel seam,3,RH side sill,0,fillet,1.8,built
+W35,LH Front tower,LH Front tower web 0,0,LH Front tower back,1,fillet,1.8,built
+W36,LH Front tower,LH Front tower web 1,6,LH Front tower back,1,fillet,1.8,built
+W37,LH Rear tower,LH Rear tower web 0,0,LH Rear cap foot,0,fillet,1.8,built
+W38,LH Rear tower,LH Rear tower web 1,6,LH Rear cap foot,0,fillet,1.8,built
+W39,RH Front tower,RH Front tower web 0,0,RH Front tower back,3,fillet,1.8,built
+W40,RH Front tower,RH Front tower web 1,6,RH Front tower back,3,fillet,1.8,built
+W41,RH Rear tower,RH Rear tower web 0,0,RH Rear cap foot,0,fillet,1.8,built
+W42,RH Rear tower,RH Rear tower web 1,6,RH Rear cap foot,0,fillet,1.8,built
+W43,LH bridge upper lip,LH quarter bridge,4,LH Rear wing,0,fillet,1.4,built
+W44,LH bridge lower lip,LH quarter bridge,20,LH Rear wing,0,fillet,1.4,built
+W45,LH heel skin,LH heel post,4,LH Rear wing,0,fillet,1.4,built
+W46,LH pillar heel,LH heel post,12,LH C heel outer,7,fillet,1.4,built
+W47,LH post to foot,LH heel post,6,LH heel sole,0,fillet,1.4,built
+W48,LH rocker foot,LH heel sole,4,LH side sill,0,fillet,1.4,built
+W49,LH tail skin,LH tail post,4,LH Rear wing,0,fillet,1.4,built
+W50,LH tail to apron,LH tail post,12,LH Rear apron,18,fillet,1.4,built
+W51,LH arch crown,LH Rear wheel tub,13,LH Rear wing,0,fillet,1.4,built
+W52,LH tub to apron,LH Rear wheel tub,13,LH Rear apron,18,fillet,1.4,built
+W53,LH ring to inner rail,LH quarter flange 1200,0,LH quarter outer,10,fillet,1.4,built
+W54,LH ring to quarter,LH quarter flange 1200,0,LH Rear wing,0,fillet,1.4,built
+W55,LH bridge end,LH quarter bridge,6,LH quarter flange 1200,4,fillet,1.4,built
+W56,LH ring to inner rail,LH quarter flange 1871,0,LH quarter outer,10,fillet,1.4,built
+W57,LH ring to quarter,LH quarter flange 1871,0,LH Rear wing,0,fillet,1.4,built
+W58,LH bridge end,LH quarter bridge,6,LH quarter flange 1871,2,fillet,1.4,built
+W59,LH diaphragm 1380,LH bridge diaphragm 1380,2,LH quarter bridge,5,fillet,1.4,built
+W60,LH diaphragm 1380,LH bridge diaphragm 1380,2,LH quarter bridge,13,fillet,1.4,built
+W61,LH diaphragm 1660,LH bridge diaphragm 1660,2,LH quarter bridge,5,fillet,1.4,built
+W62,LH diaphragm 1660,LH bridge diaphragm 1660,2,LH quarter bridge,13,fillet,1.4,built
+W63,LH sail anchorage,LH sail rib 1430,3,LH waist outer,5,fillet,1.4,built
+W64,LH sail to skin,LH sail rib 1430,6,LH Rear wing,0,fillet,1.4,built
+W65,LH sail anchorage,LH sail rib 1790,3,LH waist outer,5,fillet,1.4,built
+W66,LH sail to skin,LH sail rib 1790,6,LH Rear wing,0,fillet,1.4,built
+W67,RH bridge upper lip,RH quarter bridge,20,RH Rear wing,16,fillet,1.4,built
+W68,RH bridge lower lip,RH quarter bridge,4,RH Rear wing,16,fillet,1.4,built
+W69,RH heel skin,RH heel post,12,RH Rear wing,16,fillet,1.4,built
+W70,RH pillar heel,RH heel post,4,RH C heel outer,0,fillet,1.4,built
+W71,RH post to foot,RH heel post,6,RH heel sole,0,fillet,1.4,built
+W72,RH rocker foot,RH heel sole,2,RH side sill,0,fillet,1.4,built
+W73,RH tail skin,RH tail post,12,RH Rear wing,16,fillet,1.4,built
+W74,RH tail to apron,RH tail post,4,RH Rear apron,0,fillet,1.4,built
+W75,RH arch crown,RH Rear wheel tub,13,RH Rear wing,16,fillet,1.4,built
+W76,RH tub to apron,RH Rear wheel tub,13,RH Rear apron,0,fillet,1.4,built
+W77,RH ring to inner rail,RH quarter flange 1200,0,RH quarter outer,0,fillet,1.4,built
+W78,RH ring to quarter,RH quarter flange 1200,0,RH Rear wing,16,fillet,1.4,built
+W79,RH bridge end,RH quarter bridge,14,RH quarter flange 1200,4,fillet,1.4,built
+W80,RH ring to inner rail,RH quarter flange 1871,0,RH quarter outer,0,fillet,1.4,built
+W81,RH ring to quarter,RH quarter flange 1871,0,RH Rear wing,16,fillet,1.4,built
+W82,RH bridge end,RH quarter bridge,14,RH quarter flange 1871,2,fillet,1.4,built
+W83,RH diaphragm 1380,RH bridge diaphragm 1380,2,RH quarter bridge,13,fillet,1.4,built
+W84,RH diaphragm 1380,RH bridge diaphragm 1380,2,RH quarter bridge,5,fillet,1.4,built
+W85,RH diaphragm 1660,RH bridge diaphragm 1660,2,RH quarter bridge,13,fillet,1.4,built
+W86,RH diaphragm 1660,RH bridge diaphragm 1660,2,RH quarter bridge,5,fillet,1.4,built
+W87,RH sail anchorage,RH sail rib 1430,3,RH waist outer,0,fillet,1.4,built
+W88,RH sail to skin,RH sail rib 1430,6,RH Rear wing,16,fillet,1.4,built
+W89,RH sail anchorage,RH sail rib 1790,3,RH waist outer,0,fillet,1.4,built
+W90,RH sail to skin,RH sail rib 1790,6,RH Rear wing,16,fillet,1.4,built
+W91,LH A post foot to extension,LH A post foot,3,LH sill extension,0,fillet,1.4,built
+W92,LH B post foot to extension,LH B post foot,3,LH sill extension,0,fillet,1.4,built
+W93,RH A post foot to extension,RH A post foot,1,RH sill extension,25,fillet,1.4,built
+W94,RH B post foot to extension,RH B post foot,1,RH sill extension,25,fillet,1.4,built

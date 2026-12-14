@@ -14,4 +14,6 @@ The gt_active revision adds the welded quarter reinforcements, independent four-
 
 The folded side checkpoint is gt_crease/kestrel_gt_crease.scasm. It has a continuous folded side, a 28.59 degree upper slope, inclined hinges and a separate bare structure in active_body.scasm. The short movie in views/structure_motion.mp4 shows the latest design work. The longer views/kestrel_evolution.mp4 starts at the original platform. Both follow saved milestones.
 
-The current car is gt_nose/kestrel_gt_nose.scasm. This revision starts the plan taper at the B-pillars, carries the 45 degree returns through the headlamps and bumper and lifts the chin. Open gt_nose/active_corner.scasm and play Steer and bump for the new wheel ends. The folder views includes the native SolidCraft renders and motion clip for the next time-lapse edit.
+The lifted front checkpoint is gt_nose/kestrel_gt_nose.scasm. This revision starts the plan taper at the B-pillars, carries the 45 degree returns through the headlamps and bumper and lifts the chin. Open gt_nose/active_corner.scasm and play Steer and bump for the new wheel ends. The folder views includes the native SolidCraft renders and motion clip for the next time-lapse edit.
+
+The current car is gt_frunk/kestrel_gt_frunk.scasm. The Frunk and All open studies now move the front lid. This revision adds the outboard structure, 94 welded joints in the bare body and single-blank shoulders above the front arches. The views directory contains the opening sequences and frame views for the time-lapse.

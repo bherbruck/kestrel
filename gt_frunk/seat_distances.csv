@@ -1,0 +1,20 @@
+part_a,part_b,distance_mm,exact
+Knuckle,Upper stud,0.0,True
+Knuckle,Upper washer,0.0,True
+Knuckle,Upper caliper bolt,0.0,True
+Knuckle,Lower stud,0.0,True
+Knuckle,Outer race,0.0,True
+Knuckle,Seat retainer,0.0,True
+Knuckle,Steering lever,0.0,True
+Knuckle,Lever bolt 14 (3),0.0,True
+Lower washer,Lower locknut,0.0,True
+Inner race,Hub spindle,0.0,True
+Inner race,FL outboard,0.0,True
+Pylon -1 (3),Anchor,0.0,True
+Knuckle (3),Toe lever,0.0,True
+Inner race,Bearing ball 0,0.04,True
+Outer race,Bearing ball 0,0.04002,True
+Upper socket,Upper stud,0.1,True
+Lower cup,Lower stud,0.1,True
+Lower socket,Lower stud,0.1,True
+Upper cup,Upper stud,0.1,True
