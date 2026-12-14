@@ -1,0 +1,17 @@
+angle_deg,a,b,gap_mm
+0,LH Top rail,LH Quarter seal,0.0
+0,RH Top rail,RH Quarter seal,0.0
+0,LH Top rail,LH Rear outer,0.4473122573018511
+0,LH Quarter seal,LH Rear outer,0.4473122573021143
+0,RH Top rail,RH Rear outer,0.4473122573023481
+0,RH Quarter seal,RH Rear outer,0.4473122573023481
+0,RH deck border,RH Top rail,2.4946958983568566
+0,LH deck border,LH Top rail,2.494696544169394
+0,LH Quarter seal,RL rear lite,3.909068777386727
+0,RH Quarter seal,RR rear lite,3.9090690867767512
+0,Blade roof,RH Top rail,3.9838960537006076
+0,Blade roof,LH Top rail,3.983896053700634
+0,LH Top rail,FL front lite,5.681803653425671
+0,RH Top rail,FR front lite,5.681803872914622
+0,RH Top rail,RR rear lite,5.790813676791066
+0,LH Top rail,RL rear lite,5.790814289451761
