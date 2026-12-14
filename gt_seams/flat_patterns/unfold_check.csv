@@ -1,0 +1,78 @@
+source,body,reopened,bends,size_match,files_present
+01_underfloor.scprt,LH pack rail trough,True,2,True,True
+01_underfloor.scprt,RH pack rail trough,True,2,True,True
+01_underfloor.scprt,Fore bulkhead beam,True,2,True,True
+01_underfloor.scprt,Aft bulkhead beam,True,2,True,True
+13_canopy.scprt,LH deck border,True,0,True,True
+13_canopy.scprt,RH deck border,True,0,True,True
+14_lighting.scprt,Valance,True,2,True,True
+14_lighting.scprt,Rear closure,True,2,True,True
+14_lighting.scprt,Front fascia,True,2,True,True
+14_lighting.scprt,LH bumper wrap,True,1,True,True
+14_lighting.scprt,LH tail bridge,True,0,True,True
+14_lighting.scprt,RH bumper wrap,True,1,True,True
+14_lighting.scprt,RH tail bridge,True,0,True,True
+17_sill.scprt,Rocker,True,2,True,True
+18_fl_door.scprt,FL door,True,1,True,True
+18_fr_door.scprt,FR door,True,1,True,True
+18_rl_door.scprt,RL door,True,1,True,True
+18_rr_door.scprt,RR door,True,1,True,True
+19_passenger_cell.scprt,LH roof drip,True,1,True,True
+19_passenger_cell.scprt,RH roof drip,True,1,True,True
+19_passenger_cell.scprt,Head bow 1,True,4,True,True
+19_passenger_cell.scprt,Head bow 2,True,4,True,True
+19_passenger_cell.scprt,Head bow 3,True,4,True,True
+20_liftback.scprt,Hatch panel,True,2,True,True
+21_upper_rails.scprt,LH Front wheel tub,True,6,True,True
+21_upper_rails.scprt,LH Front cap foot trough,True,2,True,True
+21_upper_rails.scprt,LH Rear wheel tub,True,6,True,True
+21_upper_rails.scprt,LH Rear cap foot trough,True,2,True,True
+21_upper_rails.scprt,RH Front wheel tub,True,6,True,True
+21_upper_rails.scprt,RH Front cap foot trough,True,2,True,True
+21_upper_rails.scprt,RH Rear wheel tub,True,6,True,True
+21_upper_rails.scprt,RH Rear cap foot trough,True,2,True,True
+21_upper_rails.scprt,Boot bow 1,True,4,True,True
+21_upper_rails.scprt,Boot bow 2,True,4,True,True
+21_upper_rails.scprt,Boot bow 3,True,4,True,True
+23_bulkhead.scprt,Dash panel,True,6,True,True
+24_rockers.scprt,LH side sill trough,True,2,True,True
+24_rockers.scprt,LH rocker web,True,6,True,True
+24_rockers.scprt,RH side sill trough,True,2,True,True
+24_rockers.scprt,RH rocker web,True,6,True,True
+25_floor.scprt,LH floor return,True,1,True,True
+25_floor.scprt,LH seat runner trough,True,2,True,True
+25_floor.scprt,RH floor return,True,1,True,True
+25_floor.scprt,RH seat runner trough,True,2,True,True
+25_floor.scprt,Floor bow 1,True,4,True,True
+25_floor.scprt,Floor bow 2,True,4,True,True
+25_floor.scprt,Floor bow 3,True,4,True,True
+25_floor.scprt,Floor bow 4,True,4,True,True
+25_floor.scprt,Floor bow 5,True,4,True,True
+25_floor.scprt,Floor bow 6,True,4,True,True
+25_floor.scprt,Floor bow 7,True,4,True,True
+25_floor.scprt,Floor bow 8,True,4,True,True
+25_floor.scprt,Floor bow 9,True,4,True,True
+28_impact_rails.scprt,LH Front can trough,True,2,True,True
+28_impact_rails.scprt,RH Front can trough,True,2,True,True
+28_impact_rails.scprt,LH Rear can trough,True,2,True,True
+28_impact_rails.scprt,RH Rear can trough,True,2,True,True
+29_rear_floor.scprt,Heel board,True,2,True,True
+29_rear_floor.scprt,Heel beam,True,4,True,True
+30_quarters.scprt,LH heel post,True,2,True,True
+30_quarters.scprt,LH quarter bridge,True,4,True,True
+30_quarters.scprt,LH tail post,True,2,True,True
+30_quarters.scprt,RH heel post,True,2,True,True
+30_quarters.scprt,RH quarter bridge,True,4,True,True
+30_quarters.scprt,RH tail post,True,2,True,True
+31_fenders.scprt,LH Front wing,True,1,True,True
+31_fenders.scprt,LH shoulder,True,3,True,True
+31_fenders.scprt,RH Front wing,True,1,True,True
+31_fenders.scprt,RH shoulder,True,3,True,True
+31_fenders.scprt,LH brow,True,1,True,True
+31_fenders.scprt,RH brow,True,1,True,True
+32_shoulder_returns.scprt,LH Rear outer,True,1,True,True
+32_shoulder_returns.scprt,RH Rear outer,True,1,True,True
+39_perimeter.scprt,LH sill extension,True,6,True,True
+39_perimeter.scprt,RH sill extension,True,6,True,True
+40_hood.scprt,Hood,True,3,True,True
+41_frunk.scprt,Radiator cover,True,1,True,True

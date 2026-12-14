@@ -16,4 +16,6 @@ The folded side checkpoint is gt_crease/kestrel_gt_crease.scasm. It has a contin
 
 The lifted front checkpoint is gt_nose/kestrel_gt_nose.scasm. This revision starts the plan taper at the B-pillars, carries the 45 degree returns through the headlamps and bumper and lifts the chin. Open gt_nose/active_corner.scasm and play Steer and bump for the new wheel ends. The folder views includes the native SolidCraft renders and motion clip for the next time-lapse edit.
 
-The current car is gt_frunk/kestrel_gt_frunk.scasm. The Frunk and All open studies now move the front lid. This revision adds the outboard structure, 94 welded joints in the bare body and single-blank shoulders above the front arches. The views directory contains the opening sequences and frame views for the time-lapse.
+The front luggage checkpoint is gt_frunk/kestrel_gt_frunk.scasm. The Frunk and All open studies now move the front lid. This revision adds the outboard structure, 94 welded joints in the bare body and single-blank shoulders above the front arches. The views directory contains the opening sequences and frame views for the time-lapse.
+
+The current car is gt_seams/kestrel_gt_seams.scasm. This checkpoint records closer door seams, the new liftback axis, a folded one-piece front fascia, revised hinge hardware and 77 verified flat patterns. The views folder includes the six closures moving together.

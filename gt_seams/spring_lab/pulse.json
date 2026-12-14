@@ -1,0 +1,55 @@
+{
+  "commands": [
+    {
+      "command": "motion.simulate",
+      "params": {
+        "duration": 0.45,
+        "step": 0.0005,
+        "output_interval": 0.002,
+        "gravity": [
+          0,
+          0,
+          0
+        ],
+        "forces": [
+          {
+            "type": "joint_spring",
+            "joint": "Stroke",
+            "stiffness": 30,
+            "damping": 0.14,
+            "rest": 0
+          },
+          {
+            "type": "motor",
+            "joint": "Stroke",
+            "effort": {
+              "type": "table",
+              "points": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0.04,
+                  250
+                ],
+                [
+                  0.17,
+                  250
+                ],
+                [
+                  0.19,
+                  0
+                ],
+                [
+                  0.45,
+                  0
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

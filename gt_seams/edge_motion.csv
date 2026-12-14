@@ -1,0 +1,650 @@
+mode,angle_deg,a,b,minimum_mm,exact
+together,0,LH hinge 1 cheek,Backlight,1.41969,True
+together,0,LH Rear outer,RL door,4.4,True
+together,0,FL door,RL door,5.21812,True
+together,0,LH Front wing,FL door,5.65,True
+together,0,LH hinge 1 bracket,Backlight,7.87881,True
+together,0,Blade roof,Backlight,7.99732,True
+together,0,LH roof drip,Backlight,8.5437,True
+together,0,LH cant rail,Backlight,10.26725,True
+together,0,LH sill extension,FL door,12.22322,True
+together,0,LH sill extension,RL door,26.63278,True
+together,1,LH hinge 1 cheek,Backlight,1.41969,True
+together,1,LH Front wing,FL door,5.45287,True
+together,1,LH hinge 1 bracket,Backlight,7.76013,True
+together,1,Blade roof,Backlight,7.85603,True
+together,1,LH roof drip,Backlight,8.51955,True
+together,1,LH cant rail,Backlight,10.25189,True
+together,1,LH Rear outer,RL door,10.63308,True
+together,1,LH sill extension,FL door,12.11619,True
+together,1,FL door,RL door,14.20899,True
+together,1,LH sill extension,RL door,26.387,True
+together,2,LH hinge 1 cheek,Backlight,1.41969,True
+together,2,LH Front wing,FL door,5.2589,True
+together,2,LH hinge 1 bracket,Backlight,7.64149,True
+together,2,Blade roof,Backlight,7.71559,True
+together,2,LH roof drip,Backlight,8.49521,True
+together,2,LH cant rail,Backlight,10.23582,True
+together,2,LH sill extension,FL door,12.0062,True
+together,2,LH Rear outer,RL door,22.12854,True
+together,2,LH sill extension,RL door,26.13842,True
+together,2,FL door,RL door,28.5707,True
+together,3,LH hinge 1 cheek,Backlight,1.41969,True
+together,3,LH Front wing,FL door,5.06817,True
+together,3,LH hinge 1 bracket,Backlight,7.52295,True
+together,3,Blade roof,Backlight,7.57016,True
+together,3,LH roof drip,Backlight,8.47069,True
+together,3,LH cant rail,Backlight,10.21905,True
+together,3,LH sill extension,FL door,11.89329,True
+together,3,LH sill extension,RL door,25.88711,True
+together,3,LH Rear outer,RL door,33.9406,True
+together,3,FL door,RL door,43.28307,True
+together,4,LH hinge 1 cheek,Backlight,1.41969,True
+together,4,LH Front wing,FL door,4.88073,True
+together,4,LH hinge 1 bracket,Backlight,7.40452,True
+together,4,Blade roof,Backlight,7.41979,True
+together,4,LH roof drip,Backlight,8.44601,True
+together,4,LH cant rail,Backlight,10.20157,True
+together,4,LH sill extension,FL door,11.7775,True
+together,4,LH sill extension,RL door,25.63314,True
+together,4,LH Rear outer,RL door,45.81276,True
+together,4,FL door,RL door,58.08007,True
+together,5,LH hinge 1 cheek,Backlight,1.41969,True
+together,5,LH Front wing,FL door,4.69663,True
+together,5,Blade roof,Backlight,7.26451,True
+together,5,LH hinge 1 bracket,Backlight,7.28625,True
+together,5,LH roof drip,Backlight,8.42117,True
+together,5,LH cant rail,Backlight,10.1834,True
+together,5,LH sill extension,FL door,11.65887,True
+together,5,LH sill extension,RL door,25.37659,True
+together,5,LH Rear outer,RL door,57.67319,True
+together,5,FL door,RL door,72.91039,True
+together,6,LH hinge 1 cheek,Backlight,1.41969,True
+together,6,LH Front wing,FL door,4.51593,True
+together,6,Blade roof,Backlight,7.10438,True
+together,6,LH hinge 1 bracket,Backlight,7.16817,True
+together,6,LH roof drip,Backlight,8.39618,True
+together,6,LH cant rail,Backlight,10.16454,True
+together,6,LH sill extension,FL door,11.53743,True
+together,6,LH sill extension,RL door,25.11754,True
+together,6,LH Rear outer,RL door,69.51587,True
+together,6,FL door,RL door,87.75752,True
+together,7,LH hinge 1 cheek,Backlight,1.41969,True
+together,7,LH Front wing,FL door,4.33869,True
+together,7,Blade roof,Backlight,6.93943,True
+together,7,LH hinge 1 bracket,Backlight,7.05032,True
+together,7,LH roof drip,Backlight,8.37104,True
+together,7,LH cant rail,Backlight,10.14499,True
+together,7,LH sill extension,FL door,11.41323,True
+together,7,LH sill extension,RL door,24.85607,True
+together,7,LH Rear outer,RL door,81.34043,True
+together,7,FL door,RL door,102.59588,True
+together,8,LH hinge 1 cheek,Backlight,1.41969,True
+together,8,LH Front wing,FL door,4.16496,True
+together,8,Blade roof,Backlight,6.76973,True
+together,8,LH hinge 1 bracket,Backlight,6.93274,True
+together,8,LH roof drip,Backlight,8.34576,True
+together,8,LH cant rail,Backlight,10.12477,True
+together,8,LH sill extension,FL door,11.2863,True
+together,8,LH sill extension,RL door,24.59225,True
+together,8,LH Rear outer,RL door,93.14647,True
+together,8,FL door,RL door,117.4022,True
+together,9,LH hinge 1 cheek,Backlight,1.41969,True
+together,9,LH Front wing,FL door,3.99479,True
+together,9,Blade roof,Backlight,6.59532,True
+together,9,LH hinge 1 bracket,Backlight,6.81546,True
+together,9,LH roof drip,Backlight,8.32035,True
+together,9,LH cant rail,Backlight,10.10388,True
+together,9,LH sill extension,FL door,11.15669,True
+together,9,LH sill extension,RL door,24.32618,True
+together,9,LH Rear outer,RL door,104.93359,True
+together,9,FL door,RL door,132.17197,True
+together,10,LH hinge 1 cheek,Backlight,1.41969,True
+together,10,LH Front wing,FL door,3.83104,True
+together,10,Blade roof,Backlight,6.41626,True
+together,10,LH hinge 1 bracket,Backlight,6.69851,True
+together,10,LH roof drip,Backlight,8.29482,True
+together,10,LH cant rail,Backlight,10.08232,True
+together,10,LH sill extension,FL door,11.02444,True
+together,10,LH sill extension,RL door,24.05793,True
+together,10,LH Rear outer,RL door,116.70131,True
+together,10,FL door,RL door,146.90071,True
+together,11,LH hinge 1 cheek,Backlight,1.41969,True
+together,11,LH Front wing,FL door,3.68279,True
+together,11,Blade roof,Backlight,6.2326,True
+together,11,LH hinge 1 bracket,Backlight,6.58194,True
+together,11,LH roof drip,Backlight,8.26918,True
+together,11,LH cant rail,Backlight,10.0601,True
+together,11,LH sill extension,FL door,10.8896,True
+together,11,LH sill extension,RL door,23.78758,True
+together,11,LH Rear outer,RL door,128.44914,True
+together,11,FL door,RL door,161.58391,True
+together,12,LH hinge 1 cheek,Backlight,1.41969,True
+together,12,LH Front wing,FL door,3.55256,True
+together,12,Blade roof,Backlight,6.04439,True
+together,12,LH hinge 1 bracket,Backlight,6.46577,True
+together,12,LH roof drip,Backlight,8.24343,True
+together,12,LH cant rail,Backlight,10.03723,True
+together,12,LH sill extension,FL door,10.7522,True
+together,12,LH sill extension,RL door,23.51521,True
+together,12,LH Rear outer,RL door,140.17653,True
+together,12,FL door,RL door,176.30469,True
+together,13,LH hinge 1 cheek,Backlight,1.41969,True
+together,13,LH Front wing,FL door,3.44246,True
+together,13,Blade roof,Backlight,5.8517,True
+together,13,LH hinge 1 bracket,Backlight,6.35005,True
+together,13,LH roof drip,Backlight,8.21758,True
+together,13,LH cant rail,Backlight,10.01371,True
+together,13,LH sill extension,FL door,10.61229,True
+together,13,LH sill extension,RL door,23.24091,True
+together,13,LH Rear outer,RL door,151.88287,True
+together,13,FL door,RL door,191.40034,True
+together,14,LH hinge 1 cheek,Backlight,1.41969,True
+together,14,LH Front wing,FL door,3.3545,True
+together,14,Blade roof,Backlight,5.65458,True
+together,14,LH hinge 1 bracket,Backlight,6.2348,True
+together,14,LH roof drip,Backlight,8.19164,True
+together,14,LH cant rail,Backlight,9.98956,True
+together,14,LH sill extension,FL door,10.46992,True
+together,14,LH sill extension,RL door,22.96476,True
+together,14,LH Rear outer,RL door,163.56753,True
+together,14,FL door,RL door,206.81192,True
+together,15,LH hinge 1 cheek,Backlight,1.41969,True
+together,15,LH Front wing,FL door,3.29048,True
+together,15,Blade roof,Backlight,5.42001,True
+together,15,LH hinge 1 bracket,Backlight,6.12007,True
+together,15,LH roof drip,Backlight,8.16562,True
+together,15,LH cant rail,Backlight,9.96478,True
+together,15,LH sill extension,FL door,10.32514,True
+together,15,LH sill extension,RL door,22.68684,True
+together,15,LH Rear outer,RL door,175.22978,True
+together,15,FL door,RL door,222.45543,True
+together,16,LH hinge 1 cheek,Backlight,1.41969,True
+together,16,LH Front wing,FL door,3.25184,True
+together,16,Blade roof,Backlight,5.18064,True
+together,16,LH hinge 1 bracket,Backlight,6.00589,True
+together,16,LH roof drip,Backlight,8.13953,True
+together,16,LH cant rail,Backlight,9.93937,True
+together,16,LH sill extension,FL door,10.17799,True
+together,16,LH sill extension,RL door,22.40724,True
+together,16,LH Rear outer,RL door,186.86886,True
+together,16,FL door,RL door,238.26609,True
+together,17,LH hinge 1 cheek,Backlight,1.41969,True
+together,17,LH Front wing,FL door,3.22673,True
+together,17,Blade roof,Backlight,4.94406,True
+together,17,LH hinge 1 bracket,Backlight,5.88299,True
+together,17,LH roof drip,Backlight,8.08299,True
+together,17,LH cant rail,Backlight,9.88299,True
+together,17,LH sill extension,FL door,10.02853,True
+together,17,LH sill extension,RL door,22.12605,True
+together,17,LH Rear outer,RL door,198.48392,True
+together,17,FL door,RL door,254.19313,True
+together,18,LH hinge 1 cheek,Backlight,1.41969,True
+together,18,LH Front wing,FL door,3.20678,True
+together,18,Blade roof,Backlight,4.71032,True
+together,18,LH hinge 1 bracket,Backlight,5.72968,True
+together,18,LH roof drip,Backlight,7.92968,True
+together,18,LH cant rail,Backlight,9.72968,True
+together,18,LH sill extension,FL door,9.87679,True
+together,18,LH sill extension,RL door,21.84335,True
+together,18,LH Rear outer,RL door,210.09091,True
+together,18,FL door,RL door,270.1961,True
+together,19,LH hinge 1 cheek,Backlight,1.41969,True
+together,19,LH Front wing,FL door,3.20729,True
+together,19,Blade roof,Backlight,4.47951,True
+together,19,LH hinge 1 bracket,Backlight,5.57402,True
+together,19,LH roof drip,Backlight,7.77402,True
+together,19,LH cant rail,Backlight,9.57402,True
+together,19,LH sill extension,FL door,9.72284,True
+together,19,LH sill extension,RL door,21.55922,True
+together,19,LH Rear outer,RL door,221.83708,True
+together,19,FL door,RL door,286.24217,True
+together,20,LH hinge 1 cheek,Backlight,1.41969,True
+together,20,LH Front wing,FL door,3.22817,True
+together,20,Blade roof,Backlight,4.25168,True
+together,20,LH hinge 1 bracket,Backlight,5.41605,True
+together,20,LH roof drip,Backlight,7.61605,True
+together,20,LH cant rail,Backlight,9.41605,True
+together,20,LH sill extension,FL door,9.56672,True
+together,20,LH sill extension,RL door,21.27376,True
+together,20,LH Rear outer,RL door,233.72364,True
+together,20,FL door,RL door,302.30427,True
+together,21,LH hinge 1 cheek,Backlight,1.41969,True
+together,21,LH Front wing,FL door,3.26889,True
+together,21,Blade roof,Backlight,4.02692,True
+together,21,LH hinge 1 bracket,Backlight,5.25582,True
+together,21,LH roof drip,Backlight,7.45582,True
+together,21,LH cant rail,Backlight,9.25582,True
+together,21,LH sill extension,FL door,9.40849,True
+together,21,LH sill extension,RL door,20.98704,True
+together,21,LH Rear outer,RL door,245.71482,True
+together,21,FL door,RL door,318.35973,True
+together,22,LH hinge 1 cheek,Backlight,1.41969,True
+together,22,LH Front wing,FL door,3.32861,True
+together,22,Blade roof,Backlight,3.80529,True
+together,22,LH hinge 1 bracket,Backlight,5.09338,True
+together,22,LH roof drip,Backlight,7.29338,True
+together,22,LH cant rail,Backlight,9.09338,True
+together,22,LH sill extension,FL door,9.24819,True
+together,22,LH sill extension,RL door,20.69917,True
+together,22,LH Rear outer,RL door,257.78042,True
+together,22,FL door,RL door,334.38923,True
+together,23,LH hinge 1 cheek,Backlight,1.41969,True
+together,23,LH Front wing,FL door,3.40619,True
+together,23,Blade roof,Backlight,3.58686,True
+together,23,LH hinge 1 bracket,Backlight,4.92878,True
+together,23,LH roof drip,Backlight,7.12878,True
+together,23,LH cant rail,Backlight,8.92878,True
+together,23,LH sill extension,FL door,9.08588,True
+together,23,LH sill extension,RL door,20.41021,True
+together,23,LH Rear outer,RL door,269.89476,True
+together,23,FL door,RL door,350.3761,True
+together,24,LH hinge 1 cheek,Backlight,1.41969,True
+together,24,Blade roof,Backlight,3.37169,True
+together,24,LH Front wing,FL door,3.5003,True
+together,24,LH hinge 1 bracket,Backlight,4.76337,True
+together,24,LH roof drip,Backlight,6.96207,True
+together,24,LH cant rail,Backlight,8.76207,True
+together,24,LH sill extension,FL door,8.92161,True
+together,24,LH sill extension,RL door,20.12027,True
+together,24,LH Rear outer,RL door,282.03575,True
+together,24,FL door,RL door,366.30573,True
+together,25,LH hinge 1 cheek,Backlight,1.41969,True
+together,25,Blade roof,Backlight,3.15985,True
+together,25,LH Front wing,FL door,3.60951,True
+together,25,LH hinge 1 bracket,Backlight,4.59895,True
+together,25,LH roof drip,Backlight,6.7933,True
+together,25,LH cant rail,Backlight,8.5933,True
+together,25,LH sill extension,FL door,8.75544,True
+together,25,LH sill extension,RL door,19.82943,True
+together,25,LH Rear outer,RL door,294.18429,True
+together,25,FL door,RL door,382.16519,True
+together,26,LH hinge 1 cheek,Backlight,1.41969,True
+together,26,Blade roof,Backlight,2.95141,True
+together,26,LH Front wing,FL door,3.73235,True
+together,26,LH hinge 1 bracket,Backlight,4.43568,True
+together,26,LH roof drip,Backlight,6.62252,True
+together,26,LH cant rail,Backlight,8.42252,True
+together,26,LH sill extension,FL door,8.58742,True
+together,26,LH sill extension,RL door,19.53779,True
+together,26,LH Rear outer,RL door,306.32366,True
+together,26,FL door,RL door,397.94284,True
+together,27,LH hinge 1 cheek,Backlight,1.41969,True
+together,27,Blade roof,Backlight,2.74642,True
+together,27,LH Front wing,FL door,3.86739,True
+together,27,LH hinge 1 bracket,Backlight,4.27376,True
+together,27,LH roof drip,Backlight,6.44978,True
+together,27,LH cant rail,Backlight,8.24978,True
+together,27,LH sill extension,FL door,8.4176,True
+together,27,LH sill extension,RL door,19.24541,True
+together,27,LH Rear outer,RL door,318.4391,True
+together,27,FL door,RL door,413.62815,True
+together,28,LH hinge 1 cheek,Backlight,1.41969,True
+together,28,Blade roof,Backlight,2.54504,True
+together,28,LH Front wing,FL door,4.01325,True
+together,28,LH hinge 1 bracket,Backlight,4.11339,True
+together,28,LH roof drip,Backlight,6.27514,True
+together,28,LH cant rail,Backlight,8.07514,True
+together,28,LH sill extension,FL door,8.24605,True
+together,28,LH sill extension,RL door,18.95241,True
+together,28,LH Rear outer,RL door,330.51749,True
+together,28,FL door,RL door,429.21148,True
+together,29,LH hinge 1 cheek,Backlight,1.41969,True
+together,29,Blade roof,Backlight,2.35817,True
+together,29,LH hinge 1 bracket,Backlight,3.95481,True
+together,29,LH Front wing,FL door,4.16868,True
+together,29,LH roof drip,Backlight,6.09865,True
+together,29,LH cant rail,Backlight,7.89865,True
+together,29,LH sill extension,FL door,8.07281,True
+together,29,LH sill extension,RL door,18.65886,True
+together,29,LH Rear outer,RL door,342.54708,True
+together,29,FL door,RL door,444.6839,True
+together,30,LH hinge 1 cheek,Backlight,1.41969,True
+together,30,Blade roof,Backlight,2.19711,True
+together,30,LH hinge 1 bracket,Backlight,3.79831,True
+together,30,LH Front wing,FL door,4.33178,True
+together,30,LH roof drip,Backlight,5.92037,True
+together,30,LH cant rail,Backlight,7.72037,True
+together,30,LH sill extension,FL door,7.89794,True
+together,30,LH sill extension,RL door,18.36486,True
+together,30,LH Rear outer,RL door,354.51723,True
+together,30,FL door,RL door,460.03713,True
+together,31,LH hinge 1 cheek,Backlight,1.41969,True
+together,31,Blade roof,Backlight,2.06796,True
+together,31,LH hinge 1 bracket,Backlight,3.64419,True
+together,31,LH Front wing,FL door,4.49391,True
+together,31,LH roof drip,Backlight,5.74034,True
+together,31,LH cant rail,Backlight,7.54034,True
+together,31,LH sill extension,FL door,7.72151,True
+together,31,LH sill extension,RL door,18.0705,True
+together,31,LH Rear outer,RL door,366.41824,True
+together,31,FL door,RL door,475.26339,True
+together,32,LH hinge 1 cheek,Backlight,1.41969,True
+together,32,Blade roof,Backlight,1.97703,True
+together,32,LH hinge 1 bracket,Backlight,3.49257,True
+together,32,LH Front wing,FL door,4.65281,True
+together,32,LH roof drip,Backlight,5.55862,True
+together,32,LH cant rail,Backlight,7.35862,True
+together,32,LH sill extension,FL door,7.54357,True
+together,32,LH sill extension,RL door,17.77586,True
+together,32,LH Rear outer,RL door,378.24125,True
+together,32,FL door,RL door,490.35533,True
+together,33,LH hinge 1 cheek,Backlight,1.41969,True
+together,33,Blade roof,Backlight,1.92976,True
+together,33,LH hinge 1 bracket,Backlight,3.34245,True
+together,33,LH Front wing,FL door,4.8084,True
+together,33,LH roof drip,Backlight,5.37527,True
+together,33,LH cant rail,Backlight,7.17527,True
+together,33,LH sill extension,FL door,7.36417,True
+together,33,LH sill extension,RL door,17.48104,True
+together,33,LH Rear outer,RL door,389.97806,True
+together,33,FL door,RL door,505.30602,True
+together,34,LH hinge 1 cheek,Backlight,1.41969,True
+together,34,Blade roof,Backlight,1.92937,True
+together,34,LH hinge 1 bracket,Backlight,3.19373,True
+together,34,LH Front wing,FL door,4.96062,True
+together,34,LH roof drip,Backlight,5.19035,True
+together,34,LH cant rail,Backlight,6.99035,True
+together,34,LH sill extension,FL door,7.18337,True
+together,34,LH sill extension,RL door,17.18612,True
+together,34,LH Rear outer,RL door,401.62107,True
+together,34,FL door,RL door,520.10884,True
+together,35,LH hinge 1 cheek,Backlight,1.41969,True
+together,35,Blade roof,Backlight,1.97589,True
+together,35,LH hinge 1 bracket,Backlight,3.04645,True
+together,35,LH roof drip,Backlight,5.0039,True
+together,35,LH Front wing,FL door,5.10939,True
+together,35,LH cant rail,Backlight,6.8039,True
+together,35,LH sill extension,FL door,7.00124,True
+together,35,LH sill extension,RL door,16.89119,True
+together,35,LH Rear outer,RL door,413.16319,True
+together,35,FL door,RL door,534.75746,True
+together,36,LH hinge 1 cheek,Backlight,1.41969,True
+together,36,Blade roof,Backlight,2.06615,True
+together,36,LH hinge 1 bracket,Backlight,2.90065,True
+together,36,LH roof drip,Backlight,4.81599,True
+together,36,LH Front wing,FL door,5.25464,True
+together,36,LH cant rail,Backlight,6.61599,True
+together,36,LH sill extension,FL door,6.81783,True
+together,36,LH sill extension,RL door,16.59635,True
+together,36,LH Rear outer,RL door,424.59776,True
+together,36,FL door,RL door,549.2458,True
+together,37,LH hinge 1 cheek,Backlight,1.41969,True
+together,37,Blade roof,Backlight,2.19472,True
+together,37,LH hinge 1 bracket,Backlight,2.75638,True
+together,37,LH roof drip,Backlight,4.62668,True
+together,37,LH Front wing,FL door,5.39627,True
+together,37,LH cant rail,Backlight,6.42668,True
+together,37,LH sill extension,FL door,6.63319,True
+together,37,LH sill extension,RL door,16.30169,True
+together,37,LH Rear outer,RL door,435.91852,True
+together,37,FL door,RL door,563.56803,True
+together,38,LH hinge 1 cheek,Backlight,1.41969,True
+together,38,Blade roof,Backlight,2.34408,True
+together,38,LH hinge 1 bracket,Backlight,2.61369,True
+together,38,LH roof drip,Backlight,4.43601,True
+together,38,LH Front wing,FL door,5.53422,True
+together,38,LH cant rail,Backlight,6.23601,True
+together,38,LH sill extension,FL door,6.4474,True
+together,38,LH sill extension,RL door,16.00728,True
+together,38,LH Rear outer,RL door,447.11954,True
+together,38,FL door,RL door,577.71851,True
+together,39,LH hinge 1 cheek,Backlight,1.41969,True
+together,39,LH hinge 1 bracket,Backlight,2.47261,True
+together,39,Blade roof,Backlight,2.48912,True
+together,39,LH roof drip,Backlight,4.24406,True
+together,39,LH Front wing,FL door,5.66838,True
+together,39,LH cant rail,Backlight,6.04406,True
+together,39,LH sill extension,FL door,6.2605,True
+together,39,LH sill extension,RL door,15.71324,True
+together,39,LH Rear outer,RL door,458.1952,True
+together,39,FL door,RL door,591.69179,True
+together,40,LH hinge 1 cheek,Backlight,1.41969,True
+together,40,LH hinge 1 bracket,Backlight,2.33319,True
+together,40,Blade roof,Backlight,2.62916,True
+together,40,LH roof drip,Backlight,4.05088,True
+together,40,LH Front wing,FL door,5.79868,True
+together,40,LH cant rail,Backlight,5.85088,True
+together,40,LH sill extension,FL door,6.07257,True
+together,40,LH sill extension,RL door,15.41963,True
+together,40,LH Rear outer,RL door,469.14014,True
+together,40,FL door,RL door,605.4826,True
+together,41,LH hinge 1 cheek,Backlight,1.41969,True
+together,41,LH hinge 1 bracket,Backlight,2.19547,True
+together,41,Blade roof,Backlight,2.76416,True
+together,41,LH roof drip,Backlight,3.85652,True
+together,41,LH cant rail,Backlight,5.65652,True
+together,41,LH sill extension,FL door,5.87372,True
+together,41,LH Front wing,FL door,5.92501,True
+together,41,LH sill extension,RL door,15.12656,True
+together,41,LH Rear outer,RL door,479.94924,True
+together,41,FL door,RL door,619.08582,True
+together,42,LH hinge 1 cheek,Backlight,1.41969,True
+together,42,LH hinge 1 bracket,Backlight,2.0595,True
+together,42,Blade roof,Backlight,2.89408,True
+together,42,LH roof drip,Backlight,3.66104,True
+together,42,LH cant rail,Backlight,5.46104,True
+together,42,LH sill extension,FL door,5.63294,True
+together,42,LH Front wing,FL door,6.0473,True
+together,42,LH sill extension,RL door,14.83411,True
+together,42,LH Rear outer,RL door,490.61762,True
+together,42,FL door,RL door,632.49647,True
+together,43,LH hinge 1 cheek,Backlight,1.41969,True
+together,43,LH hinge 1 bracket,Backlight,1.92531,True
+together,43,Blade roof,Backlight,3.01888,True
+together,43,LH roof drip,Backlight,3.46452,True
+together,43,LH cant rail,Backlight,5.26452,True
+together,43,LH sill extension,FL door,5.39212,True
+together,43,LH Front wing,FL door,6.16543,True
+together,43,LH sill extension,RL door,14.54237,True
+together,43,LH Rear outer,RL door,501.14056,True
+together,43,FL door,RL door,645.70972,True
+together,44,LH hinge 1 cheek,Backlight,1.41969,True
+together,44,LH hinge 1 bracket,Backlight,1.79294,True
+together,44,Blade roof,Backlight,3.13851,True
+together,44,LH roof drip,Backlight,3.267,True
+together,44,LH cant rail,Backlight,5.067,True
+together,44,LH sill extension,FL door,5.15136,True
+together,44,LH Front wing,FL door,6.27931,True
+together,44,LH sill extension,RL door,14.25144,True
+together,44,LH Rear outer,RL door,511.51355,True
+together,44,FL door,RL door,658.72087,True
+together,45,LH hinge 1 cheek,Backlight,1.41969,True
+together,45,LH hinge 1 bracket,Backlight,1.66244,True
+together,45,LH roof drip,Backlight,3.06854,True
+together,45,Blade roof,Backlight,3.25296,True
+together,45,LH cant rail,Backlight,4.86854,True
+together,45,LH sill extension,FL door,4.91071,True
+together,45,LH Front wing,FL door,6.38884,True
+together,45,LH sill extension,RL door,13.96139,True
+together,45,LH Rear outer,RL door,521.73224,True
+together,45,FL door,RL door,671.52533,True
+together,46,LH hinge 1 cheek,Backlight,1.41969,True
+together,46,LH hinge 1 bracket,Backlight,1.53385,True
+together,46,LH roof drip,Backlight,2.86921,True
+together,46,Blade roof,Backlight,3.36217,True
+together,46,LH cant rail,Backlight,4.66921,True
+together,46,LH sill extension,FL door,4.67025,True
+together,46,LH Front wing,FL door,6.4939,True
+together,46,LH sill extension,RL door,13.67232,True
+together,46,LH Rear outer,RL door,531.79242,True
+together,46,FL door,RL door,684.11864,True
+together,47,LH hinge 1 bracket,Backlight,1.40721,True
+together,47,LH hinge 1 cheek,Backlight,1.41969,True
+together,47,LH roof drip,Backlight,2.66907,True
+together,47,Blade roof,Backlight,3.46611,True
+together,47,LH sill extension,FL door,4.43007,True
+together,47,LH cant rail,Backlight,4.46907,True
+together,47,LH Front wing,FL door,6.59441,True
+together,47,LH sill extension,RL door,13.38431,True
+together,47,LH Rear outer,RL door,541.69005,True
+together,47,FL door,RL door,696.49645,True
+together,48,LH hinge 1 bracket,Backlight,1.28254,True
+together,48,LH hinge 1 cheek,Backlight,1.41969,True
+together,48,LH roof drip,Backlight,2.46818,True
+together,48,Blade roof,Backlight,3.56476,True
+together,48,LH sill extension,FL door,4.19023,True
+together,48,LH cant rail,Backlight,4.26818,True
+together,48,LH Front wing,FL door,6.69024,True
+together,48,LH sill extension,RL door,13.09745,True
+together,48,LH Rear outer,RL door,551.42119,True
+together,48,FL door,RL door,708.65452,True
+together,49,LH hinge 1 bracket,Backlight,1.1599,True
+together,49,LH hinge 1 cheek,Backlight,1.41969,True
+together,49,LH roof drip,Backlight,2.26659,True
+together,49,Blade roof,Backlight,3.65809,True
+together,49,LH sill extension,FL door,3.9508,True
+together,49,LH cant rail,Backlight,4.06659,True
+together,49,LH Front wing,FL door,6.78128,True
+together,49,LH sill extension,RL door,12.81184,True
+together,49,LH Rear outer,RL door,560.98206,True
+together,49,FL door,RL door,720.58872,True
+together,50,LH hinge 1 bracket,Backlight,1.03932,True
+together,50,LH hinge 1 cheek,Backlight,1.41969,True
+together,50,LH roof drip,Backlight,2.06438,True
+together,50,LH sill extension,FL door,3.71187,True
+together,50,Blade roof,Backlight,3.74606,True
+together,50,LH cant rail,Backlight,3.86438,True
+together,50,LH Front wing,FL door,6.86743,True
+together,50,LH sill extension,RL door,12.52755,True
+together,50,LH Rear outer,RL door,570.36897,True
+together,50,FL door,RL door,732.295,True
+together,51,LH hinge 1 bracket,Backlight,0.92084,True
+together,51,LH hinge 1 cheek,Backlight,1.41969,True
+together,51,LH roof drip,Backlight,1.86159,True
+together,51,LH sill extension,FL door,3.4735,True
+together,51,LH cant rail,Backlight,3.66159,True
+together,51,Blade roof,Backlight,3.82864,True
+together,51,LH Front wing,FL door,6.93433,True
+together,51,LH sill extension,RL door,12.24468,True
+together,51,LH Rear outer,RL door,579.57838,True
+together,51,FL door,RL door,743.76945,True
+together,52,LH hinge 1 bracket,Backlight,0.80448,True
+together,52,LH hinge 1 cheek,Backlight,1.41969,True
+together,52,LH roof drip,Backlight,1.65831,True
+together,52,LH sill extension,FL door,3.23577,True
+together,52,LH cant rail,Backlight,3.45831,True
+together,52,Blade roof,Backlight,3.90583,True
+together,52,LH Front wing,FL door,6.97519,True
+together,52,LH sill extension,RL door,11.96331,True
+together,52,LH Rear outer,RL door,588.60682,True
+together,52,FL door,RL door,755.00822,True
+together,52,LH hinge 1 bracket,Backlight,0.80448,True
+together,52,LH hinge 1 cheek,Backlight,1.41969,True
+together,52,LH roof drip,Backlight,1.65831,True
+together,53,LH sill extension,FL door,2.99874,True
+together,52,LH cant rail,Backlight,3.45831,True
+together,52,Blade roof,Backlight,3.90583,True
+together,53,LH Front wing,FL door,7.01047,True
+together,53,LH sill extension,RL door,11.68352,True
+together,53,LH Rear outer,RL door,597.45094,True
+together,53,FL door,RL door,766.00758,True
+together,52,LH hinge 1 bracket,Backlight,0.80448,True
+together,52,LH hinge 1 cheek,Backlight,1.41969,True
+together,52,LH roof drip,Backlight,1.65831,True
+together,54,LH sill extension,FL door,2.7625,True
+together,52,LH cant rail,Backlight,3.45831,True
+together,52,Blade roof,Backlight,3.90583,True
+together,54,LH Front wing,FL door,7.04014,True
+together,54,LH sill extension,RL door,11.4054,True
+together,54,LH Rear outer,RL door,606.10751,True
+together,54,FL door,RL door,776.76389,True
+together,52,LH hinge 1 bracket,Backlight,0.80448,True
+together,52,LH hinge 1 cheek,Backlight,1.41969,True
+together,52,LH roof drip,Backlight,1.65831,True
+together,55,LH sill extension,FL door,2.5271,True
+together,52,LH cant rail,Backlight,3.45831,True
+together,52,Blade roof,Backlight,3.90583,True
+together,55,LH Front wing,FL door,7.0642,True
+together,55,LH sill extension,RL door,11.12904,True
+together,55,LH Rear outer,RL door,614.57337,True
+together,55,FL door,RL door,787.27361,True
+together,52,LH hinge 1 bracket,Backlight,0.80448,True
+together,52,LH hinge 1 cheek,Backlight,1.41969,True
+together,52,LH roof drip,Backlight,1.65831,True
+together,56,LH sill extension,FL door,2.29264,True
+together,52,LH cant rail,Backlight,3.45831,True
+together,52,Blade roof,Backlight,3.90583,True
+together,56,LH Front wing,FL door,7.08264,True
+together,56,LH sill extension,RL door,10.85452,True
+together,56,LH Rear outer,RL door,622.84545,True
+together,56,FL door,RL door,797.53329,True
+together,52,LH hinge 1 bracket,Backlight,0.80448,True
+together,52,LH hinge 1 cheek,Backlight,1.41969,True
+together,52,LH roof drip,Backlight,1.65831,True
+together,57,LH sill extension,FL door,2.05916,True
+together,52,LH cant rail,Backlight,3.45831,True
+together,52,Blade roof,Backlight,3.90583,True
+together,57,LH Front wing,FL door,7.09545,True
+together,57,LH sill extension,RL door,10.58192,True
+together,57,LH Rear outer,RL door,630.92081,True
+together,57,FL door,RL door,807.53957,True
+together,52,LH hinge 1 bracket,Backlight,0.80448,True
+together,52,LH hinge 1 cheek,Backlight,1.41969,True
+together,52,LH roof drip,Backlight,1.65831,True
+together,58,LH sill extension,FL door,1.82675,True
+together,52,LH cant rail,Backlight,3.45831,True
+together,52,Blade roof,Backlight,3.90583,True
+together,58,LH Front wing,FL door,7.10264,True
+together,58,LH sill extension,RL door,10.31133,True
+together,58,LH Rear outer,RL door,638.79657,True
+together,58,FL door,RL door,817.28918,True
+rear_only,0,FL door,RL door,5.21812,True
+rear_only,1,FL door,RL door,5.07682,True
+rear_only,2,FL door,RL door,4.88316,True
+rear_only,3,FL door,RL door,4.69383,True
+rear_only,4,FL door,RL door,4.5089,True
+rear_only,5,FL door,RL door,4.32841,True
+rear_only,6,FL door,RL door,4.15243,True
+rear_only,7,FL door,RL door,3.98214,True
+rear_only,8,FL door,RL door,3.83119,True
+rear_only,9,FL door,RL door,3.7058,True
+rear_only,10,FL door,RL door,3.60867,True
+rear_only,11,FL door,RL door,3.54216,True
+rear_only,12,FL door,RL door,3.50802,True
+rear_only,13,FL door,RL door,3.50722,True
+rear_only,14,FL door,RL door,3.53978,True
+rear_only,15,FL door,RL door,3.60478,True
+rear_only,16,FL door,RL door,3.7005,True
+rear_only,17,FL door,RL door,3.8246,True
+rear_only,18,FL door,RL door,3.97439,True
+rear_only,19,FL door,RL door,4.14704,True
+rear_only,20,FL door,RL door,4.23789,True
+rear_only,21,FL door,RL door,4.34005,True
+rear_only,22,FL door,RL door,4.45916,True
+rear_only,23,FL door,RL door,4.59376,True
+rear_only,24,FL door,RL door,4.74241,True
+rear_only,25,FL door,RL door,4.90371,True
+rear_only,26,FL door,RL door,5.07633,True
+rear_only,27,FL door,RL door,5.25903,True
+rear_only,28,FL door,RL door,5.45068,True
+rear_only,29,FL door,RL door,5.65028,True
+rear_only,30,FL door,RL door,5.85689,True
+rear_only,31,FL door,RL door,6.06739,True
+rear_only,32,FL door,RL door,6.27493,True
+rear_only,33,FL door,RL door,6.47907,True
+rear_only,34,FL door,RL door,6.6797,True
+rear_only,35,FL door,RL door,6.87675,True
+rear_only,36,FL door,RL door,7.07013,True
+rear_only,37,FL door,RL door,7.25974,True
+rear_only,38,FL door,RL door,7.4455,True
+rear_only,39,FL door,RL door,7.6273,True
+rear_only,40,FL door,RL door,7.80503,True
+rear_only,41,FL door,RL door,7.9786,True
+rear_only,42,FL door,RL door,8.14789,True
+rear_only,43,FL door,RL door,8.31278,True
+rear_only,44,FL door,RL door,8.47316,True
+rear_only,45,FL door,RL door,8.62892,True
+rear_only,46,FL door,RL door,8.77992,True
+rear_only,47,FL door,RL door,8.92603,True
+rear_only,48,FL door,RL door,9.06714,True
+rear_only,49,FL door,RL door,9.2031,True
+rear_only,50,FL door,RL door,9.33378,True
+rear_only,51,FL door,RL door,9.45905,True
+rear_only,52,FL door,RL door,9.57876,True
+rear_only,53,FL door,RL door,9.69277,True
+rear_only,54,FL door,RL door,9.80093,True
+rear_only,55,FL door,RL door,9.90311,True
+rear_only,56,FL door,RL door,9.99916,True
+rear_only,57,FL door,RL door,10.06141,True
+rear_only,58,FL door,RL door,10.10192,True

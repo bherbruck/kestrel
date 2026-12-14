@@ -1,0 +1,237 @@
+angle_deg,a,b,minimum_mm
+0,Night glass,Hood,4.0
+0,RH shoulder,Hood,4.70817
+0,LH shoulder,Hood,4.70817
+0,Windshield,Hood,8.18938
+1,RH shoulder,Hood,4.71133
+1,LH shoulder,Hood,4.71133
+1,Windshield,Hood,7.91219
+1,Night glass,Hood,21.04328
+2,LH shoulder,Hood,4.71134
+2,RH shoulder,Hood,4.71134
+2,Windshield,Hood,7.6381
+2,Night glass,Hood,38.34459
+3,RH shoulder,Hood,4.71134
+3,LH shoulder,Hood,4.71134
+3,Windshield,Hood,7.3672
+3,Night glass,Hood,55.69694
+4,LH shoulder,Hood,4.71134
+4,RH shoulder,Hood,4.71134
+4,Windshield,Hood,7.09957
+4,Night glass,Hood,73.06059
+5,LH shoulder,Hood,4.71134
+5,RH shoulder,Hood,4.71134
+5,Windshield,Hood,6.8353
+5,Night glass,Hood,90.42525
+6,LH shoulder,Hood,4.71134
+6,RH shoulder,Hood,4.71134
+6,Windshield,Hood,6.57446
+6,Night glass,Hood,107.78643
+7,RH shoulder,Hood,4.71134
+7,LH shoulder,Hood,4.71134
+7,Windshield,Hood,6.31714
+7,Night glass,Hood,125.14138
+8,LH shoulder,Hood,4.71134
+8,RH shoulder,Hood,4.71134
+8,Windshield,Hood,6.06341
+8,Night glass,Hood,142.48807
+9,LH shoulder,Hood,4.71134
+9,RH shoulder,Hood,4.71134
+9,Windshield,Hood,5.81335
+9,Night glass,Hood,159.82475
+10,LH shoulder,Hood,4.71134
+10,RH shoulder,Hood,4.71134
+10,Windshield,Hood,5.56703
+10,Night glass,Hood,177.14987
+11,LH shoulder,Hood,4.71134
+11,RH shoulder,Hood,4.71134
+11,Windshield,Hood,5.32454
+11,Night glass,Hood,194.46193
+12,LH shoulder,Hood,4.71134
+12,RH shoulder,Hood,4.71134
+12,Windshield,Hood,5.08594
+12,Night glass,Hood,211.75952
+13,LH shoulder,Hood,4.71133
+13,RH shoulder,Hood,4.71133
+13,Windshield,Hood,4.85131
+13,Night glass,Hood,229.04123
+14,Windshield,Hood,4.62072
+14,LH shoulder,Hood,4.71133
+14,RH shoulder,Hood,4.71133
+14,Night glass,Hood,246.30571
+15,Windshield,Hood,4.39423
+15,LH shoulder,Hood,4.71133
+15,RH shoulder,Hood,4.71133
+15,Night glass,Hood,263.55159
+16,Windshield,Hood,4.17193
+16,LH shoulder,Hood,4.71133
+16,RH shoulder,Hood,4.71133
+16,Night glass,Hood,280.77754
+17,Windshield,Hood,3.95387
+17,LH shoulder,Hood,4.71133
+17,RH shoulder,Hood,4.71133
+17,Night glass,Hood,297.98221
+18,Windshield,Hood,3.74183
+18,LH shoulder,Hood,4.71133
+18,RH shoulder,Hood,4.71133
+18,Night glass,Hood,315.16428
+19,Windshield,Hood,3.54081
+19,LH shoulder,Hood,4.71132
+19,RH shoulder,Hood,4.71132
+19,Night glass,Hood,332.32243
+20,Windshield,Hood,3.35184
+20,LH shoulder,Hood,4.71132
+20,RH shoulder,Hood,4.71132
+20,Night glass,Hood,349.45534
+21,Windshield,Hood,3.17575
+21,LH shoulder,Hood,4.71132
+21,RH shoulder,Hood,4.71132
+21,Night glass,Hood,366.56169
+22,Windshield,Hood,3.01337
+22,LH shoulder,Hood,4.71132
+22,RH shoulder,Hood,4.71132
+22,Night glass,Hood,383.64018
+23,Windshield,Hood,2.86551
+23,LH shoulder,Hood,4.71132
+23,RH shoulder,Hood,4.71132
+23,Night glass,Hood,400.68949
+24,Windshield,Hood,2.73297
+24,LH shoulder,Hood,4.71132
+24,RH shoulder,Hood,4.71132
+24,Night glass,Hood,417.70833
+25,Windshield,Hood,2.61653
+25,LH shoulder,Hood,4.71132
+25,RH shoulder,Hood,4.71132
+25,Night glass,Hood,434.69354
+26,Windshield,Hood,2.5169
+26,LH shoulder,Hood,4.71132
+26,RH shoulder,Hood,4.71132
+26,Night glass,Hood,451.6201
+27,Windshield,Hood,2.4347
+27,RH shoulder,Hood,4.71132
+27,LH shoulder,Hood,4.71132
+27,Night glass,Hood,468.49625
+28,Windshield,Hood,2.37051
+28,LH shoulder,Hood,4.71132
+28,RH shoulder,Hood,4.71132
+28,Night glass,Hood,485.33673
+29,Windshield,Hood,2.32476
+29,LH shoulder,Hood,4.71132
+29,RH shoulder,Hood,4.71132
+29,Night glass,Hood,502.14026
+30,Windshield,Hood,2.29777
+30,LH shoulder,Hood,4.71132
+30,RH shoulder,Hood,4.71132
+30,Night glass,Hood,518.90557
+31,Windshield,Hood,2.28976
+31,LH shoulder,Hood,4.71132
+31,RH shoulder,Hood,4.71132
+31,Night glass,Hood,535.63136
+32,Windshield,Hood,2.30077
+32,LH shoulder,Hood,4.71133
+32,RH shoulder,Hood,4.71133
+32,Night glass,Hood,552.31638
+33,Windshield,Hood,2.33072
+33,LH shoulder,Hood,4.71133
+33,RH shoulder,Hood,4.71133
+33,Night glass,Hood,568.95934
+34,Windshield,Hood,2.3794
+34,LH shoulder,Hood,4.71133
+34,RH shoulder,Hood,4.71133
+34,Night glass,Hood,585.55898
+35,Windshield,Hood,2.44646
+35,LH shoulder,Hood,4.71133
+35,RH shoulder,Hood,4.71133
+35,Night glass,Hood,602.11403
+36,Windshield,Hood,2.53144
+36,LH shoulder,Hood,4.71133
+36,RH shoulder,Hood,4.71133
+36,Night glass,Hood,618.62323
+37,Windshield,Hood,2.63376
+37,LH shoulder,Hood,4.71133
+37,RH shoulder,Hood,4.71133
+37,Night glass,Hood,635.08533
+38,Windshield,Hood,2.74988
+38,RH shoulder,Hood,4.71133
+38,LH shoulder,Hood,4.71133
+38,Night glass,Hood,651.49907
+39,Windshield,Hood,2.86122
+39,LH shoulder,Hood,4.71133
+39,RH shoulder,Hood,4.71133
+39,Night glass,Hood,666.87036
+40,Windshield,Hood,2.96459
+40,LH shoulder,Hood,4.71133
+40,RH shoulder,Hood,4.71133
+40,Night glass,Hood,680.38671
+41,Windshield,Hood,3.05995
+41,LH shoulder,Hood,4.71133
+41,RH shoulder,Hood,4.71133
+41,Night glass,Hood,693.71174
+42,Windshield,Hood,3.14727
+42,LH shoulder,Hood,4.71133
+42,RH shoulder,Hood,4.71133
+42,Night glass,Hood,706.84138
+43,Windshield,Hood,3.22654
+43,RH shoulder,Hood,4.71133
+43,LH shoulder,Hood,4.71133
+43,Night glass,Hood,719.77163
+44,Windshield,Hood,3.29772
+44,RH shoulder,Hood,4.71134
+44,LH shoulder,Hood,4.71134
+44,Night glass,Hood,732.49855
+45,Windshield,Hood,3.36079
+45,RH shoulder,Hood,4.71134
+45,LH shoulder,Hood,4.71134
+45,Night glass,Hood,745.01828
+46,Windshield,Hood,3.41574
+46,LH shoulder,Hood,4.71134
+46,RH shoulder,Hood,4.71134
+46,Night glass,Hood,757.32699
+47,Windshield,Hood,3.46254
+47,LH shoulder,Hood,4.71134
+47,RH shoulder,Hood,4.71134
+47,Night glass,Hood,769.42093
+48,Windshield,Hood,3.50119
+48,LH shoulder,Hood,4.71134
+48,RH shoulder,Hood,4.71134
+48,Night glass,Hood,781.29642
+49,Windshield,Hood,3.53167
+49,LH shoulder,Hood,4.71134
+49,RH shoulder,Hood,4.71134
+49,Night glass,Hood,792.94985
+50,Windshield,Hood,3.55397
+50,LH shoulder,Hood,4.71134
+50,RH shoulder,Hood,4.71134
+50,Night glass,Hood,804.37766
+51,Windshield,Hood,3.56808
+51,LH shoulder,Hood,4.71134
+51,RH shoulder,Hood,4.71134
+51,Night glass,Hood,815.57637
+52,Windshield,Hood,3.57401
+52,RH shoulder,Hood,4.71134
+52,LH shoulder,Hood,4.71134
+52,Night glass,Hood,826.54257
+53,Windshield,Hood,3.57174
+53,LH shoulder,Hood,4.71135
+53,RH shoulder,Hood,4.71135
+53,Night glass,Hood,837.27293
+54,Windshield,Hood,3.56129
+54,LH shoulder,Hood,4.71135
+54,RH shoulder,Hood,4.71135
+54,Night glass,Hood,847.76417
+55,Windshield,Hood,3.54264
+55,LH shoulder,Hood,4.71135
+55,RH shoulder,Hood,4.71135
+55,Night glass,Hood,858.01309
+56,Windshield,Hood,3.51582
+56,LH shoulder,Hood,4.71135
+56,RH shoulder,Hood,4.71135
+56,Night glass,Hood,868.01658
+57,Windshield,Hood,3.48082
+57,LH shoulder,Hood,4.71135
+57,RH shoulder,Hood,4.71135
+57,Night glass,Hood,877.77159
+58,Windshield,Hood,3.43766
+58,LH shoulder,Hood,4.71135
+58,RH shoulder,Hood,4.71135
+58,Night glass,Hood,887.27514
