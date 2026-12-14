@@ -1,0 +1,465 @@
+study,step,tire,body,distance_mm,exact
+Limit audit,0,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Limit audit,0,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Limit audit,0,Semi slick 245 (3),LH Rear wing,55.605985,True
+Limit audit,0,Semi slick 245 (4),RH Rear wing,55.605985,True
+Limit audit,0,Semi slick 245 (4),RH Rear arch,56.498014,True
+Limit audit,0,Semi slick 245 (3),LH Rear arch,56.498014,True
+Limit audit,0,Semi slick 245 (3),LH Rear apron,59.651535,True
+Limit audit,0,Semi slick 245 (4),RH Rear apron,59.651535,True
+Limit audit,0,Semi slick 245,LH Front wing,62.917292,True
+Limit audit,0,Semi slick 245 (2),RH Front wing,62.917292,True
+Limit audit,0,Semi slick 245 (2),RH Front arch,63.707029,True
+Limit audit,0,Semi slick 245,LH Front arch,63.707029,True
+Limit audit,0,Semi slick 245,LH Front wheel tub,65.0,True
+Limit audit,0,Semi slick 245 (2),RH Front wheel tub,65.0,True
+Limit audit,0,Semi slick 245,LH Front apron,74.446756,True
+Limit audit,0,Semi slick 245 (2),RH Front apron,74.446756,True
+Limit audit,2,Semi slick 245 (2),RH Front wheel tub,17.090426,True
+Limit audit,2,Semi slick 245,LH Front wheel tub,20.342046,True
+Limit audit,2,Semi slick 245 (2),RH Front apron,48.666775,True
+Limit audit,2,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Limit audit,2,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Limit audit,2,Semi slick 245,LH Front apron,52.462817,True
+Limit audit,2,Semi slick 245 (3),LH Rear wing,55.605985,True
+Limit audit,2,Semi slick 245 (4),RH Rear wing,55.605985,True
+Limit audit,2,Semi slick 245 (4),RH Rear arch,56.498014,True
+Limit audit,2,Semi slick 245 (3),LH Rear arch,56.498014,True
+Limit audit,2,Semi slick 245 (3),LH Rear apron,59.651535,True
+Limit audit,2,Semi slick 245 (4),RH Rear apron,59.651535,True
+Limit audit,2,Semi slick 245,LH Front wing,64.29131,True
+Limit audit,2,Semi slick 245 (2),RH Front wing,64.634567,True
+Limit audit,2,Semi slick 245,LH Front arch,65.05231,True
+Limit audit,2,Semi slick 245 (2),RH Front arch,65.404233,True
+Limit audit,4,Semi slick 245 (2),RH Front wheel tub,4.935464,True
+Limit audit,4,Semi slick 245,LH Front wheel tub,8.921132,True
+Limit audit,4,Semi slick 245 (3),LH Rear wheel tub,16.826493,True
+Limit audit,4,Semi slick 245 (4),RH Rear wheel tub,16.826493,True
+Limit audit,4,Semi slick 245 (3),LH Rear wing,30.944135,True
+Limit audit,4,Semi slick 245 (4),RH Rear wing,30.944135,True
+Limit audit,4,Semi slick 245 (3),LH Rear apron,31.807993,True
+Limit audit,4,Semi slick 245 (4),RH Rear apron,31.807993,True
+Limit audit,4,Semi slick 245 (3),LH Rear arch,32.32585,True
+Limit audit,4,Semi slick 245 (4),RH Rear arch,32.32585,True
+Limit audit,4,Semi slick 245 (2),RH Front apron,34.323162,True
+Limit audit,4,Semi slick 245,LH Front apron,35.192369,True
+Limit audit,4,Semi slick 245,LH Front wing,36.13847,True
+Limit audit,4,Semi slick 245 (2),RH Front wing,36.368501,True
+Limit audit,4,Semi slick 245,LH Front arch,37.191357,True
+Limit audit,4,Semi slick 245 (2),RH Front arch,37.371914,True
+Limit audit,6,Semi slick 245 (2),RH Front wheel tub,16.662882,True
+Limit audit,6,Semi slick 245,LH Front wheel tub,20.722752,True
+Limit audit,6,Semi slick 245 (2),RH Front apron,47.340388,True
+Limit audit,6,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Limit audit,6,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Limit audit,6,Semi slick 245,LH Front apron,52.197058,True
+Limit audit,6,Semi slick 245 (4),RH Rear wing,56.617465,True
+Limit audit,6,Semi slick 245 (3),LH Rear wing,56.617465,True
+Limit audit,6,Semi slick 245 (4),RH Rear arch,57.572316,True
+Limit audit,6,Semi slick 245 (3),LH Rear arch,57.572316,True
+Limit audit,6,Semi slick 245 (3),LH Rear apron,58.740777,True
+Limit audit,6,Semi slick 245 (4),RH Rear apron,58.740777,True
+Limit audit,6,Semi slick 245,LH Front wing,92.02263,True
+Limit audit,6,Semi slick 245 (2),RH Front wing,92.783563,True
+Limit audit,6,Semi slick 245,LH Front arch,93.225708,True
+Limit audit,6,Semi slick 245 (2),RH Front arch,94.006077,True
+Limit audit,8,Semi slick 245,LH Front wheel tub,17.090426,True
+Limit audit,8,Semi slick 245 (2),RH Front wheel tub,20.342046,True
+Limit audit,8,Semi slick 245,LH Front apron,48.666775,True
+Limit audit,8,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Limit audit,8,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Limit audit,8,Semi slick 245 (2),RH Front apron,52.462817,True
+Limit audit,8,Semi slick 245 (3),LH Rear wing,55.605985,True
+Limit audit,8,Semi slick 245 (4),RH Rear wing,55.605985,True
+Limit audit,8,Semi slick 245 (3),LH Rear arch,56.498014,True
+Limit audit,8,Semi slick 245 (4),RH Rear arch,56.498014,True
+Limit audit,8,Semi slick 245 (4),RH Rear apron,59.651535,True
+Limit audit,8,Semi slick 245 (3),LH Rear apron,59.651535,True
+Limit audit,8,Semi slick 245 (2),RH Front wing,64.29131,True
+Limit audit,8,Semi slick 245,LH Front wing,64.634567,True
+Limit audit,8,Semi slick 245 (2),RH Front arch,65.05231,True
+Limit audit,8,Semi slick 245,LH Front arch,65.404233,True
+Limit audit,10,Semi slick 245,LH Front wheel tub,4.935464,True
+Limit audit,10,Semi slick 245 (2),RH Front wheel tub,8.921132,True
+Limit audit,10,Semi slick 245 (4),RH Rear wheel tub,16.826493,True
+Limit audit,10,Semi slick 245 (3),LH Rear wheel tub,16.826493,True
+Limit audit,10,Semi slick 245 (3),LH Rear wing,30.944135,True
+Limit audit,10,Semi slick 245 (4),RH Rear wing,30.944135,True
+Limit audit,10,Semi slick 245 (4),RH Rear apron,31.807993,True
+Limit audit,10,Semi slick 245 (3),LH Rear apron,31.807993,True
+Limit audit,10,Semi slick 245 (3),LH Rear arch,32.32585,True
+Limit audit,10,Semi slick 245 (4),RH Rear arch,32.32585,True
+Limit audit,10,Semi slick 245,LH Front apron,34.323162,True
+Limit audit,10,Semi slick 245 (2),RH Front apron,35.192369,True
+Limit audit,10,Semi slick 245 (2),RH Front wing,36.13847,True
+Limit audit,10,Semi slick 245,LH Front wing,36.368501,True
+Limit audit,10,Semi slick 245 (2),RH Front arch,37.191357,True
+Limit audit,10,Semi slick 245,LH Front arch,37.371914,True
+Limit audit,12,Semi slick 245,LH Front wheel tub,16.662882,True
+Limit audit,12,Semi slick 245 (2),RH Front wheel tub,20.722752,True
+Limit audit,12,Semi slick 245,LH Front apron,47.340389,True
+Limit audit,12,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Limit audit,12,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Limit audit,12,Semi slick 245 (2),RH Front apron,52.197058,True
+Limit audit,12,Semi slick 245 (4),RH Rear wing,56.617465,True
+Limit audit,12,Semi slick 245 (3),LH Rear wing,56.617465,True
+Limit audit,12,Semi slick 245 (4),RH Rear arch,57.572316,True
+Limit audit,12,Semi slick 245 (3),LH Rear arch,57.572316,True
+Limit audit,12,Semi slick 245 (3),LH Rear apron,58.740777,True
+Limit audit,12,Semi slick 245 (4),RH Rear apron,58.740777,True
+Limit audit,12,Semi slick 245 (2),RH Front wing,92.02263,True
+Limit audit,12,Semi slick 245,LH Front wing,92.783563,True
+Limit audit,12,Semi slick 245 (2),RH Front arch,93.225708,True
+Limit audit,12,Semi slick 245,LH Front arch,94.006077,True
+Limit audit,14,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Limit audit,14,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Limit audit,14,Semi slick 245 (4),RH Rear wing,55.605985,True
+Limit audit,14,Semi slick 245 (3),LH Rear wing,55.605985,True
+Limit audit,14,Semi slick 245 (4),RH Rear arch,56.498014,True
+Limit audit,14,Semi slick 245 (3),LH Rear arch,56.498014,True
+Limit audit,14,Semi slick 245 (4),RH Rear apron,59.651535,True
+Limit audit,14,Semi slick 245 (3),LH Rear apron,59.651535,True
+Limit audit,14,Semi slick 245,LH Front wing,62.917292,True
+Limit audit,14,Semi slick 245 (2),RH Front wing,62.917292,True
+Limit audit,14,Semi slick 245,LH Front arch,63.707029,True
+Limit audit,14,Semi slick 245 (2),RH Front arch,63.707029,True
+Limit audit,14,Semi slick 245,LH Front wheel tub,65.0,True
+Limit audit,14,Semi slick 245 (2),RH Front wheel tub,65.0,True
+Limit audit,14,Semi slick 245,LH Front apron,74.446756,True
+Limit audit,14,Semi slick 245 (2),RH Front apron,74.446756,True
+Four corners,12,Semi slick 245,LH Front wheel tub,32.826493,True
+Four corners,12,Semi slick 245,LH Front wing,36.727655,True
+Four corners,12,Semi slick 245,LH Front arch,38.109379,True
+Four corners,12,Semi slick 245,LH Front apron,44.423564,True
+Four corners,12,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Four corners,12,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Four corners,12,Semi slick 245 (3),LH Rear wing,55.605985,True
+Four corners,12,Semi slick 245 (4),RH Rear wing,55.605985,True
+Four corners,12,Semi slick 245 (4),RH Rear arch,56.498014,True
+Four corners,12,Semi slick 245 (3),LH Rear arch,56.498014,True
+Four corners,12,Semi slick 245 (3),LH Rear apron,59.651535,True
+Four corners,12,Semi slick 245 (4),RH Rear apron,59.651535,True
+Four corners,12,Semi slick 245 (2),RH Front wing,62.917292,True
+Four corners,12,Semi slick 245 (2),RH Front arch,63.707029,True
+Four corners,12,Semi slick 245 (2),RH Front wheel tub,65.0,True
+Four corners,12,Semi slick 245 (2),RH Front apron,74.446756,True
+Four corners,24,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Four corners,24,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Four corners,24,Semi slick 245 (3),LH Rear wing,55.605985,True
+Four corners,24,Semi slick 245 (4),RH Rear wing,55.605985,True
+Four corners,24,Semi slick 245 (4),RH Rear arch,56.498014,True
+Four corners,24,Semi slick 245 (3),LH Rear arch,56.498014,True
+Four corners,24,Semi slick 245 (3),LH Rear apron,59.651535,True
+Four corners,24,Semi slick 245 (4),RH Rear apron,59.651535,True
+Four corners,24,Semi slick 245 (2),RH Front wing,62.917292,True
+Four corners,24,Semi slick 245,LH Front wing,63.596036,True
+Four corners,24,Semi slick 245 (2),RH Front arch,63.707029,True
+Four corners,24,Semi slick 245,LH Front wheel tub,64.233922,True
+Four corners,24,Semi slick 245,LH Front arch,64.488368,True
+Four corners,24,Semi slick 245 (2),RH Front wheel tub,65.0,True
+Four corners,24,Semi slick 245,LH Front apron,73.097071,True
+Four corners,24,Semi slick 245 (2),RH Front apron,74.446756,True
+Four corners,48,Semi slick 245 (2),RH Front wheel tub,32.826493,True
+Four corners,48,Semi slick 245 (2),RH Front wing,36.727655,True
+Four corners,48,Semi slick 245 (2),RH Front arch,38.109379,True
+Four corners,48,Semi slick 245 (2),RH Front apron,44.422952,True
+Four corners,48,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Four corners,48,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Four corners,48,Semi slick 245 (3),LH Rear wing,55.605985,True
+Four corners,48,Semi slick 245 (4),RH Rear wing,55.605985,True
+Four corners,48,Semi slick 245 (4),RH Rear arch,56.498014,True
+Four corners,48,Semi slick 245 (3),LH Rear arch,56.498014,True
+Four corners,48,Semi slick 245 (3),LH Rear apron,59.651535,True
+Four corners,48,Semi slick 245 (4),RH Rear apron,59.651535,True
+Four corners,48,Semi slick 245,LH Front wing,62.917292,True
+Four corners,48,Semi slick 245,LH Front arch,63.707029,True
+Four corners,48,Semi slick 245,LH Front wheel tub,65.0,True
+Four corners,48,Semi slick 245,LH Front apron,74.446756,True
+Four corners,60,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Four corners,60,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Four corners,60,Semi slick 245 (3),LH Rear wing,55.605985,True
+Four corners,60,Semi slick 245 (4),RH Rear wing,55.605985,True
+Four corners,60,Semi slick 245 (4),RH Rear arch,56.498014,True
+Four corners,60,Semi slick 245 (3),LH Rear arch,56.498014,True
+Four corners,60,Semi slick 245 (3),LH Rear apron,59.651535,True
+Four corners,60,Semi slick 245 (4),RH Rear apron,59.651535,True
+Four corners,60,Semi slick 245,LH Front wing,62.917292,True
+Four corners,60,Semi slick 245 (2),RH Front wing,63.596036,True
+Four corners,60,Semi slick 245,LH Front arch,63.707029,True
+Four corners,60,Semi slick 245 (2),RH Front wheel tub,64.233922,True
+Four corners,60,Semi slick 245 (2),RH Front arch,64.488368,True
+Four corners,60,Semi slick 245,LH Front wheel tub,65.0,True
+Four corners,60,Semi slick 245 (2),RH Front apron,73.097071,True
+Four corners,60,Semi slick 245,LH Front apron,74.446756,True
+Four corners,84,Semi slick 245 (3),LH Rear wheel tub,16.826493,True
+Four corners,84,Semi slick 245 (3),LH Rear wing,30.944135,True
+Four corners,84,Semi slick 245 (3),LH Rear apron,31.807993,True
+Four corners,84,Semi slick 245 (3),LH Rear arch,32.32585,True
+Four corners,84,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Four corners,84,Semi slick 245 (4),RH Rear wing,55.605985,True
+Four corners,84,Semi slick 245 (4),RH Rear arch,56.498014,True
+Four corners,84,Semi slick 245 (4),RH Rear apron,59.651535,True
+Four corners,84,Semi slick 245,LH Front wing,62.917292,True
+Four corners,84,Semi slick 245 (2),RH Front wing,62.917292,True
+Four corners,84,Semi slick 245,LH Front arch,63.707029,True
+Four corners,84,Semi slick 245 (2),RH Front arch,63.707029,True
+Four corners,84,Semi slick 245,LH Front wheel tub,65.0,True
+Four corners,84,Semi slick 245 (2),RH Front wheel tub,65.0,True
+Four corners,84,Semi slick 245,LH Front apron,74.446756,True
+Four corners,84,Semi slick 245 (2),RH Front apron,74.446756,True
+Four corners,96,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Four corners,96,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Four corners,96,Semi slick 245 (4),RH Rear wing,55.605985,True
+Four corners,96,Semi slick 245 (4),RH Rear arch,56.498014,True
+Four corners,96,Semi slick 245 (3),LH Rear wing,56.617465,True
+Four corners,96,Semi slick 245 (3),LH Rear arch,57.572316,True
+Four corners,96,Semi slick 245 (3),LH Rear apron,58.740777,True
+Four corners,96,Semi slick 245 (4),RH Rear apron,59.651535,True
+Four corners,96,Semi slick 245,LH Front wing,62.917292,True
+Four corners,96,Semi slick 245 (2),RH Front wing,62.917292,True
+Four corners,96,Semi slick 245,LH Front arch,63.707029,True
+Four corners,96,Semi slick 245 (2),RH Front arch,63.707029,True
+Four corners,96,Semi slick 245,LH Front wheel tub,65.0,True
+Four corners,96,Semi slick 245 (2),RH Front wheel tub,65.0,True
+Four corners,96,Semi slick 245,LH Front apron,74.446756,True
+Four corners,96,Semi slick 245 (2),RH Front apron,74.446756,True
+Four corners,120,Semi slick 245 (4),RH Rear wheel tub,16.826493,True
+Four corners,120,Semi slick 245 (4),RH Rear wing,30.944135,True
+Four corners,120,Semi slick 245 (4),RH Rear apron,31.807993,True
+Four corners,120,Semi slick 245 (4),RH Rear arch,32.32585,True
+Four corners,120,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Four corners,120,Semi slick 245 (3),LH Rear wing,55.605985,True
+Four corners,120,Semi slick 245 (3),LH Rear arch,56.498014,True
+Four corners,120,Semi slick 245 (3),LH Rear apron,59.651535,True
+Four corners,120,Semi slick 245,LH Front wing,62.917292,True
+Four corners,120,Semi slick 245 (2),RH Front wing,62.917292,True
+Four corners,120,Semi slick 245,LH Front arch,63.707029,True
+Four corners,120,Semi slick 245 (2),RH Front arch,63.707029,True
+Four corners,120,Semi slick 245,LH Front wheel tub,65.0,True
+Four corners,120,Semi slick 245 (2),RH Front wheel tub,65.0,True
+Four corners,120,Semi slick 245,LH Front apron,74.446756,True
+Four corners,120,Semi slick 245 (2),RH Front apron,74.446756,True
+Four corners,132,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Four corners,132,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Four corners,132,Semi slick 245 (3),LH Rear wing,55.605985,True
+Four corners,132,Semi slick 245 (3),LH Rear arch,56.498014,True
+Four corners,132,Semi slick 245 (4),RH Rear wing,56.617465,True
+Four corners,132,Semi slick 245 (4),RH Rear arch,57.572316,True
+Four corners,132,Semi slick 245 (4),RH Rear apron,58.740777,True
+Four corners,132,Semi slick 245 (3),LH Rear apron,59.651535,True
+Four corners,132,Semi slick 245,LH Front wing,62.917292,True
+Four corners,132,Semi slick 245 (2),RH Front wing,62.917292,True
+Four corners,132,Semi slick 245,LH Front arch,63.707029,True
+Four corners,132,Semi slick 245 (2),RH Front arch,63.707029,True
+Four corners,132,Semi slick 245,LH Front wheel tub,65.0,True
+Four corners,132,Semi slick 245 (2),RH Front wheel tub,65.0,True
+Four corners,132,Semi slick 245,LH Front apron,74.446756,True
+Four corners,132,Semi slick 245 (2),RH Front apron,74.446756,True
+Four corners,144,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Four corners,144,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Four corners,144,Semi slick 245 (3),LH Rear wing,55.605985,True
+Four corners,144,Semi slick 245 (4),RH Rear wing,55.605985,True
+Four corners,144,Semi slick 245 (3),LH Rear arch,56.498014,True
+Four corners,144,Semi slick 245 (4),RH Rear arch,56.498014,True
+Four corners,144,Semi slick 245 (4),RH Rear apron,59.651535,True
+Four corners,144,Semi slick 245 (3),LH Rear apron,59.651535,True
+Four corners,144,Semi slick 245,LH Front wing,62.917292,True
+Four corners,144,Semi slick 245 (2),RH Front wing,62.917292,True
+Four corners,144,Semi slick 245,LH Front arch,63.707029,True
+Four corners,144,Semi slick 245 (2),RH Front arch,63.707029,True
+Four corners,144,Semi slick 245,LH Front wheel tub,65.0,True
+Four corners,144,Semi slick 245 (2),RH Front wheel tub,65.0,True
+Four corners,144,Semi slick 245,LH Front apron,74.446756,True
+Four corners,144,Semi slick 245 (2),RH Front apron,74.446756,True
+Heave,20,Semi slick 245 (3),LH Rear wheel tub,16.826493,True
+Heave,20,Semi slick 245 (4),RH Rear wheel tub,16.826493,True
+Heave,20,Semi slick 245 (3),LH Rear wing,30.944135,True
+Heave,20,Semi slick 245 (4),RH Rear wing,30.944135,True
+Heave,20,Semi slick 245 (3),LH Rear apron,31.807993,True
+Heave,20,Semi slick 245 (4),RH Rear apron,31.807993,True
+Heave,20,Semi slick 245 (3),LH Rear arch,32.32585,True
+Heave,20,Semi slick 245 (4),RH Rear arch,32.32585,True
+Heave,20,Semi slick 245,LH Front wheel tub,32.826493,True
+Heave,20,Semi slick 245 (2),RH Front wheel tub,32.826493,True
+Heave,20,Semi slick 245 (2),RH Front wing,36.727655,True
+Heave,20,Semi slick 245,LH Front wing,36.727655,True
+Heave,20,Semi slick 245 (2),RH Front arch,38.109379,True
+Heave,20,Semi slick 245,LH Front arch,38.109379,True
+Heave,20,Semi slick 245 (2),RH Front apron,44.422952,True
+Heave,20,Semi slick 245,LH Front apron,44.423564,True
+Heave,60,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Heave,60,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Heave,60,Semi slick 245 (4),RH Rear wing,56.617465,True
+Heave,60,Semi slick 245 (3),LH Rear wing,56.617465,True
+Heave,60,Semi slick 245 (4),RH Rear arch,57.572316,True
+Heave,60,Semi slick 245 (3),LH Rear arch,57.572316,True
+Heave,60,Semi slick 245 (3),LH Rear apron,58.740777,True
+Heave,60,Semi slick 245 (4),RH Rear apron,58.740777,True
+Heave,60,Semi slick 245 (2),RH Front wing,63.596036,True
+Heave,60,Semi slick 245,LH Front wing,63.596036,True
+Heave,60,Semi slick 245 (2),RH Front wheel tub,64.233922,True
+Heave,60,Semi slick 245,LH Front wheel tub,64.233922,True
+Heave,60,Semi slick 245 (2),RH Front arch,64.488368,True
+Heave,60,Semi slick 245,LH Front arch,64.488368,True
+Heave,60,Semi slick 245 (2),RH Front apron,73.097071,True
+Heave,60,Semi slick 245,LH Front apron,73.097071,True
+Cross articulation,20,Semi slick 245 (4),RH Rear wheel tub,16.826493,True
+Cross articulation,20,Semi slick 245 (4),RH Rear wing,30.944135,True
+Cross articulation,20,Semi slick 245 (4),RH Rear apron,31.807993,True
+Cross articulation,20,Semi slick 245 (4),RH Rear arch,32.32585,True
+Cross articulation,20,Semi slick 245,LH Front wheel tub,32.826493,True
+Cross articulation,20,Semi slick 245,LH Front wing,36.727655,True
+Cross articulation,20,Semi slick 245,LH Front arch,38.109379,True
+Cross articulation,20,Semi slick 245,LH Front apron,44.423564,True
+Cross articulation,20,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Cross articulation,20,Semi slick 245 (3),LH Rear wing,56.617465,True
+Cross articulation,20,Semi slick 245 (3),LH Rear arch,57.572316,True
+Cross articulation,20,Semi slick 245 (3),LH Rear apron,58.740777,True
+Cross articulation,20,Semi slick 245 (2),RH Front wing,63.596036,True
+Cross articulation,20,Semi slick 245 (2),RH Front wheel tub,64.233922,True
+Cross articulation,20,Semi slick 245 (2),RH Front arch,64.488368,True
+Cross articulation,20,Semi slick 245 (2),RH Front apron,73.097071,True
+Cross articulation,60,Semi slick 245 (3),LH Rear wheel tub,16.826493,True
+Cross articulation,60,Semi slick 245 (3),LH Rear wing,30.944135,True
+Cross articulation,60,Semi slick 245 (3),LH Rear apron,31.807993,True
+Cross articulation,60,Semi slick 245 (3),LH Rear arch,32.32585,True
+Cross articulation,60,Semi slick 245 (2),RH Front wheel tub,32.826493,True
+Cross articulation,60,Semi slick 245 (2),RH Front wing,36.727655,True
+Cross articulation,60,Semi slick 245 (2),RH Front arch,38.109379,True
+Cross articulation,60,Semi slick 245 (2),RH Front apron,44.422952,True
+Cross articulation,60,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Cross articulation,60,Semi slick 245 (4),RH Rear wing,56.617465,True
+Cross articulation,60,Semi slick 245 (4),RH Rear arch,57.572316,True
+Cross articulation,60,Semi slick 245 (4),RH Rear apron,58.740777,True
+Cross articulation,60,Semi slick 245,LH Front wing,63.596036,True
+Cross articulation,60,Semi slick 245,LH Front wheel tub,64.233922,True
+Cross articulation,60,Semi slick 245,LH Front arch,64.488368,True
+Cross articulation,60,Semi slick 245,LH Front apron,73.097071,True
+Turn and compress,12,Semi slick 245,LH Front wheel tub,21.269838,True
+Turn and compress,12,Semi slick 245 (2),RH Front wheel tub,24.071031,True
+Turn and compress,12,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Turn and compress,12,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Turn and compress,12,Semi slick 245,LH Front apron,53.375781,True
+Turn and compress,12,Semi slick 245 (4),RH Rear wing,55.605985,True
+Turn and compress,12,Semi slick 245 (3),LH Rear wing,55.605985,True
+Turn and compress,12,Semi slick 245 (2),RH Front apron,55.780202,True
+Turn and compress,12,Semi slick 245 (4),RH Rear arch,56.498014,True
+Turn and compress,12,Semi slick 245 (3),LH Rear arch,56.498014,True
+Turn and compress,12,Semi slick 245 (3),LH Rear apron,59.651535,True
+Turn and compress,12,Semi slick 245 (4),RH Rear apron,59.651535,True
+Turn and compress,12,Semi slick 245 (2),RH Front wing,63.984005,True
+Turn and compress,12,Semi slick 245,LH Front wing,64.207544,True
+Turn and compress,12,Semi slick 245 (2),RH Front arch,64.73744,True
+Turn and compress,12,Semi slick 245,LH Front arch,64.966465,True
+Turn and compress,24,Semi slick 245,LH Front wheel tub,11.492172,True
+Turn and compress,24,Semi slick 245 (4),RH Rear wheel tub,21.404486,True
+Turn and compress,24,Semi slick 245 (2),RH Front wheel tub,24.345247,True
+Turn and compress,24,Semi slick 245 (4),RH Rear wing,33.893632,True
+Turn and compress,24,Semi slick 245 (4),RH Rear arch,35.275347,True
+Turn and compress,24,Semi slick 245 (4),RH Rear apron,35.502852,True
+Turn and compress,24,Semi slick 245,LH Front apron,39.252078,True
+Turn and compress,24,Semi slick 245,LH Front wing,39.819202,True
+Turn and compress,24,Semi slick 245,LH Front arch,40.815351,True
+Turn and compress,24,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Turn and compress,24,Semi slick 245 (2),RH Front apron,55.62277,True
+Turn and compress,24,Semi slick 245 (3),LH Rear wing,56.245317,True
+Turn and compress,24,Semi slick 245 (3),LH Rear arch,57.177973,True
+Turn and compress,24,Semi slick 245 (3),LH Rear apron,59.060022,True
+Turn and compress,24,Semi slick 245 (2),RH Front wing,86.150085,True
+Turn and compress,24,Semi slick 245 (2),RH Front arch,87.370338,True
+Turn and compress,36,Semi slick 245 (2),RH Front wheel tub,14.778403,True
+Turn and compress,36,Semi slick 245,LH Front wheel tub,20.959251,True
+Turn and compress,36,Semi slick 245 (3),LH Rear wheel tub,21.404486,True
+Turn and compress,36,Semi slick 245 (3),LH Rear wing,33.893632,True
+Turn and compress,36,Semi slick 245 (3),LH Rear arch,35.275347,True
+Turn and compress,36,Semi slick 245 (3),LH Rear apron,35.502852,True
+Turn and compress,36,Semi slick 245 (2),RH Front wing,39.669669,True
+Turn and compress,36,Semi slick 245 (2),RH Front apron,39.873708,True
+Turn and compress,36,Semi slick 245 (2),RH Front arch,40.700963,True
+Turn and compress,36,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Turn and compress,36,Semi slick 245,LH Front apron,52.665355,True
+Turn and compress,36,Semi slick 245 (4),RH Rear wing,56.245317,True
+Turn and compress,36,Semi slick 245 (4),RH Rear arch,57.177973,True
+Turn and compress,36,Semi slick 245 (4),RH Rear apron,59.060022,True
+Turn and compress,36,Semi slick 245,LH Front wing,86.748088,True
+Turn and compress,36,Semi slick 245,LH Front arch,87.97194,True
+Turn and compress,60,Semi slick 245 (2),RH Front wheel tub,21.269838,True
+Turn and compress,60,Semi slick 245,LH Front wheel tub,24.071031,True
+Turn and compress,60,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Turn and compress,60,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Turn and compress,60,Semi slick 245 (2),RH Front apron,53.375781,True
+Turn and compress,60,Semi slick 245 (3),LH Rear wing,55.605985,True
+Turn and compress,60,Semi slick 245 (4),RH Rear wing,55.605985,True
+Turn and compress,60,Semi slick 245,LH Front apron,55.780202,True
+Turn and compress,60,Semi slick 245 (3),LH Rear arch,56.498014,True
+Turn and compress,60,Semi slick 245 (4),RH Rear arch,56.498014,True
+Turn and compress,60,Semi slick 245 (4),RH Rear apron,59.651535,True
+Turn and compress,60,Semi slick 245 (3),LH Rear apron,59.651535,True
+Turn and compress,60,Semi slick 245,LH Front wing,63.984005,True
+Turn and compress,60,Semi slick 245 (2),RH Front wing,64.207544,True
+Turn and compress,60,Semi slick 245,LH Front arch,64.73744,True
+Turn and compress,60,Semi slick 245 (2),RH Front arch,64.966465,True
+Turn and compress,72,Semi slick 245,LH Front wheel tub,14.778403,True
+Turn and compress,72,Semi slick 245 (2),RH Front wheel tub,20.959251,True
+Turn and compress,72,Semi slick 245 (4),RH Rear wheel tub,21.404486,True
+Turn and compress,72,Semi slick 245 (4),RH Rear wing,33.893632,True
+Turn and compress,72,Semi slick 245 (4),RH Rear arch,35.275347,True
+Turn and compress,72,Semi slick 245 (4),RH Rear apron,35.502852,True
+Turn and compress,72,Semi slick 245,LH Front wing,39.669669,True
+Turn and compress,72,Semi slick 245,LH Front apron,39.873708,True
+Turn and compress,72,Semi slick 245,LH Front arch,40.700963,True
+Turn and compress,72,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Turn and compress,72,Semi slick 245 (2),RH Front apron,52.665355,True
+Turn and compress,72,Semi slick 245 (3),LH Rear wing,56.245317,True
+Turn and compress,72,Semi slick 245 (3),LH Rear arch,57.177973,True
+Turn and compress,72,Semi slick 245 (3),LH Rear apron,59.060022,True
+Turn and compress,72,Semi slick 245 (2),RH Front wing,86.748088,True
+Turn and compress,72,Semi slick 245 (2),RH Front arch,87.97194,True
+Turn and compress,84,Semi slick 245 (2),RH Front wheel tub,11.492172,True
+Turn and compress,84,Semi slick 245 (3),LH Rear wheel tub,21.404486,True
+Turn and compress,84,Semi slick 245,LH Front wheel tub,24.345247,True
+Turn and compress,84,Semi slick 245 (3),LH Rear wing,33.893632,True
+Turn and compress,84,Semi slick 245 (3),LH Rear arch,35.275347,True
+Turn and compress,84,Semi slick 245 (3),LH Rear apron,35.502852,True
+Turn and compress,84,Semi slick 245 (2),RH Front apron,39.252078,True
+Turn and compress,84,Semi slick 245 (2),RH Front wing,39.819202,True
+Turn and compress,84,Semi slick 245 (2),RH Front arch,40.815351,True
+Turn and compress,84,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Turn and compress,84,Semi slick 245,LH Front apron,55.62277,True
+Turn and compress,84,Semi slick 245 (4),RH Rear wing,56.245317,True
+Turn and compress,84,Semi slick 245 (4),RH Rear arch,57.177973,True
+Turn and compress,84,Semi slick 245 (4),RH Rear apron,59.060022,True
+Turn and compress,84,Semi slick 245,LH Front wing,86.150085,True
+Turn and compress,84,Semi slick 245,LH Front arch,87.370338,True
+Steering sweep,20,Semi slick 245,LH Front wheel tub,17.090426,True
+Steering sweep,20,Semi slick 245 (2),RH Front wheel tub,20.342046,True
+Steering sweep,20,Semi slick 245,LH Front apron,48.666775,True
+Steering sweep,20,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Steering sweep,20,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Steering sweep,20,Semi slick 245 (2),RH Front apron,52.462817,True
+Steering sweep,20,Semi slick 245 (3),LH Rear wing,55.605985,True
+Steering sweep,20,Semi slick 245 (4),RH Rear wing,55.605985,True
+Steering sweep,20,Semi slick 245 (3),LH Rear arch,56.498014,True
+Steering sweep,20,Semi slick 245 (4),RH Rear arch,56.498014,True
+Steering sweep,20,Semi slick 245 (4),RH Rear apron,59.651535,True
+Steering sweep,20,Semi slick 245 (3),LH Rear apron,59.651535,True
+Steering sweep,20,Semi slick 245 (2),RH Front wing,64.29131,True
+Steering sweep,20,Semi slick 245,LH Front wing,64.634567,True
+Steering sweep,20,Semi slick 245 (2),RH Front arch,65.05231,True
+Steering sweep,20,Semi slick 245,LH Front arch,65.404233,True
+Steering sweep,60,Semi slick 245 (2),RH Front wheel tub,17.090426,True
+Steering sweep,60,Semi slick 245,LH Front wheel tub,20.342046,True
+Steering sweep,60,Semi slick 245 (2),RH Front apron,48.666775,True
+Steering sweep,60,Semi slick 245 (4),RH Rear wheel tub,49.0,True
+Steering sweep,60,Semi slick 245 (3),LH Rear wheel tub,49.0,True
+Steering sweep,60,Semi slick 245,LH Front apron,52.462817,True
+Steering sweep,60,Semi slick 245 (3),LH Rear wing,55.605985,True
+Steering sweep,60,Semi slick 245 (4),RH Rear wing,55.605985,True
+Steering sweep,60,Semi slick 245 (3),LH Rear arch,56.498014,True
+Steering sweep,60,Semi slick 245 (4),RH Rear arch,56.498014,True
+Steering sweep,60,Semi slick 245 (4),RH Rear apron,59.651535,True
+Steering sweep,60,Semi slick 245 (3),LH Rear apron,59.651535,True
+Steering sweep,60,Semi slick 245,LH Front wing,64.29131,True
+Steering sweep,60,Semi slick 245 (2),RH Front wing,64.634567,True
+Steering sweep,60,Semi slick 245,LH Front arch,65.05231,True
+Steering sweep,60,Semi slick 245 (2),RH Front arch,65.404233,True
