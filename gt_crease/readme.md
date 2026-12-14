@@ -1,0 +1,44 @@
+# Kestrel GT | Articulated octagonal sedan
+
+Extract the complete folder. Keep each components directory next to its assemblies. All dimensions below are in mm unless marked otherwise. The files are design studies.
+
+## Start here
+
+| Open in SolidCraft | Motion study or view | Purpose |
+| --- | --- | --- |
+| kestrel_gt_crease.scasm | Four corners | Each wheel moves independently. The unibody is the fixed reference. |
+| kestrel_gt_crease.scasm | Turn and compress | Rack steering and suspension move together. |
+| body_motion.scasm | Body dynamics | The body rolls, pitches and moves vertically relative to the wheels. |
+| active_chassis.scasm | Cross articulation | Opposite corners move together on the rolling platform. |
+| active_corner.scasm | Spring travel | Left front suspension, wheel omitted so the coilover is visible. |
+| spring_lab/spring_lab.scasm | Pulse response | Replay of the isolated strut force simulation. |
+| active_body.scasm | Frame | 423-body structure with 90 native fillet welds. |
+| base_frame.scasm | Lower structure | Lower frame, rocker sections and drive cradles. |
+
+The main car has eight studies including the doors and liftback. For a quick check, scrub Four corners to step 12, then 24. Return to step 0 before trying manual drives. The 127-joint car and the 156-joint body study share the same linked geometry. The fixed-reference model and the body motion model use different constraints. See suspension.md for joint names and limits.
+
+## Continuous side profile
+
+The widest part of the skin is at Z = 820 mm. Upper facets incline inward by 28.59 degrees from vertical and carry through the side glazing to the roof. The lower facets incline inward by 5 degrees. The matching sloped door hinges allow the four doors to sweep clear of the fenders and one another. The daylight opening ends at the rear door. The fixed rear quarter window and the stepped shoulder behind it have been removed. Each exterior quarter is one continuous 1.8 mm solid with a 4 mm inside bend radius and 5.8 mm outside radius.
+
+The main body has become wider at the crease. The upper glass and roof widths now follow the new draft. The rear corners have less plan taper than the earlier octagonal study. Check the rearward field of view, aperture seals, wheel splash liners, end details and service access before treating this as production geometry.
+
+## Bare structure and skins
+
+Open active_body.scasm for the body without the outer panels. The side rails, pierced quarter reinforcements, rocker connections, floor, cradles, towers and wheel tubs remain. The CAD body name Rear wing in 30_quarters.scprt now refers to the structural inner ring. The exterior rear sheet is Rear outer in 32_shoulder_returns.scprt. The front fenders are in 31_fenders.scprt. The vehicle assemblies position these outer skins as fixed components. Their cleats are conceptual and the removable panel fasteners and seals still need detailing.
+
+The 90 native fillets in active_body.scasm include 48 new quarter welds. The inner ring connects to the rear tub, apron, rocker, C-pillar heel, upper waist rail and the boxed section over the rear wheel. See weld_index.csv for actual body and face references. Welds are authored in the structural assembly. The other studies reference the same geometry with assembly constraints. A built weld is a geometry result. Strength, fatigue, corrosion performance, crash and rollover response have not been established.
+
+The flat_patterns folder has 56 native sheet blanks. The six new bent inner reinforcements have 16 bends. The panel_development folder adds four calculated outer-skin patterns, one per handed pair. These are approximate layouts with nominal dimensions. Confirm material, bend allowances, fabrication sequence, joining method, tooling, tolerances and attachment design separately. No fabrication release is implied.
+
+The PNG and GIF views supplied with this revision use SolidCraft. The longer evolution film includes earlier Blender studio renders. The inner reinforcement view is separate from the complete vehicle.
+
+## Motion and limits
+
+The four corners each use 16 rigid half turns, pivoted at the cuts and seats. Their motion follows the strut stroke. See spring_lab/readme.md for the independent force and damping example. Neither the segmented links nor that illustrative rate specifies a physical spring.
+
+The body study has a three-axis datum mechanism and rigid attachments between body systems. Its prescribed keyframes put the body through ±1.84 degrees of roll, ±1.12 degrees of pitch and 31 down to 32 up, with neutral returns. Wheel heights are coordinated geometrically. At the 13 checked keyframes the tire bounding-box centers stay within 0.04 of 330. The model has no road contact, gravity settle or force-driven whole-car response.
+
+The smallest sampled front tire gap is 4.935 at full compression and steering lock. Reserve more room before physical use. The Turn and compress demonstration limits the steering input to ±220 degrees, where the sampled minimum is 11.492. The mechanism retains the separate ±250 degree limit for inspection.
+
+Check files record 29 suspension poses, 13 body poses, 27 door poses and 41 combinations of hatch and doors. Door and hatch tests check moving panels against the rest of the vehicle. The motion checks skip pairs within rigid occurrences. Samples do not establish continuous clearance or cover tire deformation, flex or manufacturing variation.

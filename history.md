@@ -8,4 +8,8 @@ The preceding design was gt_faceted. It restores the segmented top profile, keep
 
 The circular study is gt_taper. It keeps the segmented roof, narrows the overhangs and introduces circular wheel openings. The further inner tub change is recorded separately. View compare.html and kestrel_evolution.mp4 in that folder.
 
-The hexagonal study in gt_hexagon uses four bends per tub. The octagonal study in gt_octagon uses six bends per tub. Both keep the tapered plan and 680 mm tire diameter. Open gt_octagon/compare.html to compare all three designs or gt_octagon/kestrel_evolution.mp4 for the updated sequence of saved views. The latest complete vehicle is gt_octagon/kestrel_gt_octagon.scasm.
+The hexagonal study in gt_hexagon uses four bends per tub. The octagonal study in gt_octagon uses six bends per tub. Both keep the tapered plan and 680 mm tire diameter. Open gt_octagon/compare.html to compare all three designs or gt_octagon/kestrel_evolution.mp4 for the updated sequence of saved views. The octagonal baseline is gt_octagon/kestrel_gt_octagon.scasm.
+
+The gt_active revision adds the welded quarter reinforcements, independent four-corner suspension, linked half-turn spring segments and body-motion rig. The joint studies use prescribed motion. A separate spring_lab demonstrates a force pulse.
+
+The current car is gt_crease/kestrel_gt_crease.scasm. It has a continuous folded side, a 28.59 degree upper slope, inclined hinges and a separate bare structure in active_body.scasm. The short movie in views/structure_motion.mp4 shows the latest design work. The longer views/kestrel_evolution.mp4 starts at the original platform. Both follow saved milestones.
