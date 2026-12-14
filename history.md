@@ -12,4 +12,6 @@ The hexagonal study in gt_hexagon uses four bends per tub. The octagonal study i
 
 The gt_active revision adds the welded quarter reinforcements, independent four-corner suspension, linked half-turn spring segments and body-motion rig. The joint studies use prescribed motion. A separate spring_lab demonstrates a force pulse.
 
-The current car is gt_crease/kestrel_gt_crease.scasm. It has a continuous folded side, a 28.59 degree upper slope, inclined hinges and a separate bare structure in active_body.scasm. The short movie in views/structure_motion.mp4 shows the latest design work. The longer views/kestrel_evolution.mp4 starts at the original platform. Both follow saved milestones.
+The folded side checkpoint is gt_crease/kestrel_gt_crease.scasm. It has a continuous folded side, a 28.59 degree upper slope, inclined hinges and a separate bare structure in active_body.scasm. The short movie in views/structure_motion.mp4 shows the latest design work. The longer views/kestrel_evolution.mp4 starts at the original platform. Both follow saved milestones.
+
+The current car is gt_nose/kestrel_gt_nose.scasm. This revision starts the plan taper at the B-pillars, carries the 45 degree returns through the headlamps and bumper and lifts the chin. Open gt_nose/active_corner.scasm and play Steer and bump for the new wheel ends. The folder views includes the native SolidCraft renders and motion clip for the next time-lapse edit.

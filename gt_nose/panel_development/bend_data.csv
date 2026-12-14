@@ -1,0 +1,5 @@
+part,width_mm,height_mm,bend_line_y_mm,bend_angle_deg,radius_mm,thickness_mm,k_factor,allowance_mm,quantity
+front_door,1010.0,716.6603,601.4749,33.59038,4,1.8,0.42,2.788266,2
+rear_door,828.0,737.6815,601.4749,33.59038,4,1.8,0.42,2.788266,2
+rear_quarter,1407.0,1180.4832,634.601,33.59038,4,1.8,0.42,2.788266,2
+front_fender,1329.0,724.2551,634.601,33.59038,4,1.8,0.42,2.788266,2
