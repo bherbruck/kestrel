@@ -1,0 +1,1117 @@
+[
+  {
+    "bodies": [
+      "Upper pivot A"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Upper pivot A"
+    ],
+    "feature": 1,
+    "ms": 4.1259,
+    "name": "Upper pivot A",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Upper pivot B"
+    ],
+    "feature": 2,
+    "ms": 3.0308,
+    "name": "Upper pivot B",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Upper ball housing"
+    ],
+    "feature": 3,
+    "ms": 3.7456,
+    "name": "Upper ball housing",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "Upper bend path",
+    "projected": null,
+    "sketch": 4,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 4,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.end",
+        "a1.center"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 7,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 9,
+      "solved": true
+    }
+  },
+  {
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "result": {
+      "changed": 3,
+      "fixed": true
+    },
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "dof": 0,
+    "failing": [],
+    "planar_dof": 0,
+    "profiles": 0,
+    "status": "solved",
+    "wires_solve": null
+  },
+  {
+    "profiles": 0,
+    "sketch": 4
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Upper swept tube"
+    ],
+    "feature": 5,
+    "ms": 9.862400000000001,
+    "name": "Upper swept tube",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube",
+      "Upper straight tube"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Upper straight tube"
+    ],
+    "feature": 6,
+    "ms": 3.7727,
+    "name": "Upper straight tube",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube",
+      "Upper straight tube"
+    ],
+    "changed_bodies": [
+      "Upper swept tube"
+    ],
+    "created_bodies": [],
+    "feature": 7,
+    "ms": 42.1717,
+    "name": "Upper swept tube bore",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube",
+      "Upper straight tube"
+    ],
+    "changed_bodies": [
+      "Upper straight tube"
+    ],
+    "created_bodies": [],
+    "feature": 8,
+    "ms": 12.9943,
+    "name": "Upper straight tube bore",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube",
+      "Upper straight tube"
+    ],
+    "changed_bodies": [
+      "Upper swept tube"
+    ],
+    "created_bodies": [],
+    "feature": 9,
+    "ms": 41.67209999999999,
+    "name": "Upper swept tube cope Upper pivot A",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube",
+      "Upper straight tube"
+    ],
+    "changed_bodies": [
+      "Upper swept tube"
+    ],
+    "created_bodies": [],
+    "feature": 10,
+    "ms": 51.1749,
+    "name": "Upper swept tube cope Upper ball housing",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube",
+      "Upper straight tube"
+    ],
+    "changed_bodies": [
+      "Upper straight tube"
+    ],
+    "created_bodies": [],
+    "feature": 11,
+    "ms": 43.4362,
+    "name": "Upper straight tube cope Upper pivot B",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube",
+      "Upper straight tube"
+    ],
+    "changed_bodies": [
+      "Upper straight tube"
+    ],
+    "created_bodies": [],
+    "feature": 12,
+    "ms": 49.399899999999995,
+    "name": "Upper straight tube cope Upper ball housing",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube",
+      "Upper straight tube"
+    ],
+    "changed_bodies": [
+      "Upper pivot A"
+    ],
+    "created_bodies": [],
+    "feature": 13,
+    "ms": 12.6717,
+    "name": "Upper pivot A bore",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube",
+      "Upper straight tube",
+      "Upper pivot A liner"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Upper pivot A liner"
+    ],
+    "feature": 14,
+    "ms": 2.3636,
+    "name": "Upper pivot A liner",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube",
+      "Upper straight tube",
+      "Upper pivot A liner"
+    ],
+    "changed_bodies": [
+      "Upper pivot A liner"
+    ],
+    "created_bodies": [],
+    "feature": 15,
+    "ms": 11.7019,
+    "name": "Upper pivot A liner bore",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube",
+      "Upper straight tube",
+      "Upper pivot A liner"
+    ],
+    "changed_bodies": [
+      "Upper pivot B"
+    ],
+    "created_bodies": [],
+    "feature": 16,
+    "ms": 11.6796,
+    "name": "Upper pivot B bore",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube",
+      "Upper straight tube",
+      "Upper pivot A liner",
+      "Upper pivot B liner"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Upper pivot B liner"
+    ],
+    "feature": 17,
+    "ms": 2.8964,
+    "name": "Upper pivot B liner",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube",
+      "Upper straight tube",
+      "Upper pivot A liner",
+      "Upper pivot B liner"
+    ],
+    "changed_bodies": [
+      "Upper pivot B liner"
+    ],
+    "created_bodies": [],
+    "feature": 18,
+    "ms": 10.584700000000002,
+    "name": "Upper pivot B liner bore",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube",
+      "Upper straight tube",
+      "Upper pivot A liner",
+      "Upper pivot B liner"
+    ],
+    "changed_bodies": [
+      "Upper ball housing"
+    ],
+    "created_bodies": [],
+    "feature": 19,
+    "ms": 10.9748,
+    "name": "Upper ball housing bore",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "appearance": {
+      "color": "#516378",
+      "name": "Custom",
+      "opacity": 1.0,
+      "pbr": {
+        "dielectric_ior": 1.5,
+        "metallic": 0.74,
+        "roughness": 0.33
+      }
+    },
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "appearance": {
+      "color": "#cc9650",
+      "name": "Custom",
+      "opacity": 1.0,
+      "pbr": {
+        "dielectric_ior": 1.5,
+        "metallic": 0.74,
+        "roughness": 0.33
+      }
+    },
+    "bodies": [
+      "Upper pivot A liner",
+      "Upper pivot B liner"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "appearance": {
+      "color": "#95abc0",
+      "name": "Custom",
+      "opacity": 1.0,
+      "pbr": {
+        "dielectric_ior": 1.5,
+        "metallic": 0.74,
+        "roughness": 0.33
+      }
+    },
+    "bodies": [
+      "Upper swept tube",
+      "Upper straight tube"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube",
+      "Upper straight tube",
+      "Upper pivot A liner",
+      "Upper pivot B liner",
+      "Upper cup"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Upper cup"
+    ],
+    "feature": 20,
+    "ms": 2.9482000000000004,
+    "name": "Upper cup",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube",
+      "Upper straight tube",
+      "Upper pivot A liner",
+      "Upper pivot B liner",
+      "Upper cup"
+    ],
+    "changed_bodies": [
+      "Upper cup"
+    ],
+    "created_bodies": [],
+    "feature": 21,
+    "ms": 8.3335,
+    "name": "Upper cup seat",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube",
+      "Upper straight tube",
+      "Upper pivot A liner",
+      "Upper pivot B liner",
+      "Upper cup",
+      "Upper socket"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Upper socket"
+    ],
+    "feature": 22,
+    "ms": 2.4666,
+    "name": "Upper socket",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube",
+      "Upper straight tube",
+      "Upper pivot A liner",
+      "Upper pivot B liner",
+      "Upper cup",
+      "Upper socket"
+    ],
+    "changed_bodies": [
+      "Upper socket"
+    ],
+    "created_bodies": [],
+    "feature": 23,
+    "ms": 11.6706,
+    "name": "Upper socket opening",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube",
+      "Upper straight tube",
+      "Upper pivot A liner",
+      "Upper pivot B liner",
+      "Upper cup",
+      "Upper socket"
+    ],
+    "changed_bodies": [
+      "Upper socket"
+    ],
+    "created_bodies": [],
+    "feature": 24,
+    "ms": 15.1219,
+    "name": "Upper socket seat",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube",
+      "Upper straight tube",
+      "Upper pivot A liner",
+      "Upper pivot B liner",
+      "Upper cup",
+      "Upper socket",
+      "Upper flange"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Upper flange"
+    ],
+    "feature": 25,
+    "ms": 2.7704999999999997,
+    "name": "Upper flange",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Upper pivot A",
+      "Upper pivot B",
+      "Upper ball housing",
+      "Upper swept tube",
+      "Upper straight tube",
+      "Upper pivot A liner",
+      "Upper pivot B liner",
+      "Upper cup",
+      "Upper socket"
+    ],
+    "changed_bodies": [
+      "Upper cup"
+    ],
+    "created_bodies": [],
+    "feature": 26,
+    "ms": 3.6698,
+    "name": "Upper flange union",
+    "removed_bodies": [
+      "Upper flange"
+    ],
+    "warning": null
+  },
+  {
+    "appearance": {
+      "color": "#d5a462",
+      "name": "Custom",
+      "opacity": 1.0,
+      "pbr": {
+        "dielectric_ior": 1.5,
+        "metallic": 0.73,
+        "roughness": 0.34
+      }
+    },
+    "bodies": [
+      "Upper cup",
+      "Upper socket"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "bodies": [
+      {
+        "area_mm2": 18774.157697852632,
+        "bbox": {
+          "max": [
+            210.0,
+            490.00000000000006,
+            472.00000000000006
+          ],
+          "min": [
+            134.99999999999997,
+            445.99999999999994,
+            427.99999999999994
+          ]
+        },
+        "center_of_mass": [
+          172.5,
+          468.0,
+          450.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 6,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 2
+        },
+        "faces": 4,
+        "kernel": {
+          "edges": 6,
+          "faces": 4,
+          "shells": 1,
+          "vertices": 4
+        },
+        "mass_g": 87.5373376996262,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Upper pivot A",
+        "notes": [],
+        "vertices": 4,
+        "volume_mm3": 67858.4013175397
+      },
+      {
+        "area_mm2": 18774.157697852635,
+        "bbox": {
+          "max": [
+            -134.99999999999997,
+            490.00000000000006,
+            472.00000000000006
+          ],
+          "min": [
+            -210.0,
+            445.99999999999994,
+            427.99999999999994
+          ]
+        },
+        "center_of_mass": [
+          -172.5,
+          468.0,
+          450.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 6,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 2
+        },
+        "faces": 4,
+        "kernel": {
+          "edges": 6,
+          "faces": 4,
+          "shells": 1,
+          "vertices": 4
+        },
+        "mass_g": 87.5373376996262,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Upper pivot B",
+        "notes": [],
+        "vertices": 4,
+        "volume_mm3": 67858.4013175397
+      },
+      {
+        "area_mm2": 12723.450247038665,
+        "bbox": {
+          "max": [
+            29.000000000000004,
+            761.0000000000001,
+            466.0000000000001
+          ],
+          "min": [
+            -29.000000000000007,
+            702.9999999999999,
+            433.99999999999994
+          ]
+        },
+        "center_of_mass": [
+          -5.774770822772363e-15,
+          732.0,
+          450.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 6,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 2
+        },
+        "faces": 4,
+        "kernel": {
+          "edges": 6,
+          "faces": 4,
+          "shells": 1,
+          "vertices": 4
+        },
+        "mass_g": 75.86569267300914,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Upper ball housing",
+        "notes": [],
+        "vertices": 4,
+        "volume_mm3": 58810.614475200884
+      },
+      {
+        "area_mm2": 51115.65713953014,
+        "bbox": {
+          "max": [
+            190.18031874817646,
+            730.1112840131777,
+            465.0
+          ],
+          "min": [
+            11.781956399452568,
+            484.09347693943783,
+            435.0
+          ]
+        },
+        "center_of_mass": [
+          125.21051571065343,
+          617.6208710385113,
+          450.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 14,
+        "face_types": {
+          "cylinder": 6,
+          "other": 2
+        },
+        "faces": 8,
+        "kernel": {
+          "edges": 17,
+          "faces": 9,
+          "shells": 1,
+          "vertices": 10
+        },
+        "mass_g": 97.79187483116297,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Upper swept tube",
+        "notes": [],
+        "vertices": 8,
+        "volume_mm3": 75807.65490787827
+      },
+      {
+        "area_mm2": 46517.630256351564,
+        "bbox": {
+          "max": [
+            -1.8855481681008044,
+            720.2151427555016,
+            464.99999981692525
+          ],
+          "min": [
+            -186.95047138505137,
+            484.09347791050806,
+            434.9999999533979
+          ]
+        },
+        "center_of_mass": [
+          -93.18893055227079,
+          598.7099553634013,
+          450.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 6,
+        "face_types": {
+          "cylinder": 4
+        },
+        "faces": 4,
+        "kernel": {
+          "edges": 9,
+          "faces": 5,
+          "shells": 1,
+          "vertices": 6
+        },
+        "mass_g": 88.77057303471653,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Upper straight tube",
+        "notes": [],
+        "vertices": 4,
+        "volume_mm3": 68814.39770133064
+      },
+      {
+        "area_mm2": 11270.526476606443,
+        "bbox": {
+          "max": [
+            210.00000000000003,
+            481.99999999999994,
+            464.00000000000006
+          ],
+          "min": [
+            134.99999999999997,
+            454.0,
+            435.99999999999994
+          ]
+        },
+        "center_of_mass": [
+          172.5,
+          468.0,
+          450.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 6,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 2
+        },
+        "faces": 4,
+        "kernel": {
+          "edges": 6,
+          "faces": 4,
+          "shells": 1,
+          "vertices": 4
+        },
+        "mass_g": 39.136484729874425,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Upper pivot A liner",
+        "notes": [],
+        "vertices": 4,
+        "volume_mm3": 30338.36025571661
+      },
+      {
+        "area_mm2": 11270.526476606443,
+        "bbox": {
+          "max": [
+            -134.99999999999997,
+            481.99999999999994,
+            464.00000000000006
+          ],
+          "min": [
+            -210.00000000000003,
+            454.0,
+            435.99999999999994
+          ]
+        },
+        "center_of_mass": [
+          -172.5,
+          468.0,
+          450.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 6,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 2
+        },
+        "faces": 4,
+        "kernel": {
+          "edges": 6,
+          "faces": 4,
+          "shells": 1,
+          "vertices": 4
+        },
+        "mass_g": 39.13648472987443,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Upper pivot B liner",
+        "notes": [],
+        "vertices": 4,
+        "volume_mm3": 30338.360255716616
+      },
+      {
+        "area_mm2": 4409.570864505169,
+        "bbox": {
+          "max": [
+            18.00000000000001,
+            750.0,
+            468.0000000000001
+          ],
+          "min": [
+            -18.00000000000001,
+            714.0,
+            449.99999999999994
+          ]
+        },
+        "center_of_mass": [
+          -5.2264676380758004e-14,
+          732.0,
+          461.22294047865313
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 8,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 3,
+          "sphere": 1
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 9,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 7
+        },
+        "mass_g": 13.151968951359576,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Upper cup",
+        "notes": [],
+        "vertices": 6,
+        "volume_mm3": 10195.324768495795
+      },
+      {
+        "area_mm2": 3533.839562826695,
+        "bbox": {
+          "max": [
+            16.000000000000025,
+            748.0,
+            450.00000000000006
+          ],
+          "min": [
+            -16.000000000000025,
+            716.0,
+            433.99999999999994
+          ]
+        },
+        "center_of_mass": [
+          -4.379917996702625e-14,
+          732.0,
+          441.06792479706456
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 9,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 2,
+          "sphere": 1
+        },
+        "faces": 5,
+        "kernel": {
+          "edges": 9,
+          "faces": 5,
+          "shells": 1,
+          "vertices": 6
+        },
+        "mass_g": 8.478198929441259,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Upper socket",
+        "notes": [],
+        "vertices": 6,
+        "volume_mm3": 6572.247232125007
+      }
+    ],
+    "body_count": 9,
+    "total": {
+      "area_mm2": 178389.51641917037,
+      "edges": 67,
+      "faces": 43,
+      "mass_g": 537.4059532786908,
+      "open_bodies_skipped": 0,
+      "vertices": 44,
+      "volume_mm3": 416593.76223154325
+    }
+  },
+  {
+    "boolean_ms": 471.097,
+    "budget_exceeded": false,
+    "budget_s": 65.0,
+    "checked": 9,
+    "count": 0,
+    "interferences": [],
+    "ms": 199.218,
+    "pairs_candidate": 13,
+    "pairs_cleared": 4,
+    "pairs_excluded": 0,
+    "pairs_intersected": 9,
+    "pairs_not_checked": 0,
+    "skipped_pairs": 0,
+    "slowest": [
+      {
+        "a": "Upper pivot B",
+        "b": "Upper straight tube",
+        "boolean_ms": 93.339,
+        "ms": 93.344,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Upper ball housing",
+        "b": "Upper swept tube",
+        "boolean_ms": 92.332,
+        "ms": 92.338,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Upper ball housing",
+        "b": "Upper straight tube",
+        "boolean_ms": 91.375,
+        "ms": 91.383,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Upper pivot A",
+        "b": "Upper swept tube",
+        "boolean_ms": 73.114,
+        "ms": 73.134,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Upper ball housing",
+        "b": "Upper socket",
+        "boolean_ms": 27.848,
+        "ms": 27.853,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Upper cup",
+        "b": "Upper socket",
+        "boolean_ms": 26.336,
+        "ms": 26.341,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Upper pivot B",
+        "b": "Upper pivot B liner",
+        "boolean_ms": 23.234,
+        "ms": 23.242,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Upper ball housing",
+        "b": "Upper cup",
+        "boolean_ms": 22.829,
+        "ms": 22.835,
+        "tessellate_ms": 0.0
+      }
+    ],
+    "tessellate_ms": 0.0,
+    "threads": 9,
+    "truncated": false,
+    "unchecked": []
+  }
+]

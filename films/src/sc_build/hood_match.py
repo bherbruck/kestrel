@@ -1,0 +1,75 @@
+import bpy as b,numpy as np,sys,os,time,math
+from mathutils import Vector,Matrix
+sys.path.insert(0,os.getcwd())
+from sequence import *
+import bpy as b
+a=sys.argv[sys.argv.index('--')+1:]
+test='test' in a
+b.ops.wm.read_factory_settings(use_empty=True)
+sc=b.context.scene;rr=sc.render;rr.engine='CYCLES'
+prefs=b.context.preferences.addons['cycles'].preferences
+prefs.compute_device_type='OPTIX';prefs.get_devices()
+for dev in prefs.devices:dev.use=dev.type=='OPTIX'
+cc=sc.cycles;cc.device='GPU';cc.samples=4 if test else 8
+cc.use_denoising=True;cc.denoiser='OPENIMAGEDENOISE';cc.denoising_use_gpu=True;cc.denoising_input_passes='RGB_ALBEDO_NORMAL'
+cc.use_adaptive_sampling=False;cc.max_bounces=3;cc.glossy_bounces=2;cc.diffuse_bounces=1;cc.transmission_bounces=1;cc.transparent_max_bounces=4;cc.sample_clamp_indirect=4
+rr.use_persistent_data=True;rr.resolution_x=1920;rr.resolution_y=1080;rr.resolution_percentage=50 if test else 100
+rr.fps=24;rr.image_settings.file_format='PNG';rr.image_settings.color_mode='RGB';rr.image_settings.compression=5
+sc.view_settings.view_transform='AgX';sc.view_settings.look='AgX - Medium High Contrast'
+sc.world=b.data.worlds.new('atelier');sc.world.use_nodes=True
+bg=sc.world.node_tree.nodes.get('Background');bg.inputs[0].default_value=(.19,.235,.35,1);bg.inputs[1].default_value=.16;sc.view_settings.exposure=-.46
+def obj(n,data=None):
+ o=b.data.objects.new(n,data);sc.collection.objects.link(o);return o
+def mat(n,c,m=.1,r=.34,emit=0):
+ u=b.data.materials.new(n);u.use_nodes=True
+ s=u.node_tree.nodes.get('Principled BSDF').inputs
+ s['Base Color'].default_value=(*c,1);s['Metallic'].default_value=m;s['Roughness'].default_value=r
+ s['Emission Strength'].default_value=emit;s['Emission Color'].default_value=(*c,1)
+ if n=='skin':s['Coat Weight'].default_value=.42;s['Coat Roughness'].default_value=.2
+ return u
+settings=dict(glass=((.006,.017,.026),.63,.095),skin=((.245,.32,.428),.79,.247),black=((.003,.004,.006),.23,.34),rim=((.038,.041,.052),.74,.21),rubber=((.012,.014,.018),.0,.51),led=((.63,.9,1),.27,.18,3.4),red=((1,.016,.004),.17,.21,2),amber=((.89,.29,.018),.45,.27),spring=((.022,.32,.73),.46,.22),cabin=((.085,.116,.148),.0,.49),drive=((.16,.22,.29),.65,.26),trim=((.021,.027,.038),.42,.32),alloy=((.37,.46,.57),.86,.24))
+mats=[]
+for k in json.load(open('tubular/materials.json')):
+ if isinstance(k,list):mats.append(mat('steel',[q**2.2 for q in k[1]],.54,.304))
+ else:mats.append(mat(k,*settings[k]))
+model=np.load('tubular/stage_mesh.npz')
+obs={}
+from hood_path import pose
+for key in names+['Logo']:
+ me=b.data.meshes.new(key);vs,fs,mi=[model[('Bonnet' if key=='Logo' else key)+x] for x in 'vfm']
+ if key in ('Bonnet','Logo'):
+  sel=(mi==28) if key=='Logo' else (mi!=28)
+  fs=fs[sel];mi=mi[sel]
+  idx,remap=np.unique(fs,return_inverse=True);vs=vs[idx];fs=remap.astype('i4').reshape((-1,3))
+ me.vertices.add(len(vs));me.vertices.foreach_set('co',vs.ravel())
+ me.loops.add(len(fs)*3);me.loops.foreach_set('vertex_index',fs.ravel())
+ me.polygons.add(len(fs));me.polygons.foreach_set('loop_start',np.arange(0,3*len(fs),3,dtype='i4'))
+ for m in mats:me.materials.append(m)
+ me.polygons.foreach_set('material_index',mi)
+ me.update();obs[key]=obj(key,me)
+b.ops.mesh.primitive_plane_add(size=500,location=(0,0,-.009));ground=b.context.object
+ground.data.materials.append(mat('graphite',(.014,.019,.033),.14,.446,.12))
+def aim(o,p):o.rotation_euler=(Vector(p)-o.location).to_track_quat('-Z','Y').to_euler()
+def light(x,y,z,w,h,color,power,target=(0,0,.58)):
+ lamp=b.data.lights.new('softbox','AREA');lamp.shape='RECTANGLE';lamp.energy=power;lamp.size=w;lamp.size_y=h;lamp.color=color
+ o=obj('softbox',lamp);o.location=(x,y,z);aim(o,target)
+light(-1,0,6.6,6.4,2.2,(.81,.88,1),780)
+light(-4.9,-3.7,2.8,4.4,3,(.92,.94,1),530)
+light(2.4,3.7,3.4,5.1,.52,(.135,.46,1),840)
+light(-2,3.7,1.7,3.9,.42,(.59,.83,1),460)
+light(4.3,-2.4,2.9,3.4,.81,(1,.75,.53),490)
+light(.3,-5.8,1.73,5,.26,(.54,.75,1),260)
+cam=obj('Camera',b.data.cameras.new('Lens'));sc.camera=cam;cam.data.lens=43.6
+hinges={q['params']['b']['occurrence']:q['params']['a'] for q in cs if q['command']=='joint.create' and q['params']['name'] in ['FL door hinge','FR door hinge','RL door hinge','RR door hinge','Frunk hinge','Liftgate']}
+stud=next(q['params']['keys'] for q in cs if q['command']=='motion.study' and q['params']['name']=='All open')
+folder=Path('tubular/hood_match');folder.mkdir(exist_ok=True)
+cam.data.clip_start=.01
+for k in ([0,8,16,24,32,38,45,52,61,71] if test else range(24)):
+ c,l,g=pose(k,True)
+ c['distance']+=61*(1-min(1,k/23)**2*(3-2*min(1,k/23)))
+ for key,offset in [('Bonnet',l),('Logo',g)]:obs[key].location=Vector(offset)*.001
+ yaw=c['yaw'];pitch=c['pitch'];focal=Vector(c['target'])*.001
+ cam.location=focal+Vector((-math.sin(yaw)*math.cos(pitch),-math.cos(yaw)*math.cos(pitch),math.sin(pitch)))*(c['distance']*.001)
+ aim(cam,focal)
+ rr.filepath=str((folder/f'f_{k:04d}.png').resolve());b.ops.render.render(write_still=True)
+ print('OUTPUT',k,flush=True)

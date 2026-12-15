@@ -1,0 +1,1678 @@
+[
+  {
+    "bodies": [
+      "Lower pivot A"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Lower pivot A"
+    ],
+    "feature": 1,
+    "ms": 3.4981999999999998,
+    "name": "Lower pivot A",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Lower pivot B"
+    ],
+    "feature": 2,
+    "ms": 3.0082,
+    "name": "Lower pivot B",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Lower ball housing"
+    ],
+    "feature": 3,
+    "ms": 3.0035000000000003,
+    "name": "Lower ball housing",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "Lower bend path",
+    "projected": null,
+    "sketch": 4,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 4,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "a1.end",
+        "a1.center"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 7,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "l2.end"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 9,
+      "solved": true
+    }
+  },
+  {
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "result": {
+      "changed": 3,
+      "fixed": true
+    },
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "dof": 0,
+    "failing": [],
+    "planar_dof": 0,
+    "profiles": 0,
+    "status": "solved",
+    "wires_solve": null
+  },
+  {
+    "profiles": 0,
+    "sketch": 4
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Lower swept tube"
+    ],
+    "feature": 5,
+    "ms": 8.277800000000001,
+    "name": "Lower swept tube",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Lower straight tube"
+    ],
+    "feature": 6,
+    "ms": 3.6904,
+    "name": "Lower straight tube",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Lower damper bridge"
+    ],
+    "feature": 7,
+    "ms": 2.8276999999999997,
+    "name": "Lower damper bridge",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge"
+    ],
+    "changed_bodies": [
+      "Lower damper bridge"
+    ],
+    "created_bodies": [],
+    "feature": 8,
+    "ms": 33.3934,
+    "name": "Lower damper bridge cope Lower swept tube",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge"
+    ],
+    "changed_bodies": [
+      "Lower damper bridge"
+    ],
+    "created_bodies": [],
+    "feature": 9,
+    "ms": 36.407599999999995,
+    "name": "Lower damper bridge cope Lower straight tube",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Clevis -1"
+    ],
+    "feature": 10,
+    "ms": 1.7161,
+    "name": "Clevis -1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1"
+    ],
+    "changed_bodies": [
+      "Clevis -1"
+    ],
+    "created_bodies": [],
+    "feature": 11,
+    "ms": 7.8115,
+    "name": "Clevis -1 radii",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1"
+    ],
+    "changed_bodies": [
+      "Clevis -1"
+    ],
+    "created_bodies": [],
+    "feature": 12,
+    "ms": 9.4459,
+    "name": "Clevis -1 bore",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1"
+    ],
+    "changed_bodies": [
+      "Clevis -1"
+    ],
+    "created_bodies": [],
+    "feature": 13,
+    "ms": 12.9219,
+    "name": "Clevis -1 cope Lower damper bridge",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Clevis 1"
+    ],
+    "feature": 14,
+    "ms": 1.2672,
+    "name": "Clevis 1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1"
+    ],
+    "changed_bodies": [
+      "Clevis 1"
+    ],
+    "created_bodies": [],
+    "feature": 15,
+    "ms": 6.744,
+    "name": "Clevis 1 radii",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1"
+    ],
+    "changed_bodies": [
+      "Clevis 1"
+    ],
+    "created_bodies": [],
+    "feature": 16,
+    "ms": 9.9678,
+    "name": "Clevis 1 bore",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1"
+    ],
+    "changed_bodies": [
+      "Clevis 1"
+    ],
+    "created_bodies": [],
+    "feature": 17,
+    "ms": 12.0733,
+    "name": "Clevis 1 cope Lower damper bridge",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Lower bolt"
+    ],
+    "feature": 18,
+    "ms": 2.9608999999999996,
+    "name": "Lower bolt",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt"
+    ],
+    "changed_bodies": [
+      "Lower damper bridge"
+    ],
+    "created_bodies": [],
+    "feature": 19,
+    "ms": 50.6756,
+    "name": "Lower damper bridge bore",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "appearance": {
+      "color": "#8798af",
+      "name": "Custom",
+      "opacity": 1.0,
+      "pbr": {
+        "dielectric_ior": 1.5,
+        "metallic": 0.74,
+        "roughness": 0.33
+      }
+    },
+    "bodies": [
+      "Lower damper bridge"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt"
+    ],
+    "changed_bodies": [
+      "Lower swept tube"
+    ],
+    "created_bodies": [],
+    "feature": 20,
+    "ms": 34.070499999999996,
+    "name": "Lower swept tube bore",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt"
+    ],
+    "changed_bodies": [
+      "Lower straight tube"
+    ],
+    "created_bodies": [],
+    "feature": 21,
+    "ms": 10.3199,
+    "name": "Lower straight tube bore",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt"
+    ],
+    "changed_bodies": [
+      "Lower swept tube"
+    ],
+    "created_bodies": [],
+    "feature": 22,
+    "ms": 38.8789,
+    "name": "Lower swept tube cope Lower pivot B",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt"
+    ],
+    "changed_bodies": [
+      "Lower swept tube"
+    ],
+    "created_bodies": [],
+    "feature": 23,
+    "ms": 49.539100000000005,
+    "name": "Lower swept tube cope Lower ball housing",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt"
+    ],
+    "changed_bodies": [
+      "Lower straight tube"
+    ],
+    "created_bodies": [],
+    "feature": 24,
+    "ms": 43.2512,
+    "name": "Lower straight tube cope Lower pivot A",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt"
+    ],
+    "changed_bodies": [
+      "Lower straight tube"
+    ],
+    "created_bodies": [],
+    "feature": 25,
+    "ms": 50.5279,
+    "name": "Lower straight tube cope Lower ball housing",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt"
+    ],
+    "changed_bodies": [
+      "Lower pivot A"
+    ],
+    "created_bodies": [],
+    "feature": 26,
+    "ms": 12.2016,
+    "name": "Lower pivot A bore",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt",
+      "Lower pivot A liner"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Lower pivot A liner"
+    ],
+    "feature": 27,
+    "ms": 2.3457,
+    "name": "Lower pivot A liner",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt",
+      "Lower pivot A liner"
+    ],
+    "changed_bodies": [
+      "Lower pivot A liner"
+    ],
+    "created_bodies": [],
+    "feature": 28,
+    "ms": 11.0771,
+    "name": "Lower pivot A liner bore",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt",
+      "Lower pivot A liner"
+    ],
+    "changed_bodies": [
+      "Lower pivot B"
+    ],
+    "created_bodies": [],
+    "feature": 29,
+    "ms": 11.7045,
+    "name": "Lower pivot B bore",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt",
+      "Lower pivot A liner",
+      "Lower pivot B liner"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Lower pivot B liner"
+    ],
+    "feature": 30,
+    "ms": 2.1528,
+    "name": "Lower pivot B liner",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt",
+      "Lower pivot A liner",
+      "Lower pivot B liner"
+    ],
+    "changed_bodies": [
+      "Lower pivot B liner"
+    ],
+    "created_bodies": [],
+    "feature": 31,
+    "ms": 10.4164,
+    "name": "Lower pivot B liner bore",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt",
+      "Lower pivot A liner",
+      "Lower pivot B liner"
+    ],
+    "changed_bodies": [
+      "Lower ball housing"
+    ],
+    "created_bodies": [],
+    "feature": 32,
+    "ms": 10.7346,
+    "name": "Lower ball housing bore",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "appearance": {
+      "color": "#516378",
+      "name": "Custom",
+      "opacity": 1.0,
+      "pbr": {
+        "dielectric_ior": 1.5,
+        "metallic": 0.74,
+        "roughness": 0.33
+      }
+    },
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "appearance": {
+      "color": "#cc9650",
+      "name": "Custom",
+      "opacity": 1.0,
+      "pbr": {
+        "dielectric_ior": 1.5,
+        "metallic": 0.74,
+        "roughness": 0.33
+      }
+    },
+    "bodies": [
+      "Lower pivot A liner",
+      "Lower pivot B liner"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "appearance": {
+      "color": "#95abc0",
+      "name": "Custom",
+      "opacity": 1.0,
+      "pbr": {
+        "dielectric_ior": 1.5,
+        "metallic": 0.74,
+        "roughness": 0.33
+      }
+    },
+    "bodies": [
+      "Lower swept tube",
+      "Lower straight tube"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "appearance": {
+      "color": "#454f5b",
+      "name": "Custom",
+      "opacity": 1.0,
+      "pbr": {
+        "dielectric_ior": 1.5,
+        "metallic": 0.81,
+        "roughness": 0.44
+      }
+    },
+    "bodies": [
+      "Clevis -1",
+      "Clevis 1"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "appearance": {
+      "color": "#a7b5c1",
+      "name": "Custom",
+      "opacity": 1.0,
+      "pbr": {
+        "dielectric_ior": 1.5,
+        "metallic": 0.81,
+        "roughness": 0.27
+      }
+    },
+    "bodies": [
+      "Lower bolt"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt",
+      "Lower pivot A liner",
+      "Lower pivot B liner",
+      "Lower cup"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Lower cup"
+    ],
+    "feature": 33,
+    "ms": 2.3507,
+    "name": "Lower cup",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt",
+      "Lower pivot A liner",
+      "Lower pivot B liner",
+      "Lower cup"
+    ],
+    "changed_bodies": [
+      "Lower cup"
+    ],
+    "created_bodies": [],
+    "feature": 34,
+    "ms": 6.836,
+    "name": "Lower cup seat",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt",
+      "Lower pivot A liner",
+      "Lower pivot B liner",
+      "Lower cup",
+      "Lower socket"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Lower socket"
+    ],
+    "feature": 35,
+    "ms": 2.2723999999999998,
+    "name": "Lower socket",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt",
+      "Lower pivot A liner",
+      "Lower pivot B liner",
+      "Lower cup",
+      "Lower socket"
+    ],
+    "changed_bodies": [
+      "Lower socket"
+    ],
+    "created_bodies": [],
+    "feature": 36,
+    "ms": 11.816500000000001,
+    "name": "Lower socket opening",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt",
+      "Lower pivot A liner",
+      "Lower pivot B liner",
+      "Lower cup",
+      "Lower socket"
+    ],
+    "changed_bodies": [
+      "Lower socket"
+    ],
+    "created_bodies": [],
+    "feature": 37,
+    "ms": 16.6235,
+    "name": "Lower socket seat",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt",
+      "Lower pivot A liner",
+      "Lower pivot B liner",
+      "Lower cup",
+      "Lower socket",
+      "Lower flange"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Lower flange"
+    ],
+    "feature": 38,
+    "ms": 2.316,
+    "name": "Lower flange",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Lower pivot A",
+      "Lower pivot B",
+      "Lower ball housing",
+      "Lower swept tube",
+      "Lower straight tube",
+      "Lower damper bridge",
+      "Clevis -1",
+      "Clevis 1",
+      "Lower bolt",
+      "Lower pivot A liner",
+      "Lower pivot B liner",
+      "Lower cup",
+      "Lower socket"
+    ],
+    "changed_bodies": [
+      "Lower cup"
+    ],
+    "created_bodies": [],
+    "feature": 39,
+    "ms": 4.0842,
+    "name": "Lower flange union",
+    "removed_bodies": [
+      "Lower flange"
+    ],
+    "warning": null
+  },
+  {
+    "appearance": {
+      "color": "#d5a462",
+      "name": "Custom",
+      "opacity": 1.0,
+      "pbr": {
+        "dielectric_ior": 1.5,
+        "metallic": 0.73,
+        "roughness": 0.34
+      }
+    },
+    "bodies": [
+      "Lower cup",
+      "Lower socket"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "bodies": [
+      {
+        "area_mm2": 18774.157697852632,
+        "bbox": {
+          "max": [
+            210.00000000000003,
+            490.00000000000006,
+            232.0
+          ],
+          "min": [
+            135.0,
+            446.0,
+            187.99999999999997
+          ]
+        },
+        "center_of_mass": [
+          172.5,
+          468.0,
+          210.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 6,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 2
+        },
+        "faces": 4,
+        "kernel": {
+          "edges": 6,
+          "faces": 4,
+          "shells": 1,
+          "vertices": 4
+        },
+        "mass_g": 87.53733769962612,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Lower pivot A",
+        "notes": [],
+        "vertices": 4,
+        "volume_mm3": 67858.40131753962
+      },
+      {
+        "area_mm2": 18774.157697852632,
+        "bbox": {
+          "max": [
+            -135.0,
+            490.00000000000006,
+            232.0
+          ],
+          "min": [
+            -210.00000000000003,
+            446.0,
+            187.99999999999997
+          ]
+        },
+        "center_of_mass": [
+          -172.5,
+          468.0,
+          210.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 6,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 2
+        },
+        "faces": 4,
+        "kernel": {
+          "edges": 6,
+          "faces": 4,
+          "shells": 1,
+          "vertices": 4
+        },
+        "mass_g": 87.53733769962612,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Lower pivot B",
+        "notes": [],
+        "vertices": 4,
+        "volume_mm3": 67858.40131753962
+      },
+      {
+        "area_mm2": 12723.450247038665,
+        "bbox": {
+          "max": [
+            28.999999999999996,
+            761.0000000000001,
+            226.00000000000006
+          ],
+          "min": [
+            -29.000000000000004,
+            702.9999999999999,
+            193.99999999999997
+          ]
+        },
+        "center_of_mass": [
+          -2.043328155437886e-14,
+          732.0,
+          210.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 6,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 2
+        },
+        "faces": 4,
+        "kernel": {
+          "edges": 6,
+          "faces": 4,
+          "shells": 1,
+          "vertices": 4
+        },
+        "mass_g": 75.86569267300919,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Lower ball housing",
+        "notes": [],
+        "vertices": 4,
+        "volume_mm3": 58810.61447520093
+      },
+      {
+        "area_mm2": 51115.65712922992,
+        "bbox": {
+          "max": [
+            -11.781956399978483,
+            730.111284013279,
+            225.00000000000003
+          ],
+          "min": [
+            -190.18031874820372,
+            484.0934769395618,
+            195.0
+          ]
+        },
+        "center_of_mass": [
+          -125.21051571065347,
+          617.6208710385112,
+          210.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 14,
+        "face_types": {
+          "cylinder": 6,
+          "other": 2
+        },
+        "faces": 8,
+        "kernel": {
+          "edges": 17,
+          "faces": 9,
+          "shells": 1,
+          "vertices": 10
+        },
+        "mass_g": 97.79187483116321,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Lower swept tube",
+        "notes": [],
+        "vertices": 8,
+        "volume_mm3": 75807.65490787846
+      },
+      {
+        "area_mm2": 46517.63025381351,
+        "bbox": {
+          "max": [
+            186.95047122486727,
+            720.2151428535896,
+            224.99999997246655
+          ],
+          "min": [
+            1.885548303106788,
+            484.0934770748695,
+            195.00000001658955
+          ]
+        },
+        "center_of_mass": [
+          93.18893055227095,
+          598.7099553634009,
+          210.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 6,
+        "face_types": {
+          "cylinder": 4
+        },
+        "faces": 4,
+        "kernel": {
+          "edges": 9,
+          "faces": 5,
+          "shells": 1,
+          "vertices": 6
+        },
+        "mass_g": 88.77057303471561,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Lower straight tube",
+        "notes": [],
+        "vertices": 4,
+        "volume_mm3": 68814.39770132993
+      },
+      {
+        "area_mm2": 40810.97599294792,
+        "bbox": {
+          "max": [
+            107.52392610081975,
+            583.9999999990986,
+            223.99999993281565
+          ],
+          "min": [
+            -162.92626926039088,
+            556.0000000000401,
+            195.99999935419754
+          ]
+        },
+        "center_of_mass": [
+          -28.86552712755565,
+          569.7543897878669,
+          210.00000000000003
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 12,
+        "face_types": {
+          "cylinder": 4,
+          "other": 1
+        },
+        "faces": 5,
+        "kernel": {
+          "edges": 18,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 12
+        },
+        "mass_g": 77.48770863352208,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Lower damper bridge",
+        "notes": [],
+        "vertices": 8,
+        "volume_mm3": 60067.9911887768
+      },
+      {
+        "area_mm2": 4515.447420588954,
+        "bbox": {
+          "max": [
+            -95.99999999999999,
+            583.0,
+            270.0
+          ],
+          "min": [
+            -108.0,
+            557.0,
+            215.196152422706
+          ]
+        },
+        "center_of_mass": [
+          -102.0,
+          570.0,
+          242.97730812308646
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 21,
+        "face_types": {
+          "cylinder": 4,
+          "plane": 5
+        },
+        "faces": 9,
+        "kernel": {
+          "edges": 24,
+          "faces": 10,
+          "shells": 1,
+          "vertices": 16
+        },
+        "mass_g": 16.013095330691336,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Clevis -1",
+        "notes": [],
+        "vertices": 14,
+        "volume_mm3": 12413.252194334367
+      },
+      {
+        "area_mm2": 4515.447420588954,
+        "bbox": {
+          "max": [
+            -55.99999999999999,
+            583.0,
+            270.0
+          ],
+          "min": [
+            -68.00000000000001,
+            557.0,
+            215.196152422706
+          ]
+        },
+        "center_of_mass": [
+          -62.0,
+          570.0,
+          242.97730812308646
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 21,
+        "face_types": {
+          "cylinder": 4,
+          "plane": 5
+        },
+        "faces": 9,
+        "kernel": {
+          "edges": 24,
+          "faces": 10,
+          "shells": 1,
+          "vertices": 16
+        },
+        "mass_g": 16.013095330691336,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Clevis 1",
+        "notes": [],
+        "vertices": 14,
+        "volume_mm3": 12413.252194334369
+      },
+      {
+        "area_mm2": 2946.8139090672303,
+        "bbox": {
+          "max": [
+            -51.99999999999999,
+            577.0,
+            262.00000000000006
+          ],
+          "min": [
+            -112.00000000000001,
+            563.0,
+            247.99999999999997
+          ]
+        },
+        "center_of_mass": [
+          -82.0,
+          570.0,
+          255.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 11.91480429800469,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Lower bolt",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 9236.282401554023
+      },
+      {
+        "area_mm2": 11270.526476606452,
+        "bbox": {
+          "max": [
+            210.00000000000003,
+            482.0,
+            224.00000000000003
+          ],
+          "min": [
+            134.99999999999997,
+            453.99999999999994,
+            195.99999999999997
+          ]
+        },
+        "center_of_mass": [
+          172.5,
+          468.0,
+          210.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 6,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 2
+        },
+        "faces": 4,
+        "kernel": {
+          "edges": 6,
+          "faces": 4,
+          "shells": 1,
+          "vertices": 4
+        },
+        "mass_g": 39.136484729874454,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Lower pivot A liner",
+        "notes": [],
+        "vertices": 4,
+        "volume_mm3": 30338.360255716634
+      },
+      {
+        "area_mm2": 11270.526476606452,
+        "bbox": {
+          "max": [
+            -134.99999999999997,
+            482.0,
+            224.00000000000003
+          ],
+          "min": [
+            -210.00000000000003,
+            453.99999999999994,
+            195.99999999999997
+          ]
+        },
+        "center_of_mass": [
+          -172.5,
+          468.0,
+          210.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 6,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 2
+        },
+        "faces": 4,
+        "kernel": {
+          "edges": 6,
+          "faces": 4,
+          "shells": 1,
+          "vertices": 4
+        },
+        "mass_g": 39.136484729874475,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Lower pivot B liner",
+        "notes": [],
+        "vertices": 4,
+        "volume_mm3": 30338.360255716645
+      },
+      {
+        "area_mm2": 4409.570864505171,
+        "bbox": {
+          "max": [
+            18.00000000000001,
+            750.0,
+            210.00000000000003
+          ],
+          "min": [
+            -18.000000000000014,
+            714.0,
+            191.99999999999997
+          ]
+        },
+        "center_of_mass": [
+          8.102776188208625e-15,
+          732.0,
+          198.77705952134684
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 8,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 3,
+          "sphere": 1
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 8,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 6
+        },
+        "mass_g": 13.151968951359589,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Lower cup",
+        "notes": [],
+        "vertices": 6,
+        "volume_mm3": 10195.324768495804
+      },
+      {
+        "area_mm2": 3533.8395628266926,
+        "bbox": {
+          "max": [
+            16.00000000000003,
+            748.0,
+            226.00000000000003
+          ],
+          "min": [
+            -16.000000000000025,
+            715.9999999999999,
+            209.99999999999997
+          ]
+        },
+        "center_of_mass": [
+          -5.259421882332233e-15,
+          732.0,
+          218.93207520293544
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 9,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 2,
+          "sphere": 1
+        },
+        "faces": 5,
+        "kernel": {
+          "edges": 10,
+          "faces": 5,
+          "shells": 1,
+          "vertices": 7
+        },
+        "mass_g": 8.478198929441266,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Lower socket",
+        "notes": [],
+        "vertices": 6,
+        "volume_mm3": 6572.2472321250125
+      }
+    ],
+    "body_count": 13,
+    "total": {
+      "area_mm2": 231178.2011495252,
+      "edges": 124,
+      "faces": 69,
+      "mass_g": 658.8346568715997,
+      "open_bodies_skipped": 0,
+      "vertices": 82,
+      "volume_mm3": 510724.54021054215
+    }
+  },
+  {
+    "boolean_ms": 648.095,
+    "budget_exceeded": false,
+    "budget_s": 65.0,
+    "checked": 13,
+    "count": 0,
+    "interferences": [],
+    "ms": 246.672,
+    "pairs_candidate": 21,
+    "pairs_cleared": 8,
+    "pairs_excluded": 0,
+    "pairs_intersected": 13,
+    "pairs_not_checked": 0,
+    "skipped_pairs": 0,
+    "slowest": [
+      {
+        "a": "Lower swept tube",
+        "b": "Lower damper bridge",
+        "boolean_ms": 144.522,
+        "ms": 144.532,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Lower straight tube",
+        "b": "Lower damper bridge",
+        "boolean_ms": 87.092,
+        "ms": 87.096,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Lower ball housing",
+        "b": "Lower straight tube",
+        "boolean_ms": 73.33,
+        "ms": 73.335,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Lower ball housing",
+        "b": "Lower swept tube",
+        "boolean_ms": 72.507,
+        "ms": 72.514,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Lower pivot A",
+        "b": "Lower straight tube",
+        "boolean_ms": 71.722,
+        "ms": 71.728,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Lower pivot B",
+        "b": "Lower swept tube",
+        "boolean_ms": 64.607,
+        "ms": 64.614,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Lower ball housing",
+        "b": "Lower cup",
+        "boolean_ms": 23.325,
+        "ms": 23.332,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Lower damper bridge",
+        "b": "Clevis -1",
+        "boolean_ms": 21.339,
+        "ms": 21.349,
+        "tessellate_ms": 0.0
+      }
+    ],
+    "tessellate_ms": 0.0,
+    "threads": 13,
+    "truncated": false,
+    "unchecked": []
+  }
+]
