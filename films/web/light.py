@@ -1,0 +1,17 @@
+import json
+os.chdir('../motor_film')
+text=Path('tail_pass.py').read_text()
+exec(text[text.index('def attach_tail'):text.index('def badge_pass')])
+mat('dimwhite',(.91,.94,1),.2,.26,.57)
+exec(night[night.index('font=b.data'):night.index('for s in [-1,1]:\n for i,x in enumerate(range(-216')])
+letters('KESTREL',(2.587,0,.593),(1,0,0),(0,1,0),'dimwhite',.072,.39,parent=car)
+os.chdir(wd)
+box((.25,-5.2,1.52),(0,0,.48),305,(.63,.79,1),4.3,.19)
+box((-3.4,-3,.75),(-1.5,0,.29),86,(.56,.79,1),1.29,.33)
+box((4.7,-3.5,2.25),(1,0,.55),173,(1,.79,.48),2.2,.12)
+box((5.7,2.9,1.82),(2,0,.6),224,(.53,.74,1),3.2,1.1)
+sc.use_nodes=True;tree=sc.node_tree;tree.nodes.clear()
+layers=tree.nodes.new('CompositorNodeRLayers')
+effect=tree.nodes.new('CompositorNodeGlare');effect.glare_type='FOG_GLOW';effect.quality='HIGH';effect.threshold=4.7;effect.size=7 if test else 8;effect.mix=0
+composite=tree.nodes.new('CompositorNodeComposite')
+tree.links.new(layers.outputs[0],effect.inputs[0]);tree.links.new(effect.outputs[0],composite.inputs[0])
