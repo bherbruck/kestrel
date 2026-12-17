@@ -8,7 +8,7 @@ Kestrel is a four-door electric fastback concept developed with Codex and SolidC
 
 ## Open the car
 
-The [35.5 MB design package](https://bherbruck.github.io/kestrel/kestrel_cad.zip) contains the final linked models and all 51 part files. Extract the whole archive and keep the `components` directory alongside the assemblies.
+The [35.2 MB design package](https://bherbruck.github.io/kestrel/kestrel_cad.zip) contains the final linked models and all 51 part files. Extract the whole archive and keep the `components` directory alongside the assemblies.
 
 | Open in SolidCraft | What to explore |
 | --- | --- |
