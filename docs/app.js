@@ -1,25 +1,81 @@
 const $ = s => document.querySelector(s);
 const all = s => Array.from(document.querySelectorAll(s));
 const slides = all('.landscape');
+const reel = $('#reel'), echo = $('.echo video'), seek = $('#seek');
+const dialog = $('dialog'), video = $('dialog video');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+let enabled = !reduce.matches && !navigator.connection?.saveData;
 let angle = 0;
+const visible = new Set();
+function playback() {
+  for (const clip of [reel,echo]) {
+    const play = enabled && !document.hidden && !dialog.open && visible.has(clip) && (clip!==reel || angle===0);
+    if (!play) {
+      clip.pause();
+      continue;
+    }
+    if (!clip.hasAttribute('src')) clip.src='assets/night_drive.mp4';
+    clip.muted=true;
+    clip.play().catch(err=>{
+      if(err.name==='NotAllowedError') {
+        enabled=false;
+        playback();
+      }
+    });
+  }
+}
+const observer=new IntersectionObserver(entries=>{
+  for(const entry of entries) {
+    if(entry.isIntersecting)visible.add(entry.target);
+    else visible.delete(entry.target);
+  }
+  playback();
+});
+[reel,echo].forEach(clip=>observer.observe(clip));
+document.addEventListener('visibilitychange',playback);
+reduce.addEventListener('change',()=>{ enabled=!reduce.matches&&!navigator.connection?.saveData; playback(); });
+// Both pause buttons control the same background motion preference.
+for (const [clip,button] of [[reel,$('#motion')],[echo,$('#echo_motion')]]) {
+  button.onclick=()=>{enabled=clip.paused; playback()};
+  clip.onplay=clip.onpause=()=>{
+    button.classList.toggle('playing',!clip.paused);
+    button.setAttribute('aria-label',clip.paused?'Play background video':'Pause background video');
+  };
+}
+echo.onloadedmetadata=()=>{ echo.currentTime=4; };
+function position(){
+  const t=reel.currentTime;
+  $('#clock').textContent='00:'+String(Math.floor(t)).padStart(2,'0');
+  seek.value=t;
+  seek.style.setProperty('--pos',(100*t/16)+'%');
+}
+reel.ontimeupdate=position;
+seek.oninput=()=>{
+  if(!reel.hasAttribute('src')) reel.src='assets/night_drive.mp4';
+  reel.currentTime=+seek.value;
+  position();
+};
 function selectAngle(n) {
   angle = (n+slides.length)%slides.length;
   slides.forEach((slide,i)=>{
     slide.classList.toggle('show',i===angle);
-    slide.setAttribute('aria-hidden',String(i!==angle));
+    if (i) slide.setAttribute('aria-hidden',String(i!==angle));
   });
   all('[data-n]').forEach((tab,i)=>tab.setAttribute('aria-pressed',String(i===angle)));
-  $('#counter').textContent='0'+(angle+1);
-  $('.track i').style.transform='translateX('+100*angle+'%)';
+  $('.transport').hidden=angle!==0;
+  $('.paging').hidden=angle===0;
+  $('#counter').textContent='0'+angle+' / 03';
+  playback();
 }
 all('[data-n]').forEach(tab=>tab.onclick=()=>selectAngle(+tab.dataset.n));
 $('.reverse').onclick=()=>selectAngle(angle-1);
 $('.next').onclick=()=>selectAngle(angle+1);
 $('.hero').onkeydown=e=>{
+  if(e.target===seek)return;
   if(e.key==='ArrowLeft'||e.key==='ArrowRight')selectAngle(angle+(e.key==='ArrowLeft'?-1:1));
 };
 let start;
-$('.hero').addEventListener('touchstart',e=>{start=e.touches[0]}, {passive:true});
+$('.hero').addEventListener('touchstart',e=>{start=e.target===seek?null:e.touches[0]}, {passive:true});
 $('.hero').addEventListener('touchend',e=>{
   if(!start) return;
   const end=e.changedTouches[0],dx=end.clientX-start.clientX;
@@ -97,7 +153,7 @@ toggle.onclick=async()=>{
     $('#cut').src=layer(goal).src;
   }
 };
-const dialog=$('dialog'),video=$('video');
+
 all('[data-film]').forEach(btn=>btn.onclick=()=>{
   const key=btn.dataset.film;
   $('#movieTitle').textContent=key==='assembly'?'The assembly':'Neon Run';
@@ -105,8 +161,9 @@ all('[data-film]').forEach(btn=>btn.onclick=()=>{
   video.poster='assets/'+key+'.webp';
   video.src='assets/'+key+'.mp4';
   dialog.showModal();
+  playback();
   video.play().catch(()=>{});
 });
-dialog.onclose=()=>{video.pause();video.removeAttribute('src');video.load()};
+dialog.onclose=()=>{video.pause();video.removeAttribute('src');video.load();playback()};
 dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
 $('#close').onclick=()=>dialog.close();

@@ -12,22 +12,21 @@
 <meta property="og:title" content="Kestrel — Electric fastback by Tangency Motors">
 <meta property="og:description" content="2,242 solid bodies. 136 joints. Explore the CAD assembly and watch Kestrel take on the city in Neon Run.">
 <meta property="og:url" content="https://bherbruck.github.io/kestrel/">
-<meta property="og:image" content="https://bherbruck.github.io/kestrel/assets/kestrel_og.jpg">
-<meta property="og:image:secure_url" content="https://bherbruck.github.io/kestrel/assets/kestrel_og.jpg">
+<meta property="og:image" content="https://bherbruck.github.io/kestrel/assets/kestrel_og.jpg?v=2">
+<meta property="og:image:secure_url" content="https://bherbruck.github.io/kestrel/assets/kestrel_og.jpg?v=2">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="A silver Kestrel electric fastback overlooking a mountain valley at dusk.">
+<meta property="og:image:alt" content="A silver Kestrel electric fastback racing through the neon city in Neon Run.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Kestrel — Tangency Motors">
 <meta name="twitter:description" content="A dual-motor fastback built in SolidCraft. Explore the assembly and watch Neon Run.">
-<meta name="twitter:image" content="https://bherbruck.github.io/kestrel/assets/kestrel_og.jpg">
-<meta name="twitter:image:alt" content="Silver Kestrel electric fastback at dusk">
+<meta name="twitter:image" content="https://bherbruck.github.io/kestrel/assets/kestrel_og.jpg?v=2">
+<meta name="twitter:image:alt" content="Kestrel under neon city lights">
 <link rel="icon" href="assets/wing.svg" type="image/svg+xml">
-<link rel="preload" media="(max-width:730px)" href="assets/front_portrait.webp" as="image">
-<link rel="preload" media="(min-width:731px)" href="assets/front.webp" as="image">
+<link rel="preload" href="assets/night_drive.webp" as="image">
 <link rel="preload" href="assets/display.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+<link rel="stylesheet" href="style.css?v=2"><script src="app.js?v=2" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true"><defs>
@@ -37,22 +36,38 @@
 </defs></svg>
 <main>
 <section class="hero" id="overview" aria-label="Kestrel exterior">
-<div id="gallery"><picture><source media="(max-width:730px)" srcset="assets/front_portrait.webp"><img class="landscape show" src="assets/front.webp" fetchpriority="high" alt="Silver Kestrel in a mountain valley, front three-quarter view"></picture><picture><source media="(max-width:730px)" srcset="assets/side_portrait.webp"><img class="landscape" src="assets/side.webp" alt="Kestrel in profile" aria-hidden="true"></picture><picture><source media="(max-width:730px)" srcset="assets/back_portrait.webp"><img class="landscape" src="assets/back.webp" alt="Kestrel in rear three-quarter view" aria-hidden="true"></picture></div>
+<div id="gallery">
+<video class="landscape show" id="reel" aria-hidden="true" muted playsinline loop preload="none" poster="assets/night_drive.webp"></video>
+<picture><source media="(max-width:730px)" srcset="assets/front_portrait.webp"><img class="landscape" aria-hidden="true" src="assets/front.webp" fetchpriority="low" alt="Silver Kestrel in a mountain valley, front three-quarter view"></picture><picture><source media="(max-width:730px)" srcset="assets/side_portrait.webp"><img class="landscape" src="assets/side.webp" alt="Kestrel in profile" aria-hidden="true"></picture><picture><source media="(max-width:730px)" srcset="assets/back_portrait.webp"><img class="landscape" src="assets/back.webp" alt="Kestrel in rear three-quarter view" aria-hidden="true"></picture>
+<div class="raster"></div>
+<div class="fade top"></div><div class="fade bottom"></div>
+</div>
+<div class="reticle" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <header><div class="wrap navline">
 <a class="brand" href="#overview"><img src="assets/wing.svg" width="43" height="27" alt="">Tangency <b>Motors</b></a>
-<nav aria-label="Main" id="nav"><a href="#overview" aria-current="page">Overview</a><a href="#engineering">Engineering</a><a href="#films">Films</a><a href="#files">CAD files</a></nav>
-<a class="credit" href="https://solidcraft.io/"><img src="assets/solidcraft.svg" width="29" height="29" alt=""> <span>made with <strong>solidcraft</strong></span><svg class="external"><use href="#arrow"/></svg></a>
+<nav aria-label="Main" id="nav"><a href="#overview" aria-current="location">Overview</a><a href="#engineering">Engineering</a><a href="#films">Films</a><a href="#files">CAD files</a></nav>
+<a class="credit" aria-label="Made with SolidCraft" href="https://solidcraft.io/"><img src="assets/solidcraft.svg" width="29" height="29" alt=""> <span>made with <strong>solidcraft</strong></span><svg class="external"><use href="#arrow"/></svg></a>
 <button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Toggle menu"><span></span><span></span></button>
 </div></header>
-<div class="wrap welcome">
-<div class="label"><i></i> Electric fastback concept</div>
+<div class="welcome">
+<p class="designation">Dual motor <span>/</span> AWD <span>/</span> Electric fastback</p>
 <h1><img src="assets/kestrel.svg" alt="Kestrel"></h1>
-<p>A dual-motor, all-wheel-drive sedan.<br>Designed and assembled in SolidCraft.</p>
-<div class="heroactions"><button class="primary" data-film="neon_run"><svg><use href="#play"/></svg>Watch film</button><a class="quiet" href="#engineering">Explore the build <svg class="down"><use href="#arrow"/></svg></a></div>
+</div>
+<div class="heroactions">
+<button class="primary" data-film="neon_run"><svg><use href="#play"/></svg>Watch Neon Run</button>
+<a class="quiet" href="#engineering">Explore the build <svg class="down"><use href="#arrow"/></svg></a>
 </div>
 <div class="wrap controls">
-<div id="angles" role="group" aria-label="Exterior view"><button aria-pressed="true" data-n="0">Front</button><button aria-pressed="false" data-n="1">Profile</button><button aria-pressed="false" data-n="2">Rear</button></div>
-<div class="paging"><span aria-live="polite" id="counter">01</span><span class="track"><i></i></span>03<button class="circle reverse" aria-label="Previous angle"><svg><use href="#arrow"/></svg></button><button class="circle next" aria-label="Next angle"><svg><use href="#arrow"/></svg></button></div>
+<div id="angles" role="group" aria-label="Exterior view">
+<button aria-pressed="true" data-n="0">Motion</button><button aria-pressed="false" data-n="1">Front</button><button aria-pressed="false" data-n="2">Profile</button><button aria-pressed="false" data-n="3">Rear</button>
+</div>
+<div class="transport">
+<button id="motion" aria-label="Play background video"><svg><use href="#play"/></svg></button>
+<output id="clock" aria-live="off">00:00</output>
+<input id="seek" type="range" aria-label="Background video position" min="0" max="16" step="0.1" value="0">
+<span>00:16</span>
+</div>
+<div class="paging" hidden><button class="circle reverse" aria-label="Previous view"><svg><use href="#arrow"/></svg></button><span id="counter" aria-live="polite">01 / 03</span><button class="circle next" aria-label="Next view"><svg><use href="#arrow"/></svg></button></div>
 </div>
 </section>
 <section class="stats" aria-label="Assembly at a glance"><dl class="wrap">
@@ -75,17 +90,19 @@
 <div class="label"><i></i>02 &nbsp;/&nbsp; Films</div><h2>From CAD to city streets</h2>
 <div class="films">
 <button data-film="assembly"><span class="poster"><img loading="lazy" src="assets/assembly.webp" alt=""><span class="circle"><svg><use href="#play"/></svg></span></span><span class="title">The assembly <small>01:20</small></span><span class="synopsis">Watch the agent build Kestrel in SolidCraft, from the first frame rails to the hood emblem.</span></button>
-<button data-film="neon_run"><span class="poster"><img loading="lazy" src="assets/neon_run.webp" alt=""><span class="circle"><svg><use href="#play"/></svg></span></span><span class="title">Neon Run <small>00:35</small></span><span class="synopsis">Follow Kestrel through night traffic and a rain-soaked off-ramp in Blender.</span></button>
+<button data-film="neon_run"><span class="poster"><img loading="lazy" src="assets/neon_run.webp" alt=""><span class="circle"><svg><use href="#play"/></svg></span></span><span class="title">Neon Run <small>00:35</small></span><span class="synopsis">Follow Kestrel through night traffic and a rain-soaked off-ramp. Contains flashing lights.</span></button>
 </div>
 </section>
-<section id="files" class="block wrap">
-<div class="label"><i></i>03 &nbsp;/&nbsp; CAD files</div><h2>Open Kestrel in SolidCraft</h2>
+<section id="files"><div class="echo" aria-hidden="true"><video muted playsinline loop preload="none" poster="assets/night_drive.webp"></video><div class="raster"></div></div>
+<div class="block wrap">
+<div class="label"><i></i>03 &nbsp;/&nbsp; CAD files<button id="echo_motion" aria-label="Play background video"><svg><use href="#play"/></svg></button></div><h2>Open Kestrel in SolidCraft</h2>
 <div class="downloads"><div><p>Explore 51 part files and two linked assemblies. Open the main model to inspect the parts, or try the 167-joint motion variant to steer and articulate the suspension.</p>
 <p class="fine">Extract the complete ZIP before opening either assembly. Keep the components folder alongside both files.</p></div>
 <div><a class="primary" download href="kestrel_cad.zip"><svg><use href="#download"/></svg>Download CAD</a><div class="meta">ZIP &nbsp; / &nbsp; 35.2 MB &nbsp; / &nbsp; SCASM + SCPRT</div></div></div>
 <details><summary>Model checks and limitations</summary><p>SolidCraft reported 2,242 closed bodies and zero interferences in the checked, closed position. The included carrier study samples nine combinations of steering and suspension travel. These checks cover the modeled positions only. Strength, crash performance, production tolerances and road safety have not been validated.</p></details>
+</div>
 </section>
 </main>
-<footer class="wrap"><a class="brand" href="#overview"><img src="assets/wing.svg" width="40" height="26" alt="">Tangency <b>Motors</b></a><span>Built with SolidCraft and Codex</span><a href="#overview">Back to top <svg class="up"><use href="#arrow"/></svg></a></footer>
+<footer class="wrap"><a class="brand" href="#overview"><img src="assets/wing.svg" width="40" height="26" alt="">Tangency <b>Motors</b></a><a href="https://github.com/bherbruck/kestrel">Source on GitHub <svg class="external"><use href="#arrow"/></svg></a><a href="#overview">Back to top <svg class="up"><use href="#arrow"/></svg></a></footer>
 <dialog aria-labelledby="movieTitle"><div><strong id="movieTitle">Neon Run</strong><button id="close" aria-label="Close player">Close &nbsp; ×</button></div><video controls playsinline preload="none" aria-describedby="description"></video><p id="description"></p></dialog>
 </body></html>

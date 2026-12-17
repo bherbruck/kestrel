@@ -1,6 +1,6 @@
 # Kestrel · Tangency Motors
 
-[![Silver Kestrel electric fastback in a mountain valley](docs/assets/kestrel_github.jpg)](https://bherbruck.github.io/kestrel/)
+[![Kestrel on a neon-lit city street](docs/assets/kestrel_github.jpg)](https://bherbruck.github.io/kestrel/)
 
 **[Explore the interactive car](https://bherbruck.github.io/kestrel/) · [Download the SolidCraft model](https://bherbruck.github.io/kestrel/kestrel_cad.zip) · [Watch the films](https://bherbruck.github.io/kestrel/#films)**
 
@@ -32,4 +32,4 @@ Clone the repository and open [gt_motors/kestrel_gt_motors.scasm](gt_motors/kest
 git clone https://github.com/bherbruck/kestrel.git
 ~~~
 
-The clone contains the current CAD and the website source. The [finished films](https://github.com/bherbruck/kestrel/releases/tag/v1.0) live in GitHub Releases. GitHub Pages packages the model and adds both films at deploy time. No Git LFS setup is required.
+The clone contains the current CAD, the website source and a silent 1.8 MB preview cut from Neon Run. The [finished films](https://github.com/bherbruck/kestrel/releases/tag/v1.0) live in GitHub Releases. GitHub Pages packages the model and adds both films at deploy time. No Git LFS setup is required.

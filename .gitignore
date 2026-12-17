@@ -19,6 +19,7 @@ Thumbs.db
 # Pages assembles the download and fetches final films from GitHub Releases.
 *.zip
 *.mp4
+!/docs/assets/night_drive.mp4
 *.mkv
 *.mov
 *.wav
