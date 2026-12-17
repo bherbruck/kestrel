@@ -18,13 +18,12 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  publish:
+  package:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    permissions:
+      contents: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - name: Package the current SolidCraft model
         working-directory: gt_motors
         run: |
@@ -39,8 +38,16 @@ jobs:
           923e87a1a8a0b6d978d4a574cf7b857141fdb8988ceceff211043a27f0925d87  docs/assets/assembly.mp4
           2b4c6571510e118903ce7b4cad8c396df2763814a441c5a8ae42d4d9595d5a21  docs/assets/neon_run.mp4
           END
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: docs
+
+  publish:
+    needs: package
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
