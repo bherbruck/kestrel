@@ -20,6 +20,7 @@ Thumbs.db
 *.zip
 *.mp4
 !/docs/assets/night_drive.mp4
+!/docs/assets/build_scroll.mp4
 *.mkv
 *.mov
 *.wav

@@ -89,13 +89,24 @@ function menu(open) {
 $('.menu').onclick=()=>menu(!$('#nav').classList.contains('open'));
 $('#nav').onclick=()=>menu(false);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
+// The four stops use the same camera and chassis coordinates as the door study.
+const build=$('#engineering'), workshop=$('.workshop'), stage=$('.stage'), sequence=$('#sequence');
+const stops=[32,70,110,160], tabs=all('[data-part]');
 const descriptions=[
-  'Two electric drive units sit at opposite ends of the floor-mounted traction pack. The front and rear cradles carry the motors between the wheels.',
-  'Hollow upper and lower control arms locate each upright. Sixteen jointed half-turns per spring let the coils compress as the wheels move.',
   $('#detail').textContent,
-  'Flat panels fold along the doors and continue over the rear quarters. Open the four doors, front luggage lid and liftback together.'
+  'Tubular arms locate the uprights. Jointed springs compress as each wheel moves independently.',
+  'The cabin floor, seats and pillars fit between the rockers. Upper rails carry the roof out over the wheel wells.',
+  'The quarter panels, glass and four doors meet along the shoulder crease. The hood drops into place last.'
 ];
 const names=['Drive units and traction pack','Rolling chassis with suspension','Unibody and roof frame','Finished Kestrel','Kestrel with the doors, hood and liftback raised'];
+const installation=[
+  [0,'Underfloor'],[2,'Drive cradles'],[10,'Impact rails'],[15,'Battery pack'],[24,'Drive units'],
+  [34,'Steering rack'],[41,'Half shafts'],[45,'Towers'],[49,'Control arms'],[54,'Coilovers'],
+  [58,'Uprights'],[62,'Wheels'],[73,'Rockers'],[80,'Cabin floor'],[84,'Bulkhead'],
+  [86,'Steering column'],[89,'Interior'],[95,'Roof rails'],[99,'Passenger cell'],[105,'Door frames'],
+  [113,'Quarter panels'],[122,'Fenders'],[126,'Front storage'],[129,'Canopy'],[134,'Liftback'],
+  [138,'Lighting'],[141,'Doors'],[151,'Hood'],[158,'Kestrel']
+];
 const pictures=[];
 function layer(n) {
   if(!pictures[n]) {
@@ -105,15 +116,89 @@ function layer(n) {
   }
   return pictures[n];
 }
-const warm=new IntersectionObserver(entries=>{
-  if(entries[0].isIntersecting){
-    [0,1,2,3,27].forEach(layer);
-    warm.disconnect();
-  }
-},{rootMargin:'200px'});
-warm.observe($('#engineering'));
-let open=false,frame=3,animation=0;
+const roomy=matchMedia('(min-height:580px)');
 const toggle=$('#doors');
+let open=false, frame=3, animation=0, current=-1;
+let guided=false, near=false, target=-1, requested=-1, pending=0;
+const fps=24;
+function seekBuild(){
+  // Coalesce wheel and touch events while the decoder is seeking.
+  if(!guided || target<0 || sequence.readyState<1 || sequence.seeking || target===requested) return;
+  requested=target;
+  sequence.currentTime=(target+.25)/fps;
+}
+sequence.onseeked=()=>{
+  if(guided && !open && target<160 && target>=0)stage.classList.add('scrubbing');
+  seekBuild();
+};
+sequence.onloadedmetadata=seekBuild;
+function displayProgress(f){
+  const n=f<34?0:f<73?1:f<113?2:3;
+  if(n!==current)part(n);
+  const step=installation.findLast(([at])=>at<=f);
+  $('#install').textContent=step[1];
+  $('#completion').textContent=String(Math.round(f/160*100)).padStart(3,'0')+'%';
+  tabs.forEach((tab,i)=>{
+    const start=stops[i-1]||0;
+    tab.style.setProperty('--fill',Math.max(0,Math.min(1,(f-start)/(stops[i]-start))));
+  });
+}
+function distance(){
+  return build.offsetHeight-workshop.offsetHeight;
+}
+function scrollBuild(){
+  pending=0;
+  if(!guided || !near)return;
+  const top=build.getBoundingClientRect().top;
+  const ratio=Math.min(1,Math.max(0,-top/distance()));
+  const f=Math.round(ratio*160);
+  if(f===target)return;
+  if(f<160 && (open || frame!==3))part(3);
+  target=f;
+  displayProgress(f);
+  build.style.setProperty('--grid-y',(-ratio*180)+'px');
+  stage.classList.toggle('scrubbing',f<160 && sequence.readyState>=2);
+  if(f<160)seekBuild();
+  $('.build_guide span').textContent=f===160?'Build complete':'Scroll to assemble';
+}
+function scheduleBuild(){
+  if(near && guided && !pending) pending=requestAnimationFrame(scrollBuild);
+}
+function configureBuild(){
+  guided=roomy.matches && !reduce.matches && !navigator.connection?.saveData && !sequence.error;
+  build.classList.toggle('guided',guided);
+  stage.classList.remove('scrubbing');
+  target=requested=-1;
+  if(!guided) {
+    part(Math.max(0,current));
+    return;
+  }
+  if(near && !sequence.hasAttribute('src')){
+    sequence.preload='auto';
+    sequence.src='assets/build_scroll.mp4';
+  }
+  scheduleBuild();
+}
+sequence.onerror=configureBuild;
+const warm=new IntersectionObserver(([entry])=>{
+  near=entry.isIntersecting;
+  if(!near)return;
+  [0,1,2,3,27].forEach(layer);
+  if(guided && !sequence.hasAttribute('src'))configureBuild();
+  else scheduleBuild();
+});
+warm.observe(build);
+function goToStage(n,instant=false){
+  if(!guided){part(n);return}
+  const top=build.getBoundingClientRect().top+window.scrollY+distance()*stops[n]/160;
+  window.scrollTo({top,behavior:instant?'instant':'smooth'});
+  if(instant)scrollBuild();
+  if(n===3 && open && !instant)part(3);
+}
+window.addEventListener('scroll',scheduleBuild,{passive:true});
+window.addEventListener('resize',scheduleBuild);
+roomy.addEventListener('change',configureBuild);
+reduce.addEventListener('change',configureBuild);
 function state(value){
   open=value;
   toggle.setAttribute('aria-pressed',String(open));
@@ -123,21 +208,24 @@ function part(n){
   animation++;
   all('[data-part]').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===n)));
   $('#detail').textContent=descriptions[n];
-  $('#layercount').textContent='0'+(n+1)+' / 04';
+  current=n;
+  if(!guided)tabs.forEach((tab,i)=>tab.style.setProperty('--fill',i===n?1:0));
   $('#cut').alt=names[n];
   $('#cut').src=layer(n).src;
   frame=3;
   state(false);
 }
-all('[data-part]').forEach(b=>b.onclick=()=>part(+b.dataset.part));
+tabs.forEach((b,i)=>b.onclick=()=>goToStage(i));
+configureBuild();
 toggle.onclick=async()=>{
-  if(!$('[data-part="3"][aria-pressed="true"]'))part(3);
+  if(guided && target!==160)goToStage(3,true);
+  if(current!==3)part(3);
   state(!open);
-  if($("#cut").getBoundingClientRect().top<0) $("#cut").scrollIntoView({block:"center"});
+  if(!guided && $("#cut").getBoundingClientRect().top<0) $("#cut").scrollIntoView({block:"center"});
   const id=++animation,goal=open?27:3;
   $('#cut').alt=names[open?4:3];
   const frames=Array.from({length:25},(_,i)=>layer(i+3));
-  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  if(!reduce.matches){
     await Promise.all(frames.map(item=>item.decode().catch(()=>{})));
     if(id!==animation)return;
     const from=frame,begin=performance.now();
