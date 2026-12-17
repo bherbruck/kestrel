@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kestrel — Electric fastback by Tangency Motors</title>
+<meta name="theme-color" content="#090d10">
+<meta name="description" content="Explore the Kestrel dual-motor electric fastback. Peel back the body, move its doors and watch the car come together in SolidCraft.">
+<link rel="canonical" href="https://bherbruck.github.io/kestrel/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tangency Motors">
+<meta property="og:title" content="Kestrel — Electric fastback by Tangency Motors">
+<meta property="og:description" content="2,242 solid bodies. 136 joints. Explore the CAD assembly and watch Kestrel take on the city in Neon Run.">
+<meta property="og:url" content="https://bherbruck.github.io/kestrel/">
+<meta property="og:image" content="https://bherbruck.github.io/kestrel/assets/kestrel_og.jpg">
+<meta property="og:image:secure_url" content="https://bherbruck.github.io/kestrel/assets/kestrel_og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A silver Kestrel electric fastback overlooking a mountain valley at dusk.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kestrel — Tangency Motors">
+<meta name="twitter:description" content="A dual-motor fastback built in SolidCraft. Explore the assembly and watch Neon Run.">
+<meta name="twitter:image" content="https://bherbruck.github.io/kestrel/assets/kestrel_og.jpg">
+<meta name="twitter:image:alt" content="Silver Kestrel electric fastback at dusk">
+<link rel="icon" href="assets/wing.svg" type="image/svg+xml">
+<link rel="preload" media="(max-width:730px)" href="assets/front_portrait.webp" as="image">
+<link rel="preload" media="(min-width:731px)" href="assets/front.webp" as="image">
+<link rel="preload" href="assets/display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true"><defs>
+<symbol id="play" viewBox="0 0 20 20"><path d="M4 2 18 10 4 18Z" fill="currentColor"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8" fill="none" stroke="currentColor" stroke-width="1.65"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 1v15m-6-6 6 6 6-6M3 16v5h18v-5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+</defs></svg>
+<main>
+<section class="hero" id="overview" aria-label="Kestrel exterior">
+<div id="gallery"><picture><source media="(max-width:730px)" srcset="assets/front_portrait.webp"><img class="landscape show" src="assets/front.webp" fetchpriority="high" alt="Silver Kestrel in a mountain valley, front three-quarter view"></picture><picture><source media="(max-width:730px)" srcset="assets/side_portrait.webp"><img class="landscape" src="assets/side.webp" alt="Kestrel in profile" aria-hidden="true"></picture><picture><source media="(max-width:730px)" srcset="assets/back_portrait.webp"><img class="landscape" src="assets/back.webp" alt="Kestrel in rear three-quarter view" aria-hidden="true"></picture></div>
+<header><div class="wrap navline">
+<a class="brand" href="#overview"><img src="assets/wing.svg" width="43" height="27" alt="">Tangency <b>Motors</b></a>
+<nav aria-label="Main" id="nav"><a href="#overview" aria-current="page">Overview</a><a href="#engineering">Engineering</a><a href="#films">Films</a><a href="#files">CAD files</a></nav>
+<a class="credit" href="https://solidcraft.io/"><img src="assets/solidcraft.svg" width="29" height="29" alt=""> <span>made with <strong>solidcraft</strong></span><svg class="external"><use href="#arrow"/></svg></a>
+<button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Toggle menu"><span></span><span></span></button>
+</div></header>
+<div class="wrap welcome">
+<div class="label"><i></i> Electric fastback concept</div>
+<h1><img src="assets/kestrel.svg" alt="Kestrel"></h1>
+<p>A dual-motor, all-wheel-drive sedan.<br>Designed and assembled in SolidCraft.</p>
+<div class="heroactions"><button class="primary" data-film="neon_run"><svg><use href="#play"/></svg>Watch film</button><a class="quiet" href="#engineering">Explore the build <svg class="down"><use href="#arrow"/></svg></a></div>
+</div>
+<div class="wrap controls">
+<div id="angles" role="group" aria-label="Exterior view"><button aria-pressed="true" data-n="0">Front</button><button aria-pressed="false" data-n="1">Profile</button><button aria-pressed="false" data-n="2">Rear</button></div>
+<div class="paging"><span aria-live="polite" id="counter">01</span><span class="track"><i></i></span>03<button class="circle reverse" aria-label="Previous angle"><svg><use href="#arrow"/></svg></button><button class="circle next" aria-label="Next angle"><svg><use href="#arrow"/></svg></button></div>
+</div>
+</section>
+<section class="stats" aria-label="Assembly at a glance"><dl class="wrap">
+<div><dt>Solid bodies</dt><dd>2,242</dd></div><div><dt>Assembly joints</dt><dd>136</dd></div><div><dt>Wheelbase</dt><dd>2,800 <small>mm</small></dd></div><div><dt>Powertrain</dt><dd>Dual motor <small>AWD</small></dd></div></dl></section>
+<section id="engineering" class="wrap block">
+<div class="label"><i></i>01 &nbsp;/&nbsp; Engineering</div>
+<h2>Under the skin</h2>
+<div class="explorer">
+<div class="visual"><img loading="lazy" id="cut" src="assets/layer_2.webp" alt="Exposed Kestrel passenger cell and chassis"><span id="layercount">03 / 04</span></div>
+<div id="parts" role="group" aria-label="Assembly layers">
+<button data-part="0" aria-pressed="false"><span>01</span>Powertrain</button>
+<button data-part="1" aria-pressed="false"><span>02</span>Suspension</button>
+<button data-part="2" aria-pressed="true"><span>03</span>Unibody</button>
+<button data-part="3" aria-pressed="false"><span>04</span>Bodywork</button>
+<p id="detail" aria-live="polite">The rocker panels, pillars and roof rails surround the passenger cell. Follow the upper rails out over the wheel wells.</p>
+<button id="doors" aria-pressed="false">Open doors, hood and liftback <svg><use href="#arrow"/></svg></button>
+</div></div>
+</section>
+<section id="films" class="wrap block">
+<div class="label"><i></i>02 &nbsp;/&nbsp; Films</div><h2>From CAD to city streets</h2>
+<div class="films">
+<button data-film="assembly"><span class="poster"><img loading="lazy" src="assets/assembly.webp" alt=""><span class="circle"><svg><use href="#play"/></svg></span></span><span class="title">The assembly <small>01:20</small></span><span class="synopsis">Watch the agent build Kestrel in SolidCraft, from the first frame rails to the hood emblem.</span></button>
+<button data-film="neon_run"><span class="poster"><img loading="lazy" src="assets/neon_run.webp" alt=""><span class="circle"><svg><use href="#play"/></svg></span></span><span class="title">Neon Run <small>00:35</small></span><span class="synopsis">Follow Kestrel through night traffic and a rain-soaked off-ramp in Blender.</span></button>
+</div>
+</section>
+<section id="files" class="block wrap">
+<div class="label"><i></i>03 &nbsp;/&nbsp; CAD files</div><h2>Open Kestrel in SolidCraft</h2>
+<div class="downloads"><div><p>Explore 51 part files and two linked assemblies. Open the main model to inspect the parts, or try the 167-joint motion variant to steer and articulate the suspension.</p>
+<p class="fine">Extract the complete ZIP before opening either assembly. Keep the components folder alongside both files.</p></div>
+<div><a class="primary" download href="kestrel_cad.zip"><svg><use href="#download"/></svg>Download CAD</a><div class="meta">ZIP &nbsp; / &nbsp; 35.5 MB &nbsp; / &nbsp; SCASM + SCPRT</div></div></div>
+<details><summary>Model checks and limitations</summary><p>SolidCraft reported 2,242 closed bodies and zero interferences in the checked, closed position. The included carrier study samples nine combinations of steering and suspension travel. These checks cover the modeled positions only. Strength, crash performance, production tolerances and road safety have not been validated.</p></details>
+</section>
+</main>
+<footer class="wrap"><a class="brand" href="#overview"><img src="assets/wing.svg" width="40" height="26" alt="">Tangency <b>Motors</b></a><span>Built with SolidCraft and Codex</span><a href="#overview">Back to top <svg class="up"><use href="#arrow"/></svg></a></footer>
+<dialog aria-labelledby="movieTitle"><div><strong id="movieTitle">Neon Run</strong><button id="close" aria-label="Close player">Close &nbsp; ×</button></div><video controls playsinline preload="none" aria-describedby="description"></video><p id="description"></p></dialog>
+</body></html>

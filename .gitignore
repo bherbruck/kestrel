@@ -1,0 +1,31 @@
+# Local studies, time-lapse history, work files and production archive
+/local_archive/
+/work/
+/outputs/
+/build/
+/films/
+/renders/
+.venv/
+__pycache__/
+*.py[cod]
+*.bak
+.*.lock
+.~*
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Pages assembles the download and fetches final films from GitHub Releases.
+*.zip
+*.mp4
+*.mkv
+*.mov
+*.wav
+*.mp3
+*.npz
+*.obj
+*.mtl
+*.blend
+*.blend[0-9]*
+*.exr

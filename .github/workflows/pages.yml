@@ -1,0 +1,46 @@
+name: Publish Kestrel
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - 'gt_motors/**'
+      - '.github/workflows/pages.yml'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: kestrel_pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package the current SolidCraft model
+        working-directory: gt_motors
+        run: |
+          zip -q -r ../docs/kestrel_cad.zip *.scasm components *.csv readme.md
+          unzip -tq ../docs/kestrel_cad.zip
+      - name: Fetch the two finished films
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v1.0 --pattern '*.mp4' --dir docs/assets
+          sha256sum -c <<'END'
+          923e87a1a8a0b6d978d4a574cf7b857141fdb8988ceceff211043a27f0925d87  docs/assets/assembly.mp4
+          2b4c6571510e118903ce7b4cad8c396df2763814a441c5a8ae42d4d9595d5a21  docs/assets/neon_run.mp4
+          END
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@v4
