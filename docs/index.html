@@ -26,7 +26,7 @@
 <link rel="icon" href="assets/wing.svg" type="image/svg+xml">
 <link rel="preload" href="assets/night_drive.webp" as="image">
 <link rel="preload" href="assets/display.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=5"><script src="app.js?v=4" defer></script>
+<link rel="stylesheet" href="style.css?v=6"><script src="app.js?v=5" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true"><defs>
@@ -34,6 +34,12 @@
 <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8" fill="none" stroke="currentColor" stroke-width="1.65"/></symbol>
 <symbol id="download" viewBox="0 0 24 24"><path d="M12 1v15m-6-6 6 6 6-6M3 16v5h18v-5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
 </defs></svg>
+<header><div class="wrap navline">
+<a class="brand" href="#overview"><img src="assets/wing.svg" width="43" height="27" alt=""><span>Tangency <b>Motors</b></span></a>
+<nav aria-label="Main" id="nav"><a href="#overview" aria-current="location">Overview</a><a href="#engineering">Engineering</a><a href="#films">Films</a><a href="#files">CAD files</a><a class="mobile_cad" href="https://app.solidcraft.io/?open=https%3A%2F%2Fbherbruck.github.io%2Fkestrel%2Fkestrel.sc" target="_blank" rel="noopener">Open in SolidCraft ↗</a></nav>
+<a class="credit" aria-label="Made in SolidCraft — open Kestrel in the browser editor" href="https://app.solidcraft.io/?open=https%3A%2F%2Fbherbruck.github.io%2Fkestrel%2Fkestrel.sc" target="_blank" rel="noopener"><img src="assets/solidcraft.svg" width="29" height="29" alt=""> <span>Made in <strong>SolidCraft</strong></span><svg class="external"><use href="#arrow"/></svg></a>
+<button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Toggle menu"><span></span><span></span></button>
+</div></header>
 <main>
 <section class="hero" id="overview" aria-label="Kestrel exterior">
 <div id="gallery">
@@ -43,12 +49,7 @@
 <div class="fade top"></div><div class="fade bottom"></div>
 </div>
 <div class="reticle" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-<header><div class="wrap navline">
-<a class="brand" href="#overview"><img src="assets/wing.svg" width="43" height="27" alt="">Tangency <b>Motors</b></a>
-<nav aria-label="Main" id="nav"><a href="#overview" aria-current="location">Overview</a><a href="#engineering">Engineering</a><a href="#films">Films</a><a href="#files">CAD files</a><a class="mobile_cad" href="https://app.solidcraft.io/?open=https%3A%2F%2Fbherbruck.github.io%2Fkestrel%2Fkestrel.sc" target="_blank" rel="noopener">Open in SolidCraft ↗</a></nav>
-<a class="credit" aria-label="Open Kestrel in SolidCraft" href="https://app.solidcraft.io/?open=https%3A%2F%2Fbherbruck.github.io%2Fkestrel%2Fkestrel.sc" target="_blank" rel="noopener"><img src="assets/solidcraft.svg" width="29" height="29" alt=""> <span>Open in <strong>SolidCraft</strong></span><svg class="external"><use href="#arrow"/></svg></a>
-<button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Toggle menu"><span></span><span></span></button>
-</div></header>
+
 <div class="welcome">
 <p class="designation">Dual motor <span>/</span> AWD <span>/</span> Electric fastback</p>
 <h1><img src="assets/kestrel.svg" alt="Kestrel"></h1>
@@ -123,5 +124,5 @@
 </section>
 </main>
 <footer class="wrap"><a class="brand" href="#overview"><img src="assets/wing.svg" width="40" height="26" alt="">Tangency <b>Motors</b></a><a href="https://github.com/bherbruck/kestrel">Source on GitHub <svg class="external"><use href="#arrow"/></svg></a><a href="#overview">Back to top <svg class="up"><use href="#arrow"/></svg></a></footer>
-<dialog aria-labelledby="movieTitle"><div><strong id="movieTitle">Neon Run</strong><button id="close" aria-label="Close player">Close &nbsp; ×</button></div><video controls playsinline preload="none" aria-describedby="description"></video><p id="description"></p></dialog>
+<dialog aria-labelledby="movieTitle"><div><strong id="movieTitle">Neon Run</strong><span class="credit"><img src="assets/solidcraft.svg" width="27" height="27" alt=""><span>Made in <strong>SolidCraft</strong></span></span><button id="close" aria-label="Close player">Close &nbsp; ×</button></div><video controls playsinline preload="none" aria-describedby="description"></video><p id="description"></p></dialog>
 </body></html>

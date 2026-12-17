@@ -87,7 +87,19 @@ function menu(open) {
   $('.menu').setAttribute('aria-expanded',String(open));
 }
 $('.menu').onclick=()=>menu(!$('#nav').classList.contains('open'));
-$('#nav').onclick=()=>menu(false);
+$('header').addEventListener('click',e=>{if(e.target.closest('a'))menu(false)});
+const links=all('#nav a[href^="#"]');
+const sections=links.map(link=>$(link.hash));
+function updateNav(){
+  const index=sections.findLastIndex(section=>section.getBoundingClientRect().top<=innerHeight*.42);
+  const active=window.scrollY+innerHeight>=document.documentElement.scrollHeight-2 ? links.at(-1) : links[Math.max(0,index)];
+  if(active.hasAttribute('aria-current'))return;
+  links.forEach(link=>link.removeAttribute('aria-current'));
+  active.setAttribute('aria-current','location');
+}
+window.addEventListener('scroll',updateNav,{passive:true});
+window.addEventListener('resize',updateNav);
+updateNav();
 document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
 // The four stops use the same camera and chassis coordinates as the door study.
 const build=$('#engineering'), workshop=$('.workshop'), stage=$('.stage');
