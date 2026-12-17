@@ -302,3 +302,11 @@ footer a:hover,summary:hover{color:var(--acid)}
 .captions{display:grid;flex:1;min-width:0}
 .captions p{grid-area:1/1}
 .captions [aria-hidden]{visibility:hidden}
+
+nav .mobile_cad{display:none}
+.cad_links{width:min(100%,340px);display:grid;background:#06070cbb}
+.cad_links .primary{width:100%}
+.cad_links a[download]{display:flex;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:14px;font-size:15px}
+.cad_links small{margin-left:auto;font:var(--mono);color:#cdd5e2}
+.cad_links a[download]:hover,.cad_links a[download] svg{color:var(--acid)}
+@media(max-width:730px){nav .mobile_cad{display:block;color:var(--acid)}.cad_links{width:100%}}

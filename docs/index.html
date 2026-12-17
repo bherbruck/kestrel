@@ -26,7 +26,7 @@
 <link rel="icon" href="assets/wing.svg" type="image/svg+xml">
 <link rel="preload" href="assets/night_drive.webp" as="image">
 <link rel="preload" href="assets/display.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=4"><script src="app.js?v=4" defer></script>
+<link rel="stylesheet" href="style.css?v=5"><script src="app.js?v=4" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true"><defs>
@@ -45,8 +45,8 @@
 <div class="reticle" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <header><div class="wrap navline">
 <a class="brand" href="#overview"><img src="assets/wing.svg" width="43" height="27" alt="">Tangency <b>Motors</b></a>
-<nav aria-label="Main" id="nav"><a href="#overview" aria-current="location">Overview</a><a href="#engineering">Engineering</a><a href="#films">Films</a><a href="#files">CAD files</a></nav>
-<a class="credit" aria-label="Made with SolidCraft" href="https://solidcraft.io/"><img src="assets/solidcraft.svg" width="29" height="29" alt=""> <span>made with <strong>solidcraft</strong></span><svg class="external"><use href="#arrow"/></svg></a>
+<nav aria-label="Main" id="nav"><a href="#overview" aria-current="location">Overview</a><a href="#engineering">Engineering</a><a href="#films">Films</a><a href="#files">CAD files</a><a class="mobile_cad" href="https://app.solidcraft.io/?open=https%3A%2F%2Fbherbruck.github.io%2Fkestrel%2Fkestrel.sc" target="_blank" rel="noopener">Open in SolidCraft ↗</a></nav>
+<a class="credit" aria-label="Open Kestrel in SolidCraft" href="https://app.solidcraft.io/?open=https%3A%2F%2Fbherbruck.github.io%2Fkestrel%2Fkestrel.sc" target="_blank" rel="noopener"><img src="assets/solidcraft.svg" width="29" height="29" alt=""> <span>Open in <strong>SolidCraft</strong></span><svg class="external"><use href="#arrow"/></svg></a>
 <button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Toggle menu"><span></span><span></span></button>
 </div></header>
 <div class="welcome">
@@ -110,9 +110,14 @@
 <section id="files"><div class="echo" aria-hidden="true"><video muted playsinline loop preload="none" poster="assets/night_drive.webp"></video><div class="raster"></div></div>
 <div class="block wrap">
 <div class="label"><i></i>03 &nbsp;/&nbsp; CAD files<button id="echo_motion" aria-label="Play background video"><svg><use href="#play"/></svg></button></div><h2>Open Kestrel in SolidCraft</h2>
-<div class="downloads"><div><p>Explore 51 part files and two linked assemblies. Open the main model to inspect the parts, or try the 167-joint motion variant to steer and articulate the suspension.</p>
-<p class="fine">Extract the complete ZIP before opening either assembly. Keep the components folder alongside both files.</p></div>
-<div><a class="primary" download href="kestrel_cad.zip"><svg><use href="#download"/></svg>Download CAD</a><div class="meta">ZIP &nbsp; / &nbsp; 35.2 MB &nbsp; / &nbsp; SCASM + SCPRT</div></div></div>
+<div class="downloads">
+<div><p>Explore all 2,242 bodies in a single file. Try <strong>All open</strong> to lift the hood and rear hatch, or <strong>Turn and compress</strong> to see the steering and suspension move together.</p>
+<p class="fine">The browser builds the car in stages. Give the wheels and panels a moment to appear. For individual part histories and the 167-joint motion variant, extract the complete ZIP and keep the components folder beside both assemblies.</p></div>
+<div class="cad_links">
+<a class="primary" href="https://app.solidcraft.io/?open=https%3A%2F%2Fbherbruck.github.io%2Fkestrel%2Fkestrel.sc" target="_blank" rel="noopener">Open in SolidCraft <svg class="external"><use href="#arrow"/></svg></a>
+<a download href="kestrel.sc"><svg><use href="#download"/></svg>Standalone .sc <small>5.95 MB</small></a>
+<a download href="kestrel_cad.zip"><svg><use href="#download"/></svg>Source ZIP <small>35.2 MB</small></a>
+</div></div>
 <details><summary>Model checks and limitations</summary><p>SolidCraft reported 2,242 closed bodies and zero interferences in the checked, closed position. The included carrier study samples nine combinations of steering and suspension travel. These checks cover the modeled positions only. Strength, crash performance, production tolerances and road safety have not been validated.</p></details>
 </div>
 </section>

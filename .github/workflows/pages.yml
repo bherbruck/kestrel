@@ -29,6 +29,12 @@ jobs:
         run: |
           zip -q -r ../docs/kestrel_cad.zip *.scasm components *.csv readme.md
           unzip -tq ../docs/kestrel_cad.zip
+      - name: Publish the standalone SolidCraft design
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v1.0 --pattern kestrel.sc --dir docs
+          echo "a02318a256cb18430a14199584735833acb6a430cc65008ce30bfbe83eff6105  docs/kestrel.sc" | sha256sum -c -
       - name: Fetch the two finished films
         env:
           GH_TOKEN: ${{ github.token }}

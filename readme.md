@@ -2,11 +2,15 @@
 
 [![Kestrel on a neon-lit city street](docs/assets/kestrel_github.jpg)](https://bherbruck.github.io/kestrel/)
 
-**[Explore the interactive car](https://bherbruck.github.io/kestrel/) · [Download the SolidCraft model](https://bherbruck.github.io/kestrel/kestrel_cad.zip) · [Watch the films](https://bherbruck.github.io/kestrel/#films)**
+**[Explore the interactive car](https://bherbruck.github.io/kestrel/) · [Open in SolidCraft](https://app.solidcraft.io/?open=https%3A%2F%2Fbherbruck.github.io%2Fkestrel%2Fkestrel.sc) · [Download the source ZIP](https://bherbruck.github.io/kestrel/kestrel_cad.zip) · [Watch the films](https://bherbruck.github.io/kestrel/#films)**
 
 Kestrel is a four-door electric fastback concept developed with Codex and SolidCraft. The project follows the car from a bare floor and two drive units to a working CAD assembly with steering, articulated suspension, four doors, a front luggage lid and a liftback.
 
 ## Open the car
+
+[Open Kestrel in your browser](https://app.solidcraft.io/?open=https%3A%2F%2Fbherbruck.github.io%2Fkestrel%2Fkestrel.sc) or download the [standalone SolidCraft file](https://bherbruck.github.io/kestrel/kestrel.sc) (5.95 MB). The single file contains the model geometry, 136 joints, nine motion studies and 21 named views. It opens without external part files. The browser generates the display meshes progressively.
+
+### Linked source files
 
 The [35.2 MB design package](https://bherbruck.github.io/kestrel/kestrel_cad.zip) contains the final linked models and all 51 part files. Extract the whole archive and keep the `components` directory alongside the assemblies.
 
@@ -32,4 +36,4 @@ Clone the repository and open [gt_motors/kestrel_gt_motors.scasm](gt_motors/kest
 git clone https://github.com/bherbruck/kestrel.git
 ~~~
 
-The clone contains the current CAD, the website source and two silent web previews. The 1.8 MB Neon Run loop opens the site. Scrolling through Engineering moves one continuous 4.1 MB assembly sequence forward or backward. Each stage holds briefly at its completed position. The chapter buttons scroll to those same positions. With reduced motion enabled, the buttons switch between still renders. The [finished films](https://github.com/bherbruck/kestrel/releases/tag/v1.0) live in GitHub Releases. GitHub Pages packages the model and adds both films at deploy time. No Git LFS setup is required.
+The clone contains the current CAD, the website source and two silent web previews. The 1.8 MB Neon Run loop opens the site. Scrolling through Engineering moves one continuous 4.1 MB assembly sequence forward or backward. Each stage holds briefly at its completed position. The chapter buttons scroll to those same positions. With reduced motion enabled, the buttons switch between still renders. The standalone model and [finished films](https://github.com/bherbruck/kestrel/releases/tag/v1.0) live in GitHub Releases. GitHub Pages packages the model and adds the standalone file and both films at deploy time. No Git LFS setup is required.
