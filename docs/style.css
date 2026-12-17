@@ -46,7 +46,7 @@ dd small{font-size:.48em;color:var(--acid);letter-spacing:-.03em}
 h2{margin:22px 0 42px;font-size:clamp(40px,4.8vw,90px);line-height:1.03;letter-spacing:-.065em;font-weight:500}
 .downloads{display:grid;grid-template-columns:1.97fr 1fr;align-items:center;gap:6%}
 
-#detail,.downloads p,.synopsis,details p,dialog p{color:#b5c1cd;line-height:1.6}
+.captions,.downloads p,.synopsis,details p,dialog p{color:#b5c1cd;line-height:1.6}
 
 .films{display:grid;grid-template-columns:1fr 1fr;gap:3vw}
 .films button{display:flex;flex-direction:column;align-items:stretch;min-width:0}
@@ -227,13 +227,13 @@ footer a:hover,summary:hover{color:var(--acid)}
 .visual:after{--cross:linear-gradient(var(--acid) 0 0);background:var(--cross) top left,var(--cross) top right,var(--cross) bottom left,var(--cross) bottom right;background-size:20px 2px;background-repeat:no-repeat}
 .stage{position:relative;height:100%;width:min(100%,110svh);max-width:100%;margin:auto;mask-image:linear-gradient(90deg,transparent,#000 12% 88%,transparent)}
 .guided .stage{width:100%;aspect-ratio:auto}
-.stage img,.stage video{display:block;width:100%;aspect-ratio:29/16;object-fit:contain}
-.stage video{display:none}
+.stage img,.stage canvas{display:block;width:100%;aspect-ratio:29/16;object-fit:contain}
+.stage canvas{display:none}
 .guided .visual{container-type:size}
 .guided .stage{width:min(100%,181.25cqh)}
-.guided .stage img,.guided .stage video{position:absolute;inset:0;width:100%;height:100%}
-.stage.scrubbing img{visibility:hidden}
-.stage.scrubbing video{display:block}
+.guided .stage img,.guided .stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.stage.scrubbing:not(.operating) img{visibility:hidden}
+.stage.scrubbing:not(.operating) canvas{display:block}
 .readout{position:absolute;top:0;left:0;right:0;padding:1.5% 2%;text-shadow:0 1px 5px #000;color:var(--acid);pointer-events:none}
 .readout span{background:#06070cec;padding:6px 11px}
 #install:before{content:'';display:inline-block;width:6px;height:6px;background:currentColor;margin:0 10px 2px 0}
@@ -245,14 +245,14 @@ footer a:hover,summary:hover{color:var(--acid)}
 #parts button[aria-pressed=true],#parts button:hover{color:white}
 #parts button[aria-pressed=true] span,#parts button:hover span{color:var(--acid)}
 .explain{gap:24px;border-top:1px solid var(--line);padding-top:clamp(12px,2svh,26px)}
-#detail{font-size:clamp(15px,1.17vw,19px);max-width:65ch;min-height:3.2em}
+.captions{font-size:clamp(15px,1.17vw,19px);max-width:65ch;min-height:3.2em}
 #doors{border:1px solid #e1ff2370;color:var(--acid);gap:14px;padding:13px 17px;white-space:nowrap;justify-content:center}
 #doors:hover,#doors[aria-pressed=true]{color:var(--ink);background:var(--acid)}
 #doors[aria-pressed=true] svg{transform:rotate(180deg)}
 @media(max-width:900px){
  .build_guide{flex-direction:column;align-items:end;gap:0;font-size:10px}
  #parts button{font-size:18px;gap:7px}
- #detail{font-size:15px;min-height:4.8em}
+ .captions{font-size:15px;min-height:4.8em}
  #doors{font-size:14px}
 }
 @media(max-width:730px){
@@ -273,7 +273,7 @@ footer a:hover,summary:hover{color:var(--acid)}
  #parts button{height:62px;align-items:start;flex-direction:column;gap:3px;justify-content:center;font-size:clamp(13px,3.68vw,19px)}
  #parts button span{font-size:10px}
  .explain{flex-direction:column;align-items:stretch;gap:10px}
- #detail{font-size:14px;min-height:4.8em}
+ .captions{font-size:14px;min-height:4.8em}
  #doors{padding:12px}
 }
 @media(max-height:700px){
@@ -281,13 +281,13 @@ footer a:hover,summary:hover{color:var(--acid)}
  #build_title{font-size:30px;margin-top:6px}
  #parts button{height:55px}
  .explain{padding-top:10px}
- #detail{font-size:14px}
+ .captions{font-size:14px}
 }
 @media(max-width:365px){.build_guide span{font-size:9px}#build_title{font-size:25px}}
 
 @container (aspect-ratio < 29/16){
  .guided .stage{width:100%;mask:none}
- .guided .stage img,.guided .stage video{
+ .guided .stage img,.guided .stage canvas{
    max-width:none;width:min(121%,181.25cqh);height:auto;top:50%;left:50%;
    transform:translate(-50%,-50%);mask:linear-gradient(transparent,#000 15% 89%,transparent)
  }
@@ -299,3 +299,6 @@ footer a:hover,summary:hover{color:var(--acid)}
  background-size:20px 2px,20px 2px,20px 2px,20px 2px,8px 100%,8px 100%;
  background-repeat:no-repeat,no-repeat,no-repeat,no-repeat,repeat-y,repeat-y
 }
+.captions{display:grid;flex:1;min-width:0}
+.captions p{grid-area:1/1}
+.captions [aria-hidden]{visibility:hidden}

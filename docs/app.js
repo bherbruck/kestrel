@@ -90,14 +90,26 @@ $('.menu').onclick=()=>menu(!$('#nav').classList.contains('open'));
 $('#nav').onclick=()=>menu(false);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
 // The four stops use the same camera and chassis coordinates as the door study.
-const build=$('#engineering'), workshop=$('.workshop'), stage=$('.stage'), sequence=$('#sequence');
-const stops=[32,70,110,160], tabs=all('[data-part]');
+const build=$('#engineering'), workshop=$('.workshop'), stage=$('.stage');
+const tabs=all('[data-part]');
 const descriptions=[
   $('#detail').textContent,
   'Tubular arms locate the uprights. Jointed springs compress as each wheel moves independently.',
   'The cabin floor, seats and pillars fit between the rockers. Upper rails carry the roof out over the wheel wells.',
   'The quarter panels, glass and four doors meet along the shoulder crease. The hood drops into place last.'
 ];
+// Reserve the tallest caption at each breakpoint so changing text cannot resize the view.
+const caption=$('#detail');
+const captions=document.createElement('div');
+captions.className='captions';
+caption.replaceWith(captions);
+captions.append(caption);
+for(const text of descriptions){
+  const measure=document.createElement('p');
+  measure.textContent=text;
+  measure.setAttribute('aria-hidden','true');
+  captions.append(measure);
+}
 const names=['Drive units and traction pack','Rolling chassis with suspension','Unibody and roof frame','Finished Kestrel','Kestrel with the doors, hood and liftback raised'];
 const installation=[
   [0,'Underfloor'],[2,'Drive cradles'],[10,'Impact rails'],[15,'Battery pack'],[24,'Drive units'],
@@ -117,83 +129,130 @@ function layer(n) {
   return pictures[n];
 }
 const roomy=matchMedia('(min-height:580px)');
-const toggle=$('#doors');
-let open=false, frame=3, animation=0, current=-1;
-let guided=false, near=false, target=-1, requested=-1, pending=0;
-const fps=24;
-function seekBuild(){
-  // Coalesce wheel and touch events while the decoder is seeking.
-  if(!guided || target<0 || sequence.readyState<1 || sequence.seeking || target===requested) return;
-  requested=target;
-  sequence.currentTime=(target+.25)/fps;
+const toggle=$('#doors'),cut=$('#cut'),canvas=$('#build_frame');
+const ctx=canvas.getContext('2d',{alpha:false});
+const sequence=document.createElement('video');
+sequence.muted=true;
+sequence.playsInline=true;
+const rate=30, ends=[64,140,220,316], hold=16;
+const last=ends.at(-1), lengthInTicks=last+ends.length*hold;
+const stopTicks=ends.map((end,n)=>end+n*hold+hold/2);
+let guided=false,near=false,pending=0,previousTime=0,cursor=null,goal=0;
+let target=-1,requested=-1,painted=-1,current=-1;
+let open=false,frame=3,animation=0,waitingForDoors=false;
+
+// The last frame of each operation occupies a short interval of scroll distance.
+// The same mapping is used in either direction, without snapping the scroll bar.
+function frameAt(tick){
+  for(const [n,end] of ends.entries()){
+    if(tick<=end+hold*(n+1))return Math.min(end,Math.round(tick-n*hold));
+  }
+  return last;
 }
-sequence.onseeked=()=>{
-  if(guided && !open && target<160 && target>=0)stage.classList.add('scrubbing');
-  seekBuild();
-};
-sequence.onloadedmetadata=seekBuild;
+function selectStage(n){
+  if(n===current)return;
+  current=n;
+  tabs.forEach((tab,i)=>tab.setAttribute('aria-pressed',String(i===n)));
+  caption.textContent=descriptions[n];
+}
 function displayProgress(f){
-  const n=f<34?0:f<73?1:f<113?2:3;
-  if(n!==current)part(n);
-  const step=installation.findLast(([at])=>at<=f);
-  $('#install').textContent=step[1];
-  $('#completion').textContent=String(Math.round(f/160*100)).padStart(3,'0')+'%';
+  const n=ends.findIndex(end=>f<=end);
+  selectStage(n);
+  const step=installation.findLast(([at])=>at*2<=f);
+  $('#install').textContent=f===ends[n]?['Powertrain','Suspension','Unibody','Kestrel'][n]:step[1];
+  $('#completion').textContent=String(Math.round(f/last*100)).padStart(3,'0')+'%';
+  $('.build_guide span').textContent=f===last?'Build complete':'Scroll to assemble';
   tabs.forEach((tab,i)=>{
-    const start=stops[i-1]||0;
-    tab.style.setProperty('--fill',Math.max(0,Math.min(1,(f-start)/(stops[i]-start))));
+    const start=ends[i-1]||0;
+    tab.style.setProperty('--fill',Math.max(0,Math.min(1,(f-start)/(ends[i]-start))));
   });
+  build.style.setProperty('--grid-y',(-180*f/last)+'px');
 }
+// The decoder is never a visible layer. While a seek is in flight, leave the
+// last decoded frame on the canvas. Only an explicit door action uses stills.
+function requestFrame(){
+  if(!guided || target<0 || sequence.readyState<1 || sequence.seeking || requested===target)return;
+  requested=target;
+  sequence.currentTime=(requested+.5)/rate;
+}
+function presentFrame(){
+  if(!guided || sequence.seeking || sequence.readyState<2 || requested<0)return;
+  if(painted!==requested){
+    ctx.drawImage(sequence,0,0,canvas.width,canvas.height);
+    painted=requested;
+    displayProgress(painted);
+    if(!stage.classList.contains('scrubbing'))stage.classList.add('scrubbing');
+  }
+  requestFrame();
+  if(waitingForDoors && painted===last && target===last){
+    waitingForDoors=false;
+    moveDoors();
+  }
+}
+sequence.onloadedmetadata=requestFrame;
+sequence.onseeked=sequence.onloadeddata=presentFrame;
+
 function distance(){
-  return build.offsetHeight-workshop.offsetHeight;
+  return build.getBoundingClientRect().height-workshop.getBoundingClientRect().height;
 }
-function scrollBuild(){
+function scrollBuild(now){
   pending=0;
   if(!guided || !near)return;
   const top=build.getBoundingClientRect().top;
-  const ratio=Math.min(1,Math.max(0,-top/distance()));
-  const f=Math.round(ratio*160);
-  if(f===target)return;
-  if(f<160 && (open || frame!==3))part(3);
-  target=f;
-  displayProgress(f);
-  build.style.setProperty('--grid-y',(-ratio*180)+'px');
-  stage.classList.toggle('scrubbing',f<160 && sequence.readyState>=2);
-  if(f<160)seekBuild();
-  $('.build_guide span').textContent=f===160?'Build complete':'Scroll to assemble';
+  goal=Math.max(0,Math.min(1,-top/distance()))*lengthInTicks;
+  const dt=now-previousTime>48?10:Math.max(1,now-previousTime);
+  previousTime=now;
+  // Smooth discrete mouse-wheel notches, but keep direct control of the page.
+  if(cursor===null || Math.abs(goal-cursor)<.18)cursor=goal;
+  else {
+    const delta=goal-cursor;
+    const amount=Math.min(Math.abs(delta)*(1-Math.exp(-dt/66)),dt*(.105+Math.abs(delta)*.0028));
+    cursor+=Math.sign(delta)*amount;
+  }
+  const f=frameAt(cursor);
+  if(f!==target){
+    if(f<last && (open || frame!==3 || stage.classList.contains('operating')))resetDoors();
+    target=f;
+    requestFrame();
+  }
+  if(cursor!==goal)scheduleBuild();
 }
 function scheduleBuild(){
-  if(near && guided && !pending) pending=requestAnimationFrame(scrollBuild);
+  if(near && guided && !pending)pending=requestAnimationFrame(scrollBuild);
+}
+function warmBuild(){
+  if(!guided || sequence.hasAttribute('src'))return;
+  sequence.preload='auto';
+  sequence.src='assets/build_scroll.mp4?v=2';
 }
 function configureBuild(){
-  guided=roomy.matches && !reduce.matches && !navigator.connection?.saveData && !sequence.error;
+  guided=!!ctx && roomy.matches && !reduce.matches && !navigator.connection?.saveData && !sequence.error;
   build.classList.toggle('guided',guided);
+  waitingForDoors=false;
+  resetDoors();
+  cursor=null;
+  target=requested=painted=-1;
   stage.classList.remove('scrubbing');
-  target=requested=-1;
-  if(!guided) {
-    part(Math.max(0,current));
-    return;
-  }
-  if(near && !sequence.hasAttribute('src')){
-    sequence.preload='auto';
-    sequence.src='assets/build_scroll.mp4';
-  }
+  if(!guided){part(Math.max(0,current));return}
+  cut.src='assets/underfloor.webp';
+  cut.alt='Kestrel underfloor';
+  if(near)warmBuild();
   scheduleBuild();
 }
 sequence.onerror=configureBuild;
 const warm=new IntersectionObserver(([entry])=>{
   near=entry.isIntersecting;
-  if(!near)return;
-  [0,1,2,3,27].forEach(layer);
-  if(guided && !sequence.hasAttribute('src'))configureBuild();
-  else scheduleBuild();
+  if(!near){cursor=null;previousTime=0;return}
+  if(guided)warmBuild();
+  else [0,1,2,3,27].forEach(layer);
+  scheduleBuild();
 });
 warm.observe(build);
-function goToStage(n,instant=false){
+function goToStage(n){
   if(!guided){part(n);return}
-  const top=build.getBoundingClientRect().top+window.scrollY+distance()*stops[n]/160;
-  window.scrollTo({top,behavior:instant?'instant':'smooth'});
-  if(instant)scrollBuild();
-  if(n===3 && open && !instant)part(3);
+  if(stage.classList.contains('operating'))resetDoors();
+  const top=build.getBoundingClientRect().top+window.scrollY+distance()*stopTicks[n]/lengthInTicks;
+  window.scrollTo({top,behavior:'smooth'});
 }
 window.addEventListener('scroll',scheduleBuild,{passive:true});
 window.addEventListener('resize',scheduleBuild);
@@ -204,43 +263,56 @@ function state(value){
   toggle.setAttribute('aria-pressed',String(open));
   toggle.firstChild.nodeValue=(open?'Close':'Open')+' doors, hood and liftback ';
 }
-function part(n){
+function resetDoors(){
   animation++;
-  all('[data-part]').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===n)));
-  $('#detail').textContent=descriptions[n];
-  current=n;
-  if(!guided)tabs.forEach((tab,i)=>tab.style.setProperty('--fill',i===n?1:0));
-  $('#cut').alt=names[n];
-  $('#cut').src=layer(n).src;
+  stage.classList.remove('operating');
   frame=3;
   state(false);
 }
-tabs.forEach((b,i)=>b.onclick=()=>goToStage(i));
+function part(n){
+  resetDoors();
+  selectStage(n);
+  tabs.forEach((tab,i)=>tab.style.setProperty('--fill',i===n?1:0));
+  cut.alt=names[n];
+  cut.src=layer(n).src;
+}
+tabs.forEach((b,i)=>b.onclick=()=>{waitingForDoors=false;goToStage(i)});
 configureBuild();
-toggle.onclick=async()=>{
-  if(guided && target!==160)goToStage(3,true);
-  if(current!==3)part(3);
-  state(!open);
-  if(!guided && $("#cut").getBoundingClientRect().top<0) $("#cut").scrollIntoView({block:"center"});
-  const id=++animation,goal=open?27:3;
-  $('#cut').alt=names[open?4:3];
-  const frames=Array.from({length:25},(_,i)=>layer(i+3));
-  if(!reduce.matches){
-    await Promise.all(frames.map(item=>item.decode().catch(()=>{})));
-    if(id!==animation)return;
-    const from=frame,begin=performance.now();
-    function move(now){
-      if(id!==animation)return;
-      frame=from+Math.sign(goal-from)*Math.min(Math.round((now-begin)/40),Math.abs(goal-from));
-      $('#cut').src=layer(frame).src;
-      if(frame!==goal)requestAnimationFrame(move);
-    }
-    requestAnimationFrame(move);
-  } else {
-    frame=goal;
-    $('#cut').src=layer(goal).src;
+for(const event of ['wheel','touchstart','keydown']){
+  window.addEventListener(event,()=>{waitingForDoors=false},{passive:true});
+}
+toggle.onclick=()=>{
+  if(guided && (painted!==last || target!==last)){
+    waitingForDoors=true;
+    goToStage(3);
+    return;
   }
+  moveDoors();
 };
+async function moveDoors(){
+  if(!guided && current!==3)part(3);
+  state(!open);
+  if(!guided && cut.getBoundingClientRect().top<0)cut.scrollIntoView({block:'center'});
+  const id=++animation,end=open?27:3;
+  cut.alt=names[open?4:3];
+  if(reduce.matches){
+    frame=end;
+    cut.src=layer(end).src;
+    return;
+  }
+  const frames=Array.from({length:25},(_,i)=>layer(i+3));
+  await Promise.all(frames.map(item=>item.decode().catch(()=>{})));
+  if(id!==animation)return;
+  const from=frame,begin=performance.now();
+  function move(now){
+    if(id!==animation)return;
+    frame=from+Math.sign(end-from)*Math.min(Math.max(0,Math.round((now-begin)/40)),Math.abs(end-from));
+    cut.src=layer(frame).src;
+    stage.classList.toggle('operating',frame!==3 || open);
+    if(frame!==end)requestAnimationFrame(move);
+  }
+  requestAnimationFrame(move);
+}
 
 all('[data-film]').forEach(btn=>btn.onclick=()=>{
   const key=btn.dataset.film;
